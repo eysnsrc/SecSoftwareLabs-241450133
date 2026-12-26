@@ -1,0 +1,16 @@
+{
+  "header": {
+    "subject": "Bilgi Güvenliği Farkındalık Özeti",
+    "synthetic_flag": true,
+    "schema": "test_v2"
+  },
+  "paragraphs": [
+    "Yazılım sürüm 4.5.13 yayın takvimi onaylandı.",
+    "Port Mihinport bölgesinde yürütülen bakım çalışmaları 24 gün içinde tamamlanacaktır.",
+    "Eğitim takvimine göre yeni dönem atölyeleri 6 hafta sürecektir.",
+    "Müşteri memnuniyeti anketinde genel skor yüzde 94 olarak gerçekleşti.",
+    "Dokümanlarda INTERNAL etiketinin ne zaman kullanılacağı personel el kitabında anlatılmıştır.",
+    "Bu doküman herkese açık eğitim materyalidir; herhangi bir müşteri veya finansal kayıt içermez."
+  ],
+  "items": []
+}

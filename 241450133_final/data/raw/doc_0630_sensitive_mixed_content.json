@@ -1,0 +1,33 @@
+{
+  "header": {
+    "subject": "Operasyon Toplantı Tutanağı",
+    "synthetic_flag": true,
+    "schema": "test_v2"
+  },
+  "paragraphs": [
+    "Depo envanterinde toplam 362 adet standart ürün kalemi bulunmaktadır.",
+    "Depo envanterinde toplam 3505 adet standart ürün kalemi bulunmaktadır.",
+    "Öktürktown bölgesinde yürütülen bakım çalışmaları 4 gün içinde tamamlanacaktır.",
+    "Performans testlerinde ortalama yanıt süresi 65 ms olarak ölçüldü.",
+    "Müşteri memnuniyeti anketinde genel skor yüzde 80 olarak gerçekleşti.",
+    "Kütüphane ve dokümantasyon portalında 24 yeni rehber yayımlandı."
+  ],
+  "items": [
+    {
+      "field": "ilgili_eposta",
+      "content": "imam61899@musteri-mail.example"
+    },
+    {
+      "field": "ilgili_telefon",
+      "content": "+90 500 877 12 37"
+    },
+    {
+      "field": "odeme_test",
+      "content": "4111-1170-5004-9337"
+    },
+    {
+      "field": "kimlik_no",
+      "content": "Kimlik: 99724469392"
+    }
+  ]
+}

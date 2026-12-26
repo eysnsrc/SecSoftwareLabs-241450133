@@ -1,0 +1,15 @@
+=== Güvenlik Olayı Özeti ===
+Belge Tipi: Sentetik Rapor
+
+Depo envanterinde toplam 4367 adet standart ürün kalemi bulunmaktadır.
+Depo envanterinde toplam 936 adet standart ürün kalemi bulunmaktadır.
+Kütüphane ve dokümantasyon portalında 39 yeni rehber yayımlandı.
+Depo envanterinde toplam 2883 adet standart ürün kalemi bulunmaktadır.
+Kütüphane ve dokümantasyon portalında 85 yeni rehber yayımlandı.
+Müşteri memnuniyeti anketinde genel skor yüzde 97 olarak gerçekleşti.
+Kütüphane ve dokümantasyon portalında 29 yeni rehber yayımlandı.
+- eposta_1: mirbadin52993@ic-yazisma.test
+- telefon_1: +90 500 513 15 55
+- telefon_2: +90 500 591 94 85
+- kart_test_1: 4000005899886833
+- kimlik_test: Kimlik: 99452734632

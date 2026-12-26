@@ -1,0 +1,21 @@
+=== Bölge Ofisleri İletişim Rehberi ===
+Belge Tipi: Sentetik Rapor
+
+Haftalık toplantıda 9 maddelik ürün yol haritası gözden geçirilmiştir.
+Müşteri memnuniyeti anketinde genel skor yüzde 77 olarak gerçekleşti.
+Müşteri memnuniyeti anketinde genel skor yüzde 80 olarak gerçekleşti.
+Performans testlerinde ortalama yanıt süresi 146 ms olarak ölçüldü.
+Müşteri memnuniyeti anketinde genel skor yüzde 90 olarak gerçekleşti.
+Performans testlerinde ortalama yanıt süresi 205 ms olarak ölçüldü.
+Müşteri memnuniyeti anketinde genel skor yüzde 96 olarak gerçekleşti.
+Haftalık toplantıda 6 maddelik ürün yol haritası gözden geçirilmiştir.
+Eğitim takvimine göre yeni dönem atölyeleri 3 hafta sürecektir.
+Performans testlerinde ortalama yanıt süresi 209 ms olarak ölçüldü.
+Yazılım sürüm 7.9.0 yayın takvimi onaylandı.
+Aşağıdaki genel müdürlük ve şube adresleri web sitemizde herkese açık olarak yayımlanmaktadır.
+- ofis_iletisim_1: duyuru.bolge@demo-kurum.example
+- ofis_iletisim_2: info.ofis@sentetik.test
+- ofis_iletisim_3: bilgi.bolge47@ornekfirma.example
+- ofis_iletisim_4: destek.servis@sentetik.test
+- ofis_iletisim_5: basvuru.satis@sentetik.test
+- ofis_iletisim_6: info.izmir@egitim.test

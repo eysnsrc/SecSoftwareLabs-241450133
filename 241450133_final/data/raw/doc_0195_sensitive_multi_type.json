@@ -1,0 +1,23 @@
+{
+  "dokuman_basligi": "Güvenlik Olayı Özeti",
+  "notlar": [
+    "Haftalık toplantıda 16 maddelik ürün yol haritası gözden geçirilmiştir.",
+    "Cabirbury bölgesinde yürütülen bakım çalışmaları 1 gün içinde tamamlanacaktır.",
+    "Müşteri memnuniyeti anketinde genel skor yüzde 75 olarak gerçekleşti.",
+    "New İsmetbury bölgesinde yürütülen bakım çalışmaları 6 gün içinde tamamlanacaktır.",
+    "Kütüphane ve dokümantasyon portalında 73 yeni rehber yayımlandı.",
+    "Müşteri memnuniyeti anketinde genel skor yüzde 93 olarak gerçekleşti.",
+    "Kütüphane ve dokümantasyon portalında 53 yeni rehber yayımlandı.",
+    "Bu dosya STRICTLY INTERNAL olup kurum dışına aktarılamaz."
+  ],
+  "kayitlar": {
+    "eposta_1": "cdumanli24@ic-yazisma.test",
+    "telefon_1": "+90 500 116 99 34",
+    "kart_test_1": "4111-1136-8314-7275",
+    "siniflandirma": "HİZMETE ÖZEL"
+  },
+  "meta": {
+    "sentetik": true,
+    "sablon": "egitim_v1"
+  }
+}

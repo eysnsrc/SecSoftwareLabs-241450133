@@ -1,0 +1,24 @@
+{
+  "dokuman_basligi": "Kargo Lojistik Raporu",
+  "notlar": [
+    "Müşteri memnuniyeti anketinde genel skor yüzde 90 olarak gerçekleşti.",
+    "Kütüphane ve dokümantasyon portalında 46 yeni rehber yayımlandı.",
+    "Eğitim takvimine göre yeni dönem atölyeleri 5 hafta sürecektir.",
+    "Kütüphane ve dokümantasyon portalında 90 yeni rehber yayımlandı.",
+    "South Mehrigülborough bölgesinde yürütülen bakım çalışmaları 16 gün içinde tamamlanacaktır.",
+    "Haftalık toplantıda 11 maddelik ürün yol haritası gözden geçirilmiştir.",
+    "Haftalık toplantıda 15 maddelik ürün yol haritası gözden geçirilmiştir.",
+    "Yazılım sürüm 4.10.13 yayın takvimi onaylandı.",
+    "Eğitim takvimine göre yeni dönem atölyeleri 6 hafta sürecektir.",
+    "Avşinchester bölgesinde yürütülen bakım çalışmaları 23 gün içinde tamamlanacaktır."
+  ],
+  "kayitlar": {
+    "departman": "Pazarlama",
+    "donem": "2026-Q3",
+    "durum": "Yayınlandı"
+  },
+  "meta": {
+    "sentetik": true,
+    "sablon": "egitim_v1"
+  }
+}

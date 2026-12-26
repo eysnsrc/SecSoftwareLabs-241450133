@@ -1,0 +1,14 @@
+=== Operasyon Toplantı Tutanağı ===
+Belge Tipi: Sentetik Rapor
+
+Kütüphane ve dokümantasyon portalında 41 yeni rehber yayımlandı.
+Depo envanterinde toplam 141 adet standart ürün kalemi bulunmaktadır.
+Yazılım sürüm 4.2.19 yayın takvimi onaylandı.
+Depo envanterinde toplam 1294 adet standart ürün kalemi bulunmaktadır.
+Depo envanterinde toplam 4015 adet standart ürün kalemi bulunmaktadır.
+South Aysevim bölgesinde yürütülen bakım çalışmaları 11 gün içinde tamamlanacaktır.
+Haftalık toplantıda 4 maddelik ürün yol haritası gözden geçirilmiştir.
+Depo envanterinde toplam 4311 adet standart ürün kalemi bulunmaktadır.
+Kütüphane ve dokümantasyon portalında 69 yeni rehber yayımlandı.
+- ilgili_eposta: imamsama319@ozel-iletisim.example
+- ilgili_telefon: +90 500 673 60 58

@@ -1,0 +1,10 @@
+=== Özel Müşteri E-posta Listesi ===
+Belge Tipi: Sentetik Rapor
+
+Yazılım sürüm 1.13.1 yayın takvimi onaylandı.
+Haftalık toplantıda 5 maddelik ürün yol haritası gözden geçirilmiştir.
+- musteri_1: zorlusahil256@ic-yazisma.test
+- musteri_2: mujdeakca656@musteri-mail.example
+- musteri_3: hatemulker514@ic-yazisma.test
+- musteri_4: koncagul00147@ic-yazisma.test
+- musteri_5: turksaire669@personel-kayit.test

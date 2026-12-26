@@ -1,0 +1,9 @@
+=== Güvenlik Olayı Özeti ===
+Belge Tipi: Sentetik Rapor
+
+Yazılım sürüm 7.14.10 yayın takvimi onaylandı.
+Zorluton bölgesinde yürütülen bakım çalışmaları 1 gün içinde tamamlanacaktır.
+- eposta_1: turkeskinalp804@musteri-mail.example
+- telefon_1: +90 500 492 88 77
+- telefon_2: +1 555 010 2999
+- kimlik_test: Kimlik: 99987809256

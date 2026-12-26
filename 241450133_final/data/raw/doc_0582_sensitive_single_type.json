@@ -1,0 +1,16 @@
+{
+  "header": {
+    "subject": "Sentetik Kimlik Kayıt Formu",
+    "synthetic_flag": true,
+    "schema": "test_v2"
+  },
+  "paragraphs": [
+    "Depo envanterinde toplam 2336 adet standart ürün kalemi bulunmaktadır."
+  ],
+  "items": [
+    {
+      "field": "sentetik_kimlik",
+      "content": "Kimlik: 99706648920"
+    }
+  ]
+}

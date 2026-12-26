@@ -1,0 +1,6 @@
+=== Sentetik Kimlik Kayıt Formu ===
+Belge Tipi: Sentetik Rapor
+
+Kütüphane ve dokümantasyon portalında 66 yeni rehber yayımlandı.
+- sentetik_kimlik: Kimlik: 99349605038
+- sentetik_kimlik_2: Kimlik: 99667998430

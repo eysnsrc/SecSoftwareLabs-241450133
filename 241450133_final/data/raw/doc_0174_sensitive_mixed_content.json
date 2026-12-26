@@ -1,0 +1,25 @@
+{
+  "dokuman_basligi": "Destek Ekibi Haftalık Günlük",
+  "notlar": [
+    "Haftalık toplantıda 5 maddelik ürün yol haritası gözden geçirilmiştir.",
+    "Şamatown bölgesinde yürütülen bakım çalışmaları 25 gün içinde tamamlanacaktır.",
+    "Kütüphane ve dokümantasyon portalında 70 yeni rehber yayımlandı.",
+    "Akdenizmouth bölgesinde yürütülen bakım çalışmaları 7 gün içinde tamamlanacaktır.",
+    "Haftalık toplantıda 4 maddelik ürün yol haritası gözden geçirilmiştir.",
+    "South Masar bölgesinde yürütülen bakım çalışmaları 16 gün içinde tamamlanacaktır.",
+    "Haftalık toplantıda 11 maddelik ürün yol haritası gözden geçirilmiştir.",
+    "Pirahmetmouth bölgesinde yürütülen bakım çalışmaları 3 gün içinde tamamlanacaktır.",
+    "Performans testlerinde ortalama yanıt süresi 188 ms olarak ölçüldü.",
+    "Müşüreview bölgesinde yürütülen bakım çalışmaları 25 gün içinde tamamlanacaktır."
+  ],
+  "kayitlar": {
+    "ilgili_eposta": "firatkaygusuz952@musteri-mail.example",
+    "ilgili_telefon": "+90 500 304 33 95",
+    "gizlilik_notu": "PASSWORD",
+    "kimlik_no": "Kimlik: 99955289332"
+  },
+  "meta": {
+    "sentetik": true,
+    "sablon": "egitim_v1"
+  }
+}

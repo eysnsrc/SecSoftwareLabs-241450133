@@ -1,0 +1,20 @@
+{
+  "dokuman_basligi": "Kamuya Açık İletişim Bilgisi",
+  "notlar": [
+    "Depo envanterinde toplam 3577 adet standart ürün kalemi bulunmaktadır.",
+    "Haftalık toplantıda 11 maddelik ürün yol haritası gözden geçirilmiştir.",
+    "Performans testlerinde ortalama yanıt süresi 115 ms olarak ölçüldü.",
+    "Depo envanterinde toplam 3397 adet standart ürün kalemi bulunmaktadır.",
+    "Kütüphane ve dokümantasyon portalında 25 yeni rehber yayımlandı.",
+    "Performans testlerinde ortalama yanıt süresi 191 ms olarak ölçüldü.",
+    "Müşteri memnuniyeti anketinde genel skor yüzde 94 olarak gerçekleşti.",
+    "Tüm genel sorularınız için yukarıdaki kurumsal iletişim adresimizi kullanabilirsiniz."
+  ],
+  "kayitlar": {
+    "genel_iletisim": "yardim.satis94@demo-kurum.example"
+  },
+  "meta": {
+    "sentetik": true,
+    "sablon": "egitim_v1"
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "dokuman_basligi": "Kamuya Açık İletişim Bilgisi",
+  "notlar": [
+    "Performans testlerinde ortalama yanıt süresi 41 ms olarak ölçüldü.",
+    "Haftalık toplantıda 6 maddelik ürün yol haritası gözden geçirilmiştir.",
+    "Depo envanterinde toplam 2457 adet standart ürün kalemi bulunmaktadır.",
+    "Depo envanterinde toplam 1616 adet standart ürün kalemi bulunmaktadır.",
+    "Performans testlerinde ortalama yanıt süresi 214 ms olarak ölçüldü.",
+    "Haftalık toplantıda 7 maddelik ürün yol haritası gözden geçirilmiştir.",
+    "Performans testlerinde ortalama yanıt süresi 122 ms olarak ölçüldü.",
+    "Depo envanterinde toplam 602 adet standart ürün kalemi bulunmaktadır.",
+    "Eğitim takvimine göre yeni dönem atölyeleri 3 hafta sürecektir.",
+    "South Şeydamouth bölgesinde yürütülen bakım çalışmaları 23 gün içinde tamamlanacaktır.",
+    "Tüm genel sorularınız için yukarıdaki kurumsal iletişim adresimizi kullanabilirsiniz."
+  ],
+  "kayitlar": {
+    "genel_iletisim": "basvuru.ofis19@egitim.test"
+  },
+  "meta": {
+    "sentetik": true,
+    "sablon": "egitim_v1"
+  }
+}

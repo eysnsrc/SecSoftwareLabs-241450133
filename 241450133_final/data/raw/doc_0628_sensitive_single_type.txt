@@ -1,0 +1,13 @@
+[DOKÜMAN BAŞLIĞI] Sentetik Kimlik Kayıt Formu
+[ÖZET NOTLAR]
+
+Kütüphane ve dokümantasyon portalında 69 yeni rehber yayımlandı.
+
+Haftalık toplantıda 18 maddelik ürün yol haritası gözden geçirilmiştir.
+
+Haftalık toplantıda 16 maddelik ürün yol haritası gözden geçirilmiştir.
+
+Detay Alanları:
+sentetik_kimlik = Kimlik: 99627320288
+sentetik_kimlik_2 = Kimlik: 99271117524
+--- SON ---

@@ -1,0 +1,6 @@
+=== Erişim Bilgisi Taslağı ===
+Belge Tipi: Sentetik Rapor
+
+Sistem geçişinde yalnızca yetkili personel tarafından erişilmelidir.
+- etiket_1: TOP SECRET
+- etiket_2: API_KEY

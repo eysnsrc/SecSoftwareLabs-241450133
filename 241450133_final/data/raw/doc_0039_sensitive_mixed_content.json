@@ -1,0 +1,22 @@
+{
+  "dokuman_basligi": "Operasyon Toplantı Tutanağı",
+  "notlar": [
+    "Haftalık toplantıda 15 maddelik ürün yol haritası gözden geçirilmiştir.",
+    "Haftalık toplantıda 8 maddelik ürün yol haritası gözden geçirilmiştir.",
+    "Depo envanterinde toplam 4031 adet standart ürün kalemi bulunmaktadır.",
+    "Eğitim takvimine göre yeni dönem atölyeleri 3 hafta sürecektir.",
+    "New Torhanfort bölgesinde yürütülen bakım çalışmaları 9 gün içinde tamamlanacaktır.",
+    "Müşteri memnuniyeti anketinde genel skor yüzde 79 olarak gerçekleşti.",
+    "Kütüphane ve dokümantasyon portalında 49 yeni rehber yayımlandı."
+  ],
+  "kayitlar": {
+    "ilgili_telefon": "+90 500 111 43 93",
+    "gizlilik_notu": "API_KEY",
+    "odeme_test": "5105-1026-8414-5938",
+    "kimlik_no": "Kimlik: 99272795684"
+  },
+  "meta": {
+    "sentetik": true,
+    "sablon": "egitim_v1"
+  }
+}

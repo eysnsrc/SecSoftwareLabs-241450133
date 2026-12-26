@@ -1,0 +1,12 @@
+=== Hassas Müşteri Dosyası ===
+Belge Tipi: Sentetik Rapor
+
+Yazılım sürüm 7.5.19 yayın takvimi onaylandı.
+Müşteri memnuniyeti anketinde genel skor yüzde 78 olarak gerçekleşti.
+Eğitim takvimine göre yeni dönem atölyeleri 3 hafta sürecektir.
+Yazılım sürüm 1.11.11 yayın takvimi onaylandı.
+- eposta_1: camurcuogluneriban433@personel-kayit.test
+- eposta_2: skaradeniz370@personel-kayit.test
+- kart_test_1: 4532018512765281
+- kart_test_2: 4532-0164-6491-1119
+- kimlik_test: Kimlik: 99096179820

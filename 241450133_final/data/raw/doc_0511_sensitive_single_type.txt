@@ -1,0 +1,5 @@
+=== Erişim Bilgisi Taslağı ===
+Belge Tipi: Sentetik Rapor
+
+Sistem geçişinde yalnızca yetkili personel tarafından erişilmelidir.
+- etiket_1: HİZMETE ÖZEL

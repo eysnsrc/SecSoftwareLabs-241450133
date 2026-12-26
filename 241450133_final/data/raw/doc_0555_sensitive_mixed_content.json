@@ -1,0 +1,20 @@
+{
+  "dokuman_basligi": "Destek Ekibi Haftalık Günlük",
+  "notlar": [
+    "Haftalık toplantıda 8 maddelik ürün yol haritası gözden geçirilmiştir.",
+    "Depo envanterinde toplam 3706 adet standart ürün kalemi bulunmaktadır.",
+    "Müşteri memnuniyeti anketinde genel skor yüzde 93 olarak gerçekleşti.",
+    "Akçayberg bölgesinde yürütülen bakım çalışmaları 15 gün içinde tamamlanacaktır.",
+    "Eğitim takvimine göre yeni dönem atölyeleri 6 hafta sürecektir.",
+    "Kütüphane ve dokümantasyon portalında 84 yeni rehber yayımlandı."
+  ],
+  "kayitlar": {
+    "ilgili_eposta": "yarsoy870@ic-yazisma.test",
+    "ilgili_telefon": "+90 500 746 97 83",
+    "kimlik_no": "Kimlik: 99191654352"
+  },
+  "meta": {
+    "sentetik": true,
+    "sablon": "egitim_v1"
+  }
+}

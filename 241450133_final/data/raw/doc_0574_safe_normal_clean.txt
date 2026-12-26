@@ -1,0 +1,16 @@
+=== Ofis Duyurusu ===
+Belge Tipi: Sentetik Rapor
+
+Kütüphane ve dokümantasyon portalında 66 yeni rehber yayımlandı.
+Performans testlerinde ortalama yanıt süresi 20 ms olarak ölçüldü.
+Haftalık toplantıda 6 maddelik ürün yol haritası gözden geçirilmiştir.
+Eğitim takvimine göre yeni dönem atölyeleri 4 hafta sürecektir.
+Meleknurmouth bölgesinde yürütülen bakım çalışmaları 13 gün içinde tamamlanacaktır.
+Performans testlerinde ortalama yanıt süresi 96 ms olarak ölçüldü.
+Depo envanterinde toplam 127 adet standart ürün kalemi bulunmaktadır.
+West Feremez bölgesinde yürütülen bakım çalışmaları 26 gün içinde tamamlanacaktır.
+Müşteri memnuniyeti anketinde genel skor yüzde 77 olarak gerçekleşti.
+Kütüphane ve dokümantasyon portalında 71 yeni rehber yayımlandı.
+- departman: Pazarlama
+- donem: 2026-Q3
+- durum: Tamamlandı

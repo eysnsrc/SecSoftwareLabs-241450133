@@ -1,0 +1,28 @@
+{
+  "dokuman_basligi": "Bölge Ofisleri İletişim Rehberi",
+  "notlar": [
+    "Yazılım sürüm 1.15.11 yayın takvimi onaylandı.",
+    "Yazılım sürüm 7.13.12 yayın takvimi onaylandı.",
+    "Haftalık toplantıda 11 maddelik ürün yol haritası gözden geçirilmiştir.",
+    "Performans testlerinde ortalama yanıt süresi 170 ms olarak ölçüldü.",
+    "Performans testlerinde ortalama yanıt süresi 62 ms olarak ölçüldü.",
+    "Müşteri memnuniyeti anketinde genel skor yüzde 93 olarak gerçekleşti.",
+    "Eğitim takvimine göre yeni dönem atölyeleri 6 hafta sürecektir.",
+    "Depo envanterinde toplam 1754 adet standart ürün kalemi bulunmaktadır.",
+    "Performans testlerinde ortalama yanıt süresi 52 ms olarak ölçüldü.",
+    "Müşteri memnuniyeti anketinde genel skor yüzde 89 olarak gerçekleşti.",
+    "Aşağıdaki genel müdürlük ve şube adresleri web sitemizde herkese açık olarak yayımlanmaktadır."
+  ],
+  "kayitlar": {
+    "ofis_iletisim_1": "iletisim.servis6@sentetik.test",
+    "ofis_iletisim_2": "basvuru.izmir40@ornekfirma.example",
+    "ofis_iletisim_3": "basin.genel@ornekfirma.example",
+    "ofis_iletisim_4": "info.servis37@kamu-bilgi.example",
+    "ofis_iletisim_5": "yardim.istanbul@demo-kurum.example",
+    "ofis_iletisim_6": "destek.satis@ornekfirma.example"
+  },
+  "meta": {
+    "sentetik": true,
+    "sablon": "egitim_v1"
+  }
+}

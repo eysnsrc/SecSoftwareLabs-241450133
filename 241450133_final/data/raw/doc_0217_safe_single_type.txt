@@ -1,0 +1,13 @@
+=== Bilgi Güvenliği Farkındalık Özeti ===
+Belge Tipi: Sentetik Rapor
+
+Bilgehaven bölgesinde yürütülen bakım çalışmaları 1 gün içinde tamamlanacaktır.
+Yazılım sürüm 4.9.5 yayın takvimi onaylandı.
+Yazılım sürüm 5.5.10 yayın takvimi onaylandı.
+Yazılım sürüm 3.6.0 yayın takvimi onaylandı.
+Depo envanterinde toplam 2264 adet standart ürün kalemi bulunmaktadır.
+Haftalık toplantıda 3 maddelik ürün yol haritası gözden geçirilmiştir.
+Depo envanterinde toplam 3224 adet standart ürün kalemi bulunmaktadır.
+Dokümanlarda INTERNAL etiketinin ne zaman kullanılacağı personel el kitabında anlatılmıştır.
+Bu doküman herkese açık eğitim materyalidir; herhangi bir müşteri veya finansal kayıt içermez.
+

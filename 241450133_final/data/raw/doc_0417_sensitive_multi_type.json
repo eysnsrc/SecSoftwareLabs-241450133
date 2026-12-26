@@ -1,0 +1,25 @@
+{
+  "dokuman_basligi": "Finansal İnceleme Raporu",
+  "notlar": [
+    "Yazılım sürüm 9.3.6 yayın takvimi onaylandı.",
+    "West Bidayet bölgesinde yürütülen bakım çalışmaları 1 gün içinde tamamlanacaktır.",
+    "West Tomurcuk bölgesinde yürütülen bakım çalışmaları 10 gün içinde tamamlanacaktır.",
+    "Haftalık toplantıda 9 maddelik ürün yol haritası gözden geçirilmiştir.",
+    "Depo envanterinde toplam 704 adet standart ürün kalemi bulunmaktadır.",
+    "Haftalık toplantıda 11 maddelik ürün yol haritası gözden geçirilmiştir.",
+    "Kütüphane ve dokümantasyon portalında 30 yeni rehber yayımlandı.",
+    "Bu dosya STRICTLY INTERNAL olup kurum dışına aktarılamaz."
+  ],
+  "kayitlar": {
+    "eposta_1": "xertas361@ozel-iletisim.example",
+    "eposta_2": "copur88393@personel-kayit.test",
+    "eposta_3": "maksu321@ic-yazisma.test",
+    "kart_test_1": "4532-0199-0707-5500",
+    "kart_test_2": "4532-0168-1699-5703",
+    "siniflandirma": "HİZMETE ÖZEL"
+  },
+  "meta": {
+    "sentetik": true,
+    "sablon": "egitim_v1"
+  }
+}

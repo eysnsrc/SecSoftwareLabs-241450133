@@ -1,0 +1,7 @@
+=== Sentetik Kimlik Kayıt Formu ===
+Belge Tipi: Sentetik Rapor
+
+Performans testlerinde ortalama yanıt süresi 156 ms olarak ölçüldü.
+Kütüphane ve dokümantasyon portalında 39 yeni rehber yayımlandı.
+Depo envanterinde toplam 2968 adet standart ürün kalemi bulunmaktadır.
+- sentetik_kimlik: Kimlik: 99065240780

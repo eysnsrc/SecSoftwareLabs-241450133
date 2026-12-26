@@ -1,0 +1,10 @@
+=== Güvenlik Olayı Özeti ===
+Belge Tipi: Sentetik Rapor
+
+Performans testlerinde ortalama yanıt süresi 26 ms olarak ölçüldü.
+Eğitim takvimine göre yeni dönem atölyeleri 2 hafta sürecektir.
+- eposta_1: misrabilir896@personel-kayit.test
+- eposta_2: turgutocalan811@personel-kayit.test
+- telefon_1: +1 555 010 7358
+- kart_test_1: 4532016998426733
+- kart_test_2: 4000-0044-1384-5961

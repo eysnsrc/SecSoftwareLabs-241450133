@@ -1,0 +1,36 @@
+{
+  "header": {
+    "subject": "Operasyon Toplantı Tutanağı",
+    "synthetic_flag": true,
+    "schema": "test_v2"
+  },
+  "paragraphs": [
+    "Cezayirside bölgesinde yürütülen bakım çalışmaları 1 gün içinde tamamlanacaktır.",
+    "Yazılım sürüm 7.4.5 yayın takvimi onaylandı.",
+    "Haftalık toplantıda 5 maddelik ürün yol haritası gözden geçirilmiştir.",
+    "Kütüphane ve dokümantasyon portalında 45 yeni rehber yayımlandı.",
+    "Depo envanterinde toplam 3915 adet standart ürün kalemi bulunmaktadır.",
+    "Kütüphane ve dokümantasyon portalında 35 yeni rehber yayımlandı.",
+    "Müşteri memnuniyeti anketinde genel skor yüzde 96 olarak gerçekleşti.",
+    "Performans testlerinde ortalama yanıt süresi 155 ms olarak ölçüldü.",
+    "Yazılım sürüm 6.10.10 yayın takvimi onaylandı."
+  ],
+  "items": [
+    {
+      "field": "ilgili_eposta",
+      "content": "agakisiaslan195@ic-yazisma.test"
+    },
+    {
+      "field": "ilgili_telefon",
+      "content": "+90 500 797 54 27"
+    },
+    {
+      "field": "odeme_test",
+      "content": "4532-0118-5759-1719"
+    },
+    {
+      "field": "kimlik_no",
+      "content": "Kimlik: 99080549172"
+    }
+  ]
+}

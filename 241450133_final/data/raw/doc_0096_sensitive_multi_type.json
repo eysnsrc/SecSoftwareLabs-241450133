@@ -1,0 +1,23 @@
+{
+  "dokuman_basligi": "Finansal İnceleme Raporu",
+  "notlar": [
+    "Yazılım sürüm 8.7.20 yayın takvimi onaylandı.",
+    "Eğitim takvimine göre yeni dönem atölyeleri 6 hafta sürecektir.",
+    "Yazılım sürüm 4.9.14 yayın takvimi onaylandı.",
+    "Depo envanterinde toplam 730 adet standart ürün kalemi bulunmaktadır.",
+    "Depo envanterinde toplam 1543 adet standart ürün kalemi bulunmaktadır.",
+    "Haftalık toplantıda 15 maddelik ürün yol haritası gözden geçirilmiştir.",
+    "Port Zennunshire bölgesinde yürütülen bakım çalışmaları 14 gün içinde tamamlanacaktır."
+  ],
+  "kayitlar": {
+    "eposta_1": "adilayaman487@ozel-iletisim.example",
+    "telefon_1": "+90 500 430 86 16",
+    "kart_test_1": "5105-1015-8328-1828",
+    "kart_test_2": "4532-0115-3355-5435",
+    "siniflandirma": "PASSWORD"
+  },
+  "meta": {
+    "sentetik": true,
+    "sablon": "egitim_v1"
+  }
+}

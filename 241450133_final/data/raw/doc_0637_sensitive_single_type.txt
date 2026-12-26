@@ -1,0 +1,8 @@
+[DOKÜMAN BAŞLIĞI] Acil Özel Çağrı Notu
+[ÖZET NOTLAR]
+
+Doğrudan geri dönüş yapılacak özel hat bilgisi aşağıdadır.
+
+Detay Alanları:
+ozel_tel = +90 500 791 51 99
+--- SON ---

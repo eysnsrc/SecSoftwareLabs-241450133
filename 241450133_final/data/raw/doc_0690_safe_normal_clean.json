@@ -1,0 +1,33 @@
+{
+  "header": {
+    "subject": "Genel Faaliyet Özeti",
+    "synthetic_flag": true,
+    "schema": "test_v2"
+  },
+  "paragraphs": [
+    "Müşteri memnuniyeti anketinde genel skor yüzde 78 olarak gerçekleşti.",
+    "Durmuşhaven bölgesinde yürütülen bakım çalışmaları 28 gün içinde tamamlanacaktır.",
+    "Depo envanterinde toplam 258 adet standart ürün kalemi bulunmaktadır.",
+    "Kütüphane ve dokümantasyon portalında 66 yeni rehber yayımlandı.",
+    "Haftalık toplantıda 7 maddelik ürün yol haritası gözden geçirilmiştir.",
+    "Yazılım sürüm 7.3.5 yayın takvimi onaylandı.",
+    "Haftalık toplantıda 3 maddelik ürün yol haritası gözden geçirilmiştir.",
+    "Eğitim takvimine göre yeni dönem atölyeleri 2 hafta sürecektir.",
+    "Haftalık toplantıda 7 maddelik ürün yol haritası gözden geçirilmiştir.",
+    "Müşteri memnuniyeti anketinde genel skor yüzde 92 olarak gerçekleşti."
+  ],
+  "items": [
+    {
+      "field": "departman",
+      "content": "Pazarlama"
+    },
+    {
+      "field": "donem",
+      "content": "2026-Q1"
+    },
+    {
+      "field": "durum",
+      "content": "Tamamlandı"
+    }
+  ]
+}

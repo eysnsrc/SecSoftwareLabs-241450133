@@ -1,0 +1,24 @@
+[DOKÜMAN BAŞLIĞI] Hassas Müşteri Dosyası
+[ÖZET NOTLAR]
+
+Eğitim takvimine göre yeni dönem atölyeleri 2 hafta sürecektir.
+
+Yazılım sürüm 7.1.18 yayın takvimi onaylandı.
+
+İnönümouth bölgesinde yürütülen bakım çalışmaları 23 gün içinde tamamlanacaktır.
+
+Eğitim takvimine göre yeni dönem atölyeleri 6 hafta sürecektir.
+
+Haftalık toplantıda 6 maddelik ürün yol haritası gözden geçirilmiştir.
+
+West Teber bölgesinde yürütülen bakım çalışmaları 10 gün içinde tamamlanacaktır.
+
+Eğitim takvimine göre yeni dönem atölyeleri 2 hafta sürecektir.
+
+Detay Alanları:
+eposta_1 = kturk937@musteri-mail.example
+eposta_2 = feyruzyildirim965@ozel-iletisim.example
+telefon_1 = +90 500 875 61 27
+telefon_2 = +1 555 010 2292
+siniflandirma = CONFIDENTIAL
+--- SON ---

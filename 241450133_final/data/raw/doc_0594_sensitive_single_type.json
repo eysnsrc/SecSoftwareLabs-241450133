@@ -1,0 +1,20 @@
+{
+  "header": {
+    "subject": "Sentetik Ödeme Kaydı",
+    "synthetic_flag": true,
+    "schema": "test_v2"
+  },
+  "paragraphs": [
+    "Depo envanterinde toplam 4137 adet standart ürün kalemi bulunmaktadır."
+  ],
+  "items": [
+    {
+      "field": "test_kart_1",
+      "content": "5105101610197534"
+    },
+    {
+      "field": "test_kart_2",
+      "content": "5105-1064-0510-3886"
+    }
+  ]
+}

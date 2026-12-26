@@ -1,0 +1,7 @@
+=== Sentetik Kimlik Kayıt Formu ===
+Belge Tipi: Sentetik Rapor
+
+Yazılım sürüm 9.13.5 yayın takvimi onaylandı.
+North Akayville bölgesinde yürütülen bakım çalışmaları 10 gün içinde tamamlanacaktır.
+- sentetik_kimlik: Kimlik: 99958066046
+- sentetik_kimlik_2: Kimlik: 99824127024

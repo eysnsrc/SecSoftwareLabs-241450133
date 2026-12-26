@@ -1,0 +1,21 @@
+{
+  "dokuman_basligi": "Özel Müşteri E-posta Listesi",
+  "notlar": [
+    "Eğitim takvimine göre yeni dönem atölyeleri 3 hafta sürecektir.",
+    "Depo envanterinde toplam 4491 adet standart ürün kalemi bulunmaktadır."
+  ],
+  "kayitlar": {
+    "musteri_1": "noman96926@personel-kayit.test",
+    "musteri_2": "solmaulker251@ic-yazisma.test",
+    "musteri_3": "firatyertan837@musteri-mail.example",
+    "musteri_4": "firathansultan627@ic-yazisma.test",
+    "musteri_5": "kisakurekbilginur78@musteri-mail.example",
+    "musteri_6": "senerongen285@musteri-mail.example",
+    "musteri_7": "ortak05556@ic-yazisma.test",
+    "musteri_8": "ergulnural807@musteri-mail.example"
+  },
+  "meta": {
+    "sentetik": true,
+    "sablon": "egitim_v1"
+  }
+}

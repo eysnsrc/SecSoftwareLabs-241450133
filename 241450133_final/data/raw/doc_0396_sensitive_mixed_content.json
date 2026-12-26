@@ -1,0 +1,21 @@
+{
+  "dokuman_basligi": "Proje Durum ve İletişim Özeti",
+  "notlar": [
+    "Yazılım sürüm 3.12.20 yayın takvimi onaylandı.",
+    "Performans testlerinde ortalama yanıt süresi 171 ms olarak ölçüldü.",
+    "Müşteri memnuniyeti anketinde genel skor yüzde 88 olarak gerçekleşti.",
+    "Performans testlerinde ortalama yanıt süresi 73 ms olarak ölçüldü.",
+    "Müşteri memnuniyeti anketinde genel skor yüzde 80 olarak gerçekleşti.",
+    "Eğitim takvimine göre yeni dönem atölyeleri 3 hafta sürecektir.",
+    "Dumanlıhaven bölgesinde yürütülen bakım çalışmaları 21 gün içinde tamamlanacaktır."
+  ],
+  "kayitlar": {
+    "ilgili_telefon": "+90 500 265 18 17",
+    "gizlilik_notu": "API_KEY",
+    "odeme_test": "4532-0117-0159-5916"
+  },
+  "meta": {
+    "sentetik": true,
+    "sablon": "egitim_v1"
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "header": {
+    "subject": "Güvenlik Olayı Özeti",
+    "synthetic_flag": true,
+    "schema": "test_v2"
+  },
+  "paragraphs": [
+    "Haftalık toplantıda 9 maddelik ürün yol haritası gözden geçirilmiştir.",
+    "Dumanlıland bölgesinde yürütülen bakım çalışmaları 23 gün içinde tamamlanacaktır.",
+    "Eğitim takvimine göre yeni dönem atölyeleri 6 hafta sürecektir.",
+    "South Gökperiview bölgesinde yürütülen bakım çalışmaları 2 gün içinde tamamlanacaktır.",
+    "Haftalık toplantıda 18 maddelik ürün yol haritası gözden geçirilmiştir.",
+    "Yazılım sürüm 2.9.6 yayın takvimi onaylandı.",
+    "Haftalık toplantıda 13 maddelik ürün yol haritası gözden geçirilmiştir.",
+    "Haftalık toplantıda 5 maddelik ürün yol haritası gözden geçirilmiştir.",
+    "Performans testlerinde ortalama yanıt süresi 76 ms olarak ölçüldü.",
+    "Müşteri memnuniyeti anketinde genel skor yüzde 87 olarak gerçekleşti.",
+    "Bu dosya STRICTLY INTERNAL olup kurum dışına aktarılamaz."
+  ],
+  "items": [
+    {
+      "field": "eposta_1",
+      "content": "ayseana75571@musteri-mail.example"
+    },
+    {
+      "field": "eposta_2",
+      "content": "bilgesennur109@personel-kayit.test"
+    },
+    {
+      "field": "telefon_1",
+      "content": "+90 500 515 90 77"
+    },
+    {
+      "field": "siniflandirma",
+      "content": "RESTRICTED"
+    }
+  ]
+}

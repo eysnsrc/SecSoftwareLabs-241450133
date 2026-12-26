@@ -1,0 +1,18 @@
+{
+  "dokuman_basligi": "Güvenlik Olayı Özeti",
+  "notlar": [
+    "Müşteri memnuniyeti anketinde genel skor yüzde 82 olarak gerçekleşti.",
+    "Depo envanterinde toplam 3703 adet standart ürün kalemi bulunmaktadır.",
+    "Yazılım sürüm 2.4.16 yayın takvimi onaylandı.",
+    "Haftalık toplantıda 15 maddelik ürün yol haritası gözden geçirilmiştir."
+  ],
+  "kayitlar": {
+    "telefon_1": "+90 500 126 65 11",
+    "siniflandirma": "API_KEY",
+    "kimlik_test": "Kimlik: 99209819636"
+  },
+  "meta": {
+    "sentetik": true,
+    "sablon": "egitim_v1"
+  }
+}

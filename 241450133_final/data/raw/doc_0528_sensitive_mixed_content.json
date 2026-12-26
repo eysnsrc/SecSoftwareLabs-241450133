@@ -1,0 +1,20 @@
+{
+  "dokuman_basligi": "Operasyon Toplantı Tutanağı",
+  "notlar": [
+    "İhsanburgh bölgesinde yürütülen bakım çalışmaları 1 gün içinde tamamlanacaktır.",
+    "Kütüphane ve dokümantasyon portalında 47 yeni rehber yayımlandı.",
+    "Haftalık toplantıda 12 maddelik ürün yol haritası gözden geçirilmiştir.",
+    "Eğitim takvimine göre yeni dönem atölyeleri 4 hafta sürecektir.",
+    "Yazılım sürüm 3.14.13 yayın takvimi onaylandı.",
+    "Yazılım sürüm 7.11.4 yayın takvimi onaylandı.",
+    "Performans testlerinde ortalama yanıt süresi 89 ms olarak ölçüldü."
+  ],
+  "kayitlar": {
+    "gizlilik_notu": "INTERNAL",
+    "kimlik_no": "Kimlik: 99481310432"
+  },
+  "meta": {
+    "sentetik": true,
+    "sablon": "egitim_v1"
+  }
+}

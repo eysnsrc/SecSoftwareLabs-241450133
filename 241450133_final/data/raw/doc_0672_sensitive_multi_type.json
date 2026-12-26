@@ -1,0 +1,35 @@
+{
+  "header": {
+    "subject": "Finansal İnceleme Raporu",
+    "synthetic_flag": true,
+    "schema": "test_v2"
+  },
+  "paragraphs": [
+    "Zenginville bölgesinde yürütülen bakım çalışmaları 3 gün içinde tamamlanacaktır.",
+    "Kütüphane ve dokümantasyon portalında 44 yeni rehber yayımlandı.",
+    "Haftalık toplantıda 16 maddelik ürün yol haritası gözden geçirilmiştir.",
+    "Kütüphane ve dokümantasyon portalında 27 yeni rehber yayımlandı."
+  ],
+  "items": [
+    {
+      "field": "eposta_1",
+      "content": "yahsikan79392@musteri-mail.example"
+    },
+    {
+      "field": "eposta_2",
+      "content": "tansesdemirel193@ic-yazisma.test"
+    },
+    {
+      "field": "kart_test_1",
+      "content": "4111-1139-5479-4060"
+    },
+    {
+      "field": "kart_test_2",
+      "content": "5105103157905717"
+    },
+    {
+      "field": "siniflandirma",
+      "content": "PRIVATE KEY"
+    }
+  ]
+}

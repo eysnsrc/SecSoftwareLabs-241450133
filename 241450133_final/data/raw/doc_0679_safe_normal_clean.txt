@@ -1,0 +1,28 @@
+[DOKÜMAN BAŞLIĞI] Kargo Lojistik Raporu
+[ÖZET NOTLAR]
+
+Kütüphane ve dokümantasyon portalında 61 yeni rehber yayımlandı.
+
+Depo envanterinde toplam 3626 adet standart ürün kalemi bulunmaktadır.
+
+Kütüphane ve dokümantasyon portalında 68 yeni rehber yayımlandı.
+
+Depo envanterinde toplam 3161 adet standart ürün kalemi bulunmaktadır.
+
+Tevetoğluberg bölgesinde yürütülen bakım çalışmaları 27 gün içinde tamamlanacaktır.
+
+Müşteri memnuniyeti anketinde genel skor yüzde 98 olarak gerçekleşti.
+
+Depo envanterinde toplam 232 adet standart ürün kalemi bulunmaktadır.
+
+Şafakburgh bölgesinde yürütülen bakım çalışmaları 8 gün içinde tamamlanacaktır.
+
+Müşteri memnuniyeti anketinde genel skor yüzde 78 olarak gerçekleşti.
+
+Eğitim takvimine göre yeni dönem atölyeleri 5 hafta sürecektir.
+
+Detay Alanları:
+departman = İnsan Kaynakları
+donem = 2026-Q1
+durum = Taslak
+--- SON ---

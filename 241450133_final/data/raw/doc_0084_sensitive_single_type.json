@@ -1,0 +1,13 @@
+{
+  "dokuman_basligi": "Acil Özel Çağrı Notu",
+  "notlar": [
+    "Doğrudan geri dönüş yapılacak özel hat bilgisi aşağıdadır."
+  ],
+  "kayitlar": {
+    "ozel_tel": "+90 500 574 25 70"
+  },
+  "meta": {
+    "sentetik": true,
+    "sablon": "egitim_v1"
+  }
+}

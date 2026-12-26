@@ -1,0 +1,9 @@
+=== Bilgi Güvenliği Farkındalık Özeti ===
+Belge Tipi: Sentetik Rapor
+
+Haftalık toplantıda 18 maddelik ürün yol haritası gözden geçirilmiştir.
+Yazılım sürüm 9.3.12 yayın takvimi onaylandı.
+Dokümanlarda INTERNAL etiketinin ne zaman kullanılacağı personel el kitabında anlatılmıştır.
+Bu doküman herkese açık eğitim materyalidir; herhangi bir müşteri veya finansal kayıt içermez.
+Ayrıca classification label such as confidential genel tanıtım kapsamında açıklanmıştır.
+

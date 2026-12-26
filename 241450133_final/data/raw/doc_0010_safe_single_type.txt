@@ -1,0 +1,20 @@
+=== Bölge Ofisleri İletişim Rehberi ===
+Belge Tipi: Sentetik Rapor
+
+Haftalık toplantıda 17 maddelik ürün yol haritası gözden geçirilmiştir.
+Eğitim takvimine göre yeni dönem atölyeleri 4 hafta sürecektir.
+Müşteri memnuniyeti anketinde genel skor yüzde 98 olarak gerçekleşti.
+Eğitim takvimine göre yeni dönem atölyeleri 2 hafta sürecektir.
+Yazılım sürüm 8.0.19 yayın takvimi onaylandı.
+Eğitim takvimine göre yeni dönem atölyeleri 6 hafta sürecektir.
+Yazılım sürüm 2.14.9 yayın takvimi onaylandı.
+Müşteri memnuniyeti anketinde genel skor yüzde 75 olarak gerçekleşti.
+Depo envanterinde toplam 491 adet standart ürün kalemi bulunmaktadır.
+Lake Möhsimport bölgesinde yürütülen bakım çalışmaları 10 gün içinde tamamlanacaktır.
+Aşağıdaki genel müdürlük ve şube adresleri web sitemizde herkese açık olarak yayımlanmaktadır.
+- ofis_iletisim_1: destek.satis70@demo-kurum.example
+- ofis_iletisim_2: yardim.servis@demo-kurum.example
+- ofis_iletisim_3: kariyer.servis@demo-kurum.example
+- ofis_iletisim_4: iletisim.bolge@sentetik.test
+- ofis_iletisim_5: bilgi.ofis@kamu-bilgi.example
+- ofis_iletisim_6: duyuru.izmir@ornekfirma.example

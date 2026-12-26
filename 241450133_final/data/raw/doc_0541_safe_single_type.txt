@@ -1,0 +1,19 @@
+=== Bölge Ofisleri İletişim Rehberi ===
+Belge Tipi: Sentetik Rapor
+
+Yazılım sürüm 2.0.8 yayın takvimi onaylandı.
+Yazılım sürüm 9.8.2 yayın takvimi onaylandı.
+Müşteri memnuniyeti anketinde genel skor yüzde 84 olarak gerçekleşti.
+Depo envanterinde toplam 1355 adet standart ürün kalemi bulunmaktadır.
+Haftalık toplantıda 9 maddelik ürün yol haritası gözden geçirilmiştir.
+Haftalık toplantıda 16 maddelik ürün yol haritası gözden geçirilmiştir.
+Kütüphane ve dokümantasyon portalında 16 yeni rehber yayımlandı.
+Port Oktüremiş bölgesinde yürütülen bakım çalışmaları 12 gün içinde tamamlanacaktır.
+Müşteri memnuniyeti anketinde genel skor yüzde 89 olarak gerçekleşti.
+Aşağıdaki genel müdürlük ve şube adresleri web sitemizde herkese açık olarak yayımlanmaktadır.
+- ofis_iletisim_1: bilgi.ankara@ornekfirma.example
+- ofis_iletisim_2: duyuru.satis@egitim.test
+- ofis_iletisim_3: kariyer.bolge75@ornekfirma.example
+- ofis_iletisim_4: yardim.satis10@ornekfirma.example
+- ofis_iletisim_5: destek.izmir@ornekfirma.example
+- ofis_iletisim_6: kariyer.servis78@ornekfirma.example

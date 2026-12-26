@@ -1,0 +1,20 @@
+{
+  "header": {
+    "subject": "Erişim Bilgisi Taslağı",
+    "synthetic_flag": true,
+    "schema": "test_v2"
+  },
+  "paragraphs": [
+    "Sistem geçişinde yalnızca yetkili personel tarafından erişilmelidir."
+  ],
+  "items": [
+    {
+      "field": "etiket_1",
+      "content": "TOP SECRET"
+    },
+    {
+      "field": "etiket_2",
+      "content": "API_KEY"
+    }
+  ]
+}

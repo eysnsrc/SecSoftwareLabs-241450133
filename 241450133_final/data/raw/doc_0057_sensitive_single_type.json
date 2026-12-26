@@ -1,0 +1,16 @@
+{
+  "dokuman_basligi": "Sentetik Kimlik Kayıt Formu",
+  "notlar": [
+    "Performans testlerinde ortalama yanıt süresi 195 ms olarak ölçüldü.",
+    "Eğitim takvimine göre yeni dönem atölyeleri 5 hafta sürecektir.",
+    "Kütüphane ve dokümantasyon portalında 56 yeni rehber yayımlandı."
+  ],
+  "kayitlar": {
+    "sentetik_kimlik": "Kimlik: 99232536784",
+    "sentetik_kimlik_2": "Kimlik: 99466711698"
+  },
+  "meta": {
+    "sentetik": true,
+    "sablon": "egitim_v1"
+  }
+}

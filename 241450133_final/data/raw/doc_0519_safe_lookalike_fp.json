@@ -1,0 +1,19 @@
+{
+  "dokuman_basligi": "Sipariş ve Kargo Takip Listesi",
+  "notlar": [
+    "Performans testlerinde ortalama yanıt süresi 66 ms olarak ölçüldü.",
+    "Eğitim takvimine göre yeni dönem atölyeleri 5 hafta sürecektir.",
+    "The secretary organized the quarterly public seminar in the internal meeting room.",
+    "This brochure is not confidential and shares release date 2026-12-26 with version 4.12.2026.08.",
+    "Bu açıklama eğitim amaçlı örnek içerir; gizli değildir."
+  ],
+  "kayitlar": {
+    "siparis_no_1": "Sipariş No: 1384-5319-8074-6822",
+    "siparis_no_2": "Sipariş No: 7469-5100-3076-2050",
+    "kargo_kodu": "Kargo takip numaranız: 67826117777"
+  },
+  "meta": {
+    "sentetik": true,
+    "sablon": "egitim_v1"
+  }
+}

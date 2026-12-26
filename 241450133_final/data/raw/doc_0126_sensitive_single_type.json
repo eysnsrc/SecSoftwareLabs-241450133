@@ -1,0 +1,19 @@
+{
+  "dokuman_basligi": "Özel Müşteri E-posta Listesi",
+  "notlar": [
+    "Yazılım sürüm 3.13.3 yayın takvimi onaylandı."
+  ],
+  "kayitlar": {
+    "musteri_1": "akcaydorukhan761@musteri-mail.example",
+    "musteri_2": "lbilgin864@musteri-mail.example",
+    "musteri_3": "jyorulmaz89@ozel-iletisim.example",
+    "musteri_4": "eraycanertas993@ic-yazisma.test",
+    "musteri_5": "beniceulker113@musteri-mail.example",
+    "musteri_6": "asiman98554@ic-yazisma.test",
+    "musteri_7": "jkaradeniz204@personel-kayit.test"
+  },
+  "meta": {
+    "sentetik": true,
+    "sablon": "egitim_v1"
+  }
+}

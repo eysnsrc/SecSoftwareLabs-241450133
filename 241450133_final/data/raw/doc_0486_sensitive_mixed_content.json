@@ -1,0 +1,22 @@
+{
+  "dokuman_basligi": "Operasyon Toplantı Tutanağı",
+  "notlar": [
+    "Eğitim takvimine göre yeni dönem atölyeleri 2 hafta sürecektir.",
+    "Depo envanterinde toplam 171 adet standart ürün kalemi bulunmaktadır.",
+    "West Nirgül bölgesinde yürütülen bakım çalışmaları 2 gün içinde tamamlanacaktır.",
+    "Depo envanterinde toplam 2633 adet standart ürün kalemi bulunmaktadır.",
+    "Eğitim takvimine göre yeni dönem atölyeleri 3 hafta sürecektir.",
+    "Yazılım sürüm 2.7.4 yayın takvimi onaylandı.",
+    "Haftalık toplantıda 13 maddelik ürün yol haritası gözden geçirilmiştir.",
+    "Eğitim takvimine göre yeni dönem atölyeleri 2 hafta sürecektir."
+  ],
+  "kayitlar": {
+    "ilgili_eposta": "gunkurt69358@ozel-iletisim.example",
+    "ilgili_telefon": "+90 500 748 91 64",
+    "odeme_test": "4000-0044-4889-6690"
+  },
+  "meta": {
+    "sentetik": true,
+    "sablon": "egitim_v1"
+  }
+}

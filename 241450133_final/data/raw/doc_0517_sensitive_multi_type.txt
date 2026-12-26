@@ -1,0 +1,16 @@
+=== Finansal İnceleme Raporu ===
+Belge Tipi: Sentetik Rapor
+
+Yazılım sürüm 1.8.10 yayın takvimi onaylandı.
+Yazılım sürüm 1.12.19 yayın takvimi onaylandı.
+Yazılım sürüm 6.4.8 yayın takvimi onaylandı.
+Yazılım sürüm 6.7.9 yayın takvimi onaylandı.
+Güçlüborough bölgesinde yürütülen bakım çalışmaları 2 gün içinde tamamlanacaktır.
+Haftalık toplantıda 5 maddelik ürün yol haritası gözden geçirilmiştir.
+Müşteri memnuniyeti anketinde genel skor yüzde 86 olarak gerçekleşti.
+Kütüphane ve dokümantasyon portalında 79 yeni rehber yayımlandı.
+Performans testlerinde ortalama yanıt süresi 149 ms olarak ölçüldü.
+Haftalık toplantıda 16 maddelik ürün yol haritası gözden geçirilmiştir.
+- kart_test_1: 5105104460838512
+- kart_test_2: 4111-1178-1053-9122
+- kimlik_test: Kimlik: 99878848630

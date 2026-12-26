@@ -1,0 +1,15 @@
+{
+  "dokuman_basligi": "Sentetik Kimlik Kayıt Formu",
+  "notlar": [
+    "Yazılım sürüm 8.7.2 yayın takvimi onaylandı.",
+    "Performans testlerinde ortalama yanıt süresi 184 ms olarak ölçüldü."
+  ],
+  "kayitlar": {
+    "sentetik_kimlik": "Kimlik: 99938661360",
+    "sentetik_kimlik_2": "Kimlik: 99552065056"
+  },
+  "meta": {
+    "sentetik": true,
+    "sablon": "egitim_v1"
+  }
+}

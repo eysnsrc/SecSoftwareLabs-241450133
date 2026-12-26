@@ -1,0 +1,21 @@
+{
+  "dokuman_basligi": "Güvenlik Olayı Özeti",
+  "notlar": [
+    "Yazılım sürüm 8.8.3 yayın takvimi onaylandı.",
+    "Müşteri memnuniyeti anketinde genel skor yüzde 87 olarak gerçekleşti.",
+    "Kütüphane ve dokümantasyon portalında 31 yeni rehber yayımlandı.",
+    "Eğitim takvimine göre yeni dönem atölyeleri 5 hafta sürecektir.",
+    "Bu dosya STRICTLY INTERNAL olup kurum dışına aktarılamaz."
+  ],
+  "kayitlar": {
+    "eposta_1": "hayrioglubitul169@ic-yazisma.test",
+    "telefon_1": "+90 500 885 97 40",
+    "telefon_2": "+90 500 949 53 64",
+    "kart_test_1": "5105-1047-1639-2827",
+    "siniflandirma": "CONFIDENTIAL"
+  },
+  "meta": {
+    "sentetik": true,
+    "sablon": "egitim_v1"
+  }
+}

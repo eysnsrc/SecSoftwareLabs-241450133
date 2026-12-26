@@ -1,0 +1,20 @@
+{
+  "header": {
+    "subject": "Bilgi Güvenliği Farkındalık Özeti",
+    "synthetic_flag": true,
+    "schema": "test_v2"
+  },
+  "paragraphs": [
+    "Yazılım sürüm 1.3.18 yayın takvimi onaylandı.",
+    "Depo envanterinde toplam 1463 adet standart ürün kalemi bulunmaktadır.",
+    "Lake Ertünmouth bölgesinde yürütülen bakım çalışmaları 20 gün içinde tamamlanacaktır.",
+    "Eğitim takvimine göre yeni dönem atölyeleri 5 hafta sürecektir.",
+    "Kütüphane ve dokümantasyon portalında 45 yeni rehber yayımlandı.",
+    "Yazılım sürüm 4.4.19 yayın takvimi onaylandı.",
+    "Kütüphane ve dokümantasyon portalında 42 yeni rehber yayımlandı.",
+    "Dokümanlarda INTERNAL etiketinin ne zaman kullanılacağı personel el kitabında anlatılmıştır.",
+    "Bu doküman herkese açık eğitim materyalidir; herhangi bir müşteri veya finansal kayıt içermez.",
+    "Ayrıca classification label such as confidential genel tanıtım kapsamında açıklanmıştır."
+  ],
+  "items": []
+}

@@ -1,0 +1,24 @@
+{
+  "header": {
+    "subject": "Seminer Bilgilendirme",
+    "synthetic_flag": true,
+    "schema": "test_v2"
+  },
+  "paragraphs": [
+    "Depo envanterinde toplam 866 adet standart ürün kalemi bulunmaktadır.",
+    "Depo envanterinde toplam 3159 adet standart ürün kalemi bulunmaktadır.",
+    "The secretary organized the quarterly public seminar in the internal meeting room.",
+    "This brochure is not confidential and shares release date 2026-12-26 with version 4.12.2026.08.",
+    "Bu açıklama eğitim amaçlı örnek içerir; gizli değildir."
+  ],
+  "items": [
+    {
+      "field": "siparis_no_1",
+      "content": "Sipariş No: 7123-0160-4986-0378"
+    },
+    {
+      "field": "kargo_kodu",
+      "content": "Kargo takip numaranız: 27114314281"
+    }
+  ]
+}

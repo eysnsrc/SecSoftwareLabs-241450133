@@ -1,0 +1,35 @@
+{
+  "header": {
+    "subject": "Proje Durum ve İletişim Özeti",
+    "synthetic_flag": true,
+    "schema": "test_v2"
+  },
+  "paragraphs": [
+    "Kütüphane ve dokümantasyon portalında 60 yeni rehber yayımlandı.",
+    "East Feza bölgesinde yürütülen bakım çalışmaları 4 gün içinde tamamlanacaktır.",
+    "Kütüphane ve dokümantasyon portalında 72 yeni rehber yayımlandı.",
+    "Haftalık toplantıda 13 maddelik ürün yol haritası gözden geçirilmiştir.",
+    "Depo envanterinde toplam 2613 adet standart ürün kalemi bulunmaktadır.",
+    "Performans testlerinde ortalama yanıt süresi 226 ms olarak ölçüldü.",
+    "Müşteri memnuniyeti anketinde genel skor yüzde 75 olarak gerçekleşti.",
+    "Performans testlerinde ortalama yanıt süresi 93 ms olarak ölçüldü."
+  ],
+  "items": [
+    {
+      "field": "ilgili_eposta",
+      "content": "okturemis67226@ic-yazisma.test"
+    },
+    {
+      "field": "ilgili_telefon",
+      "content": "+1 555 010 2026"
+    },
+    {
+      "field": "gizlilik_notu",
+      "content": "SECRET"
+    },
+    {
+      "field": "odeme_test",
+      "content": "5105-1026-0186-3720"
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "dokuman_basligi": "Destek Ekibi Haftalık Günlük",
+  "notlar": [
+    "Müşteri memnuniyeti anketinde genel skor yüzde 77 olarak gerçekleşti.",
+    "Kütüphane ve dokümantasyon portalında 59 yeni rehber yayımlandı.",
+    "Kütüphane ve dokümantasyon portalında 20 yeni rehber yayımlandı.",
+    "Eğitim takvimine göre yeni dönem atölyeleri 6 hafta sürecektir.",
+    "Müşteri memnuniyeti anketinde genel skor yüzde 80 olarak gerçekleşti.",
+    "Tevetoğluland bölgesinde yürütülen bakım çalışmaları 3 gün içinde tamamlanacaktır.",
+    "Müşteri memnuniyeti anketinde genel skor yüzde 83 olarak gerçekleşti.",
+    "Depo envanterinde toplam 375 adet standart ürün kalemi bulunmaktadır.",
+    "Depo envanterinde toplam 3709 adet standart ürün kalemi bulunmaktadır."
+  ],
+  "kayitlar": {
+    "ilgili_eposta": "mkisakurek251@musteri-mail.example",
+    "gizlilik_notu": "PRIVATE KEY",
+    "odeme_test": "4111-1175-5719-2853"
+  },
+  "meta": {
+    "sentetik": true,
+    "sablon": "egitim_v1"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "header": {
+    "subject": "Sentetik Kimlik Kayıt Formu",
+    "synthetic_flag": true,
+    "schema": "test_v2"
+  },
+  "paragraphs": [
+    "Yazılım sürüm 5.9.12 yayın takvimi onaylandı.",
+    "Kütüphane ve dokümantasyon portalında 47 yeni rehber yayımlandı."
+  ],
+  "items": [
+    {
+      "field": "sentetik_kimlik",
+      "content": "Kimlik: 99241651850"
+    },
+    {
+      "field": "sentetik_kimlik_2",
+      "content": "Kimlik: 99483966026"
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "dokuman_basligi": "Kamuya Açık İletişim Bilgisi",
+  "notlar": [
+    "Haftalık toplantıda 12 maddelik ürün yol haritası gözden geçirilmiştir.",
+    "Haftalık toplantıda 15 maddelik ürün yol haritası gözden geçirilmiştir.",
+    "Haftalık toplantıda 11 maddelik ürün yol haritası gözden geçirilmiştir.",
+    "Haftalık toplantıda 13 maddelik ürün yol haritası gözden geçirilmiştir.",
+    "Tüm genel sorularınız için yukarıdaki kurumsal iletişim adresimizi kullanabilirsiniz."
+  ],
+  "kayitlar": {
+    "genel_iletisim": "bilgi.bolge@ornekfirma.example"
+  },
+  "meta": {
+    "sentetik": true,
+    "sablon": "egitim_v1"
+  }
+}

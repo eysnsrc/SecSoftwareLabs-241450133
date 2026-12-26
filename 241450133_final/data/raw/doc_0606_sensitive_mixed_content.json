@@ -1,0 +1,33 @@
+{
+  "header": {
+    "subject": "Operasyon Toplantı Tutanağı",
+    "synthetic_flag": true,
+    "schema": "test_v2"
+  },
+  "paragraphs": [
+    "Kütüphane ve dokümantasyon portalında 33 yeni rehber yayımlandı.",
+    "Yaminview bölgesinde yürütülen bakım çalışmaları 12 gün içinde tamamlanacaktır.",
+    "Eğitim takvimine göre yeni dönem atölyeleri 2 hafta sürecektir.",
+    "Yazılım sürüm 4.0.1 yayın takvimi onaylandı.",
+    "Çorlustad bölgesinde yürütülen bakım çalışmaları 1 gün içinde tamamlanacaktır.",
+    "Müşteri memnuniyeti anketinde genel skor yüzde 79 olarak gerçekleşti.",
+    "Performans testlerinde ortalama yanıt süresi 208 ms olarak ölçüldü.",
+    "Müşteri memnuniyeti anketinde genel skor yüzde 86 olarak gerçekleşti.",
+    "Yazılım sürüm 2.0.0 yayın takvimi onaylandı.",
+    "Haftalık toplantıda 6 maddelik ürün yol haritası gözden geçirilmiştir."
+  ],
+  "items": [
+    {
+      "field": "ilgili_eposta",
+      "content": "kertas827@personel-kayit.test"
+    },
+    {
+      "field": "ilgili_telefon",
+      "content": "+90 500 976 21 59"
+    },
+    {
+      "field": "kimlik_no",
+      "content": "Kimlik: 99327379852"
+    }
+  ]
+}

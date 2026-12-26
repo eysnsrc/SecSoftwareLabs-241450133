@@ -1,0 +1,18 @@
+{
+  "dokuman_basligi": "Destek Ekibi Haftalık Günlük",
+  "notlar": [
+    "Yazılım sürüm 3.0.2 yayın takvimi onaylandı.",
+    "Depo envanterinde toplam 3655 adet standart ürün kalemi bulunmaktadır.",
+    "Eğitim takvimine göre yeni dönem atölyeleri 5 hafta sürecektir.",
+    "Depo envanterinde toplam 3234 adet standart ürün kalemi bulunmaktadır.",
+    "Lake Seyithan bölgesinde yürütülen bakım çalışmaları 10 gün içinde tamamlanacaktır."
+  ],
+  "kayitlar": {
+    "ilgili_telefon": "+90 500 220 68 72",
+    "gizlilik_notu": "CONFIDENTIAL"
+  },
+  "meta": {
+    "sentetik": true,
+    "sablon": "egitim_v1"
+  }
+}

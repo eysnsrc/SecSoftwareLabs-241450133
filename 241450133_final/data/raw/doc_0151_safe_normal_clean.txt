@@ -1,0 +1,10 @@
+=== Ofis Duyurusu ===
+Belge Tipi: Sentetik Rapor
+
+Lake Güzeyton bölgesinde yürütülen bakım çalışmaları 11 gün içinde tamamlanacaktır.
+Haftalık toplantıda 7 maddelik ürün yol haritası gözden geçirilmiştir.
+Depo envanterinde toplam 4182 adet standart ürün kalemi bulunmaktadır.
+Müşteri memnuniyeti anketinde genel skor yüzde 96 olarak gerçekleşti.
+- departman: Pazarlama
+- donem: 2026-Q4
+- durum: Tamamlandı

@@ -1,0 +1,21 @@
+{
+  "dokuman_basligi": "Kargo Lojistik Raporu",
+  "notlar": [
+    "Lake Nasfort bölgesinde yürütülen bakım çalışmaları 15 gün içinde tamamlanacaktır.",
+    "Performans testlerinde ortalama yanıt süresi 112 ms olarak ölçüldü.",
+    "Haftalık toplantıda 4 maddelik ürün yol haritası gözden geçirilmiştir.",
+    "Müşteri memnuniyeti anketinde genel skor yüzde 95 olarak gerçekleşti.",
+    "Müşteri memnuniyeti anketinde genel skor yüzde 78 olarak gerçekleşti.",
+    "Performans testlerinde ortalama yanıt süresi 66 ms olarak ölçüldü.",
+    "Müşteri memnuniyeti anketinde genel skor yüzde 77 olarak gerçekleşti."
+  ],
+  "kayitlar": {
+    "departman": "İnsan Kaynakları",
+    "donem": "2026-Q4",
+    "durum": "Yayınlandı"
+  },
+  "meta": {
+    "sentetik": true,
+    "sablon": "egitim_v1"
+  }
+}

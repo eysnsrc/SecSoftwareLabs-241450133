@@ -1,0 +1,7 @@
+=== Kamuya Açık İletişim Bilgisi ===
+Belge Tipi: Sentetik Rapor
+
+Haftalık toplantıda 6 maddelik ürün yol haritası gözden geçirilmiştir.
+Müşteri memnuniyeti anketinde genel skor yüzde 84 olarak gerçekleşti.
+Tüm genel sorularınız için yukarıdaki kurumsal iletişim adresimizi kullanabilirsiniz.
+- genel_iletisim: destek.istanbul80@ornekfirma.example

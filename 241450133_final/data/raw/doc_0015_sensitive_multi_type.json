@@ -1,0 +1,20 @@
+{
+  "dokuman_basligi": "Finansal İnceleme Raporu",
+  "notlar": [
+    "Müşteri memnuniyeti anketinde genel skor yüzde 85 olarak gerçekleşti.",
+    "Kütüphane ve dokümantasyon portalında 58 yeni rehber yayımlandı.",
+    "Depo envanterinde toplam 3151 adet standart ürün kalemi bulunmaktadır.",
+    "Performans testlerinde ortalama yanıt süresi 202 ms olarak ölçüldü.",
+    "Bu dosya STRICTLY INTERNAL olup kurum dışına aktarılamaz."
+  ],
+  "kayitlar": {
+    "eposta_1": "gunser55700@musteri-mail.example",
+    "kart_test_1": "4532-0179-7643-8153",
+    "siniflandirma": "HİZMETE ÖZEL",
+    "kimlik_test": "Kimlik: 99978403616"
+  },
+  "meta": {
+    "sentetik": true,
+    "sablon": "egitim_v1"
+  }
+}

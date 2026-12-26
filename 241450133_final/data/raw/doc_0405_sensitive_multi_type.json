@@ -1,0 +1,17 @@
+{
+  "dokuman_basligi": "Hassas Müşteri Dosyası",
+  "notlar": [
+    "Eğitim takvimine göre yeni dönem atölyeleri 4 hafta sürecektir.",
+    "Kütüphane ve dokümantasyon portalında 86 yeni rehber yayımlandı.",
+    "Bu dosya STRICTLY INTERNAL olup kurum dışına aktarılamaz."
+  ],
+  "kayitlar": {
+    "telefon_1": "+1 555 010 4083",
+    "kart_test_1": "4000-0038-8436-6044",
+    "siniflandirma": "RESTRICTED"
+  },
+  "meta": {
+    "sentetik": true,
+    "sablon": "egitim_v1"
+  }
+}

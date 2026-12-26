@@ -1,0 +1,8 @@
+=== Ofis Duyurusu ===
+Belge Tipi: Sentetik Rapor
+
+Besteside bölgesinde yürütülen bakım çalışmaları 21 gün içinde tamamlanacaktır.
+Kütüphane ve dokümantasyon portalında 21 yeni rehber yayımlandı.
+- departman: Pazarlama
+- donem: 2026-Q2
+- durum: Taslak

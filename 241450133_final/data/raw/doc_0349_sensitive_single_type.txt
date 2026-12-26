@@ -1,0 +1,5 @@
+=== Sentetik Ödeme Kaydı ===
+Belge Tipi: Sentetik Rapor
+
+Performans testlerinde ortalama yanıt süresi 42 ms olarak ölçüldü.
+- test_kart_1: 5105-1091-2565-2372

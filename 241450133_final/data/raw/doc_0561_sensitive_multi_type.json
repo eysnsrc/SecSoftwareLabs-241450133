@@ -1,0 +1,18 @@
+{
+  "dokuman_basligi": "Finansal İnceleme Raporu",
+  "notlar": [
+    "Port Alanalpport bölgesinde yürütülen bakım çalışmaları 10 gün içinde tamamlanacaktır.",
+    "Performans testlerinde ortalama yanıt süresi 163 ms olarak ölçüldü."
+  ],
+  "kayitlar": {
+    "eposta_1": "utarhan590@ic-yazisma.test",
+    "eposta_2": "yduran852@musteri-mail.example",
+    "eposta_3": "okturemisertas154@musteri-mail.example",
+    "siniflandirma": "API_KEY",
+    "kimlik_test": "Kimlik: 99121375692"
+  },
+  "meta": {
+    "sentetik": true,
+    "sablon": "egitim_v1"
+  }
+}

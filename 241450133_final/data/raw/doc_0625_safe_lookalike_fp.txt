@@ -1,0 +1,32 @@
+[DOKÜMAN BAŞLIĞI] Teknik Sürüm Günlüğü
+[ÖZET NOTLAR]
+
+Yazılım sürüm 1.14.3 yayın takvimi onaylandı.
+
+Eğitim takvimine göre yeni dönem atölyeleri 5 hafta sürecektir.
+
+Performans testlerinde ortalama yanıt süresi 211 ms olarak ölçüldü.
+
+Kütüphane ve dokümantasyon portalında 83 yeni rehber yayımlandı.
+
+Yazılım sürüm 8.1.6 yayın takvimi onaylandı.
+
+Haftalık toplantıda 18 maddelik ürün yol haritası gözden geçirilmiştir.
+
+Eğitim takvimine göre yeni dönem atölyeleri 4 hafta sürecektir.
+
+Yazılım sürüm 9.0.5 yayın takvimi onaylandı.
+
+Kütüphane ve dokümantasyon portalında 52 yeni rehber yayımlandı.
+
+Haftalık toplantıda 12 maddelik ürün yol haritası gözden geçirilmiştir.
+
+The secretary organized the quarterly public seminar in the internal meeting room.
+
+This brochure is not confidential and shares release date 2026-12-26 with version 4.12.2026.08.
+
+Detay Alanları:
+siparis_no_1 = Sipariş No: 8260-2925-4686-2723
+siparis_no_2 = Sipariş No: 9407-6642-0763-2719
+kargo_kodu = Kargo takip numaranız: 64787363478
+--- SON ---

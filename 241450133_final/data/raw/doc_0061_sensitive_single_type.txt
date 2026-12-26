@@ -1,0 +1,6 @@
+=== Sentetik Kimlik Kayıt Formu ===
+Belge Tipi: Sentetik Rapor
+
+Sezginside bölgesinde yürütülen bakım çalışmaları 28 gün içinde tamamlanacaktır.
+Performans testlerinde ortalama yanıt süresi 70 ms olarak ölçüldü.
+- sentetik_kimlik: Kimlik: 99341389950

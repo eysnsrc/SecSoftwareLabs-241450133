@@ -1,0 +1,24 @@
+{
+  "dokuman_basligi": "Ofis Duyurusu",
+  "notlar": [
+    "Performans testlerinde ortalama yanıt süresi 88 ms olarak ölçüldü.",
+    "Müşteri memnuniyeti anketinde genel skor yüzde 88 olarak gerçekleşti.",
+    "Yazılım sürüm 5.2.9 yayın takvimi onaylandı.",
+    "Müşteri memnuniyeti anketinde genel skor yüzde 96 olarak gerçekleşti.",
+    "Eğitim takvimine göre yeni dönem atölyeleri 2 hafta sürecektir.",
+    "Haftalık toplantıda 5 maddelik ürün yol haritası gözden geçirilmiştir.",
+    "Yazılım sürüm 2.5.18 yayın takvimi onaylandı.",
+    "Tümerside bölgesinde yürütülen bakım çalışmaları 3 gün içinde tamamlanacaktır.",
+    "Performans testlerinde ortalama yanıt süresi 159 ms olarak ölçüldü.",
+    "Kütüphane ve dokümantasyon portalında 16 yeni rehber yayımlandı."
+  ],
+  "kayitlar": {
+    "departman": "Pazarlama",
+    "donem": "2026-Q4",
+    "durum": "Taslak"
+  },
+  "meta": {
+    "sentetik": true,
+    "sablon": "egitim_v1"
+  }
+}

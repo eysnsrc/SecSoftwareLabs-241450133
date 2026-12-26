@@ -1,0 +1,25 @@
+{
+  "header": {
+    "subject": "Kargo Lojistik Raporu",
+    "synthetic_flag": true,
+    "schema": "test_v2"
+  },
+  "paragraphs": [
+    "Haftalık toplantıda 13 maddelik ürün yol haritası gözden geçirilmiştir.",
+    "Performans testlerinde ortalama yanıt süresi 161 ms olarak ölçüldü."
+  ],
+  "items": [
+    {
+      "field": "departman",
+      "content": "Pazarlama"
+    },
+    {
+      "field": "donem",
+      "content": "2026-Q3"
+    },
+    {
+      "field": "durum",
+      "content": "Yayınlandı"
+    }
+  ]
+}

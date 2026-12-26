@@ -1,0 +1,9 @@
+=== Güvenlik Olayı Özeti ===
+Belge Tipi: Sentetik Rapor
+
+Müşteri memnuniyeti anketinde genel skor yüzde 72 olarak gerçekleşti.
+Yazılım sürüm 1.13.17 yayın takvimi onaylandı.
+- eposta_1: uertas700@ic-yazisma.test
+- eposta_2: zemzemyuksel189@ic-yazisma.test
+- telefon_1: +90 500 236 75 55
+- kart_test_1: 4532-0125-1538-1444

@@ -1,0 +1,12 @@
+=== Destek Ekibi Haftalık Günlük ===
+Belge Tipi: Sentetik Rapor
+
+Haftalık toplantıda 11 maddelik ürün yol haritası gözden geçirilmiştir.
+Depo envanterinde toplam 3465 adet standart ürün kalemi bulunmaktadır.
+Performans testlerinde ortalama yanıt süresi 101 ms olarak ölçüldü.
+North Bilay bölgesinde yürütülen bakım çalışmaları 21 gün içinde tamamlanacaktır.
+Uluğbeyfurt bölgesinde yürütülen bakım çalışmaları 27 gün içinde tamamlanacaktır.
+Eğitim takvimine göre yeni dönem atölyeleri 3 hafta sürecektir.
+Performans testlerinde ortalama yanıt süresi 63 ms olarak ölçüldü.
+- ilgili_eposta: akdenizturgut560@musteri-mail.example
+- ilgili_telefon: +1 555 010 2743

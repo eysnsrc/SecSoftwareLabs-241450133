@@ -1,0 +1,8 @@
+=== Genel Faaliyet Özeti ===
+Belge Tipi: Sentetik Rapor
+
+West Seracettinmouth bölgesinde yürütülen bakım çalışmaları 26 gün içinde tamamlanacaktır.
+Eğitim takvimine göre yeni dönem atölyeleri 6 hafta sürecektir.
+- departman: Mühendislik
+- donem: 2026-Q1
+- durum: Tamamlandı

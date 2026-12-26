@@ -1,0 +1,22 @@
+{
+  "dokuman_basligi": "Güvenlik Olayı Özeti",
+  "notlar": [
+    "Şamaside bölgesinde yürütülen bakım çalışmaları 4 gün içinde tamamlanacaktır.",
+    "Haftalık toplantıda 18 maddelik ürün yol haritası gözden geçirilmiştir.",
+    "Performans testlerinde ortalama yanıt süresi 127 ms olarak ölçüldü.",
+    "Eğitim takvimine göre yeni dönem atölyeleri 4 hafta sürecektir."
+  ],
+  "kayitlar": {
+    "eposta_1": "dseven514@personel-kayit.test",
+    "eposta_2": "sahinbeykisakurek914@ic-yazisma.test",
+    "eposta_3": "akdenizmehdiye735@ic-yazisma.test",
+    "telefon_1": "+1 555 010 1025",
+    "telefon_2": "+90 500 576 90 25",
+    "kart_test_1": "4532016055830348",
+    "kimlik_test": "Kimlik: 99414488580"
+  },
+  "meta": {
+    "sentetik": true,
+    "sablon": "egitim_v1"
+  }
+}

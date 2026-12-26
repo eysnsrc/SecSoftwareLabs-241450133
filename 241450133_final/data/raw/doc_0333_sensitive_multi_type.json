@@ -1,0 +1,21 @@
+{
+  "dokuman_basligi": "Finansal İnceleme Raporu",
+  "notlar": [
+    "Müşteri memnuniyeti anketinde genel skor yüzde 74 olarak gerçekleşti.",
+    "Yazılım sürüm 3.11.0 yayın takvimi onaylandı.",
+    "Kütüphane ve dokümantasyon portalında 35 yeni rehber yayımlandı.",
+    "Eğitim takvimine göre yeni dönem atölyeleri 2 hafta sürecektir."
+  ],
+  "kayitlar": {
+    "telefon_1": "+90 500 881 22 59",
+    "telefon_2": "+90 500 881 27 61",
+    "kart_test_1": "4532019681579032",
+    "kart_test_2": "4111113555809960",
+    "siniflandirma": "TOP SECRET",
+    "kimlik_test": "Kimlik: 99273034614"
+  },
+  "meta": {
+    "sentetik": true,
+    "sablon": "egitim_v1"
+  }
+}

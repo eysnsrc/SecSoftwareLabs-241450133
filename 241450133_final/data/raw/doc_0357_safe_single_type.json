@@ -1,0 +1,14 @@
+{
+  "dokuman_basligi": "Bilgi Güvenliği Farkındalık Özeti",
+  "notlar": [
+    "Haftalık toplantıda 5 maddelik ürün yol haritası gözden geçirilmiştir.",
+    "Haftalık toplantıda 8 maddelik ürün yol haritası gözden geçirilmiştir.",
+    "Dokümanlarda INTERNAL etiketinin ne zaman kullanılacağı personel el kitabında anlatılmıştır.",
+    "Bu doküman herkese açık eğitim materyalidir; herhangi bir müşteri veya finansal kayıt içermez."
+  ],
+  "kayitlar": {},
+  "meta": {
+    "sentetik": true,
+    "sablon": "egitim_v1"
+  }
+}

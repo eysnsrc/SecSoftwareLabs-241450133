@@ -1,0 +1,21 @@
+{
+  "dokuman_basligi": "Finansal İnceleme Raporu",
+  "notlar": [
+    "Yazılım sürüm 3.15.16 yayın takvimi onaylandı.",
+    "Kütüphane ve dokümantasyon portalında 78 yeni rehber yayımlandı.",
+    "Performans testlerinde ortalama yanıt süresi 145 ms olarak ölçüldü.",
+    "West Alabezekburgh bölgesinde yürütülen bakım çalışmaları 3 gün içinde tamamlanacaktır.",
+    "Müşteri memnuniyeti anketinde genel skor yüzde 88 olarak gerçekleşti.",
+    "Kütüphane ve dokümantasyon portalında 45 yeni rehber yayımlandı.",
+    "Yazılım sürüm 6.1.1 yayın takvimi onaylandı."
+  ],
+  "kayitlar": {
+    "telefon_1": "+1 555 010 8060",
+    "siniflandirma": "CONFIDENTIAL",
+    "kimlik_test": "Kimlik: 99565060932"
+  },
+  "meta": {
+    "sentetik": true,
+    "sablon": "egitim_v1"
+  }
+}

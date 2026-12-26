@@ -1,0 +1,15 @@
+=== Seminer Bilgilendirme ===
+Belge Tipi: Sentetik Rapor
+
+Yazılım sürüm 5.15.15 yayın takvimi onaylandı.
+Müşteri memnuniyeti anketinde genel skor yüzde 91 olarak gerçekleşti.
+Eğitim takvimine göre yeni dönem atölyeleri 6 hafta sürecektir.
+Kütüphane ve dokümantasyon portalında 52 yeni rehber yayımlandı.
+Haftalık toplantıda 10 maddelik ürün yol haritası gözden geçirilmiştir.
+Haftalık toplantıda 12 maddelik ürün yol haritası gözden geçirilmiştir.
+Müşteri memnuniyeti anketinde genel skor yüzde 86 olarak gerçekleşti.
+The secretary organized the quarterly public seminar in the internal meeting room.
+This brochure is not confidential and shares release date 2026-12-26 with version 4.12.2026.08.
+Bu açıklama eğitim amaçlı örnek içerir; gizli değildir.
+- siparis_no_1: Sipariş No: 8127-5156-2779-6306
+- kargo_kodu: Kargo takip numaranız: 54716567787

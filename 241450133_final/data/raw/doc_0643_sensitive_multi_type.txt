@@ -1,0 +1,17 @@
+[DOKÜMAN BAŞLIĞI] Finansal İnceleme Raporu
+[ÖZET NOTLAR]
+
+Lake Tali bölgesinde yürütülen bakım çalışmaları 6 gün içinde tamamlanacaktır.
+
+Performans testlerinde ortalama yanıt süresi 161 ms olarak ölçüldü.
+
+Yazılım sürüm 8.9.8 yayın takvimi onaylandı.
+
+Performans testlerinde ortalama yanıt süresi 37 ms olarak ölçüldü.
+
+Detay Alanları:
+telefon_1 = +90 500 443 35 74
+telefon_2 = +1 555 010 5186
+kart_test_1 = 4000-0025-4853-6265
+kart_test_2 = 4000-0047-2386-4108
+--- SON ---

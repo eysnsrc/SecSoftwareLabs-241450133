@@ -1,0 +1,15 @@
+{
+  "dokuman_basligi": "Kamuya Açık İletişim Bilgisi",
+  "notlar": [
+    "Eğitim takvimine göre yeni dönem atölyeleri 6 hafta sürecektir.",
+    "Performans testlerinde ortalama yanıt süresi 239 ms olarak ölçüldü.",
+    "Tüm genel sorularınız için yukarıdaki kurumsal iletişim adresimizi kullanabilirsiniz."
+  ],
+  "kayitlar": {
+    "genel_iletisim": "basin.genel@ornekfirma.example"
+  },
+  "meta": {
+    "sentetik": true,
+    "sablon": "egitim_v1"
+  }
+}

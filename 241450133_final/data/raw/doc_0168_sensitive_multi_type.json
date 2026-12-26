@@ -1,0 +1,24 @@
+{
+  "dokuman_basligi": "Finansal İnceleme Raporu",
+  "notlar": [
+    "Performans testlerinde ortalama yanıt süresi 139 ms olarak ölçüldü.",
+    "Performans testlerinde ortalama yanıt süresi 211 ms olarak ölçüldü.",
+    "Depo envanterinde toplam 3741 adet standart ürün kalemi bulunmaktadır.",
+    "Eğitim takvimine göre yeni dönem atölyeleri 2 hafta sürecektir.",
+    "Kütüphane ve dokümantasyon portalında 20 yeni rehber yayımlandı.",
+    "Depo envanterinde toplam 1077 adet standart ürün kalemi bulunmaktadır.",
+    "Performans testlerinde ortalama yanıt süresi 24 ms olarak ölçüldü.",
+    "Bu dosya STRICTLY INTERNAL olup kurum dışına aktarılamaz."
+  ],
+  "kayitlar": {
+    "eposta_1": "uakcay632@musteri-mail.example",
+    "eposta_2": "nurey87607@ic-yazisma.test",
+    "telefon_1": "+90 500 885 45 35",
+    "siniflandirma": "TOP SECRET",
+    "kimlik_test": "Kimlik: 99718637516"
+  },
+  "meta": {
+    "sentetik": true,
+    "sablon": "egitim_v1"
+  }
+}

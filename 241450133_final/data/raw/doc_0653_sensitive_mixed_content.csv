@@ -1,0 +1,11 @@
+bolum,kategori,veri,durum
+ozet,ilgili_eposta,karadenizsehreban265@musteri-mail.example,aktif
+ozet,ilgili_telefon,+90 500 559 10 26,aktif
+ozet,odeme_test,4532-0152-4055-3641,aktif
+aciklama,satir_1,Depo envanterinde toplam 2563 adet standart ürün kalemi bulunmaktadır.,bilgi
+aciklama,satir_2,Depo envanterinde toplam 3183 adet standart ürün kalemi bulunmaktadır.,bilgi
+aciklama,satir_3,Yazılım sürüm 7.0.18 yayın takvimi onaylandı.,bilgi
+aciklama,satir_4,Haftalık toplantıda 7 maddelik ürün yol haritası gözden geçirilmiştir.,bilgi
+aciklama,satir_5,Yazılım sürüm 8.11.7 yayın takvimi onaylandı.,bilgi
+aciklama,satir_6,Çamurcuoğluland bölgesinde yürütülen bakım çalışmaları 6 gün içinde tamamlanacaktır.,bilgi
+aciklama,satir_7,Performans testlerinde ortalama yanıt süresi 163 ms olarak ölçüldü.,bilgi

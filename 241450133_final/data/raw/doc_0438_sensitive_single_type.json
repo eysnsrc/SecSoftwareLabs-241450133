@@ -1,0 +1,15 @@
+{
+  "dokuman_basligi": "Sentetik Ödeme Kaydı",
+  "notlar": [
+    "Yazılım sürüm 9.9.3 yayın takvimi onaylandı.",
+    "Yazılım sürüm 7.10.5 yayın takvimi onaylandı.",
+    "Yazılım sürüm 1.13.2 yayın takvimi onaylandı."
+  ],
+  "kayitlar": {
+    "test_kart_1": "5105108860849078"
+  },
+  "meta": {
+    "sentetik": true,
+    "sablon": "egitim_v1"
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "dokuman_basligi": "Hassas Müşteri Dosyası",
+  "notlar": [
+    "Kütüphane ve dokümantasyon portalında 68 yeni rehber yayımlandı.",
+    "Müşteri memnuniyeti anketinde genel skor yüzde 76 olarak gerçekleşti."
+  ],
+  "kayitlar": {
+    "eposta_1": "asudumanli604@musteri-mail.example",
+    "eposta_2": "yolalsakarya44@ozel-iletisim.example",
+    "kart_test_1": "5105-1027-7402-5883",
+    "kart_test_2": "4532-0181-2259-5722",
+    "siniflandirma": "RESTRICTED"
+  },
+  "meta": {
+    "sentetik": true,
+    "sablon": "egitim_v1"
+  }
+}

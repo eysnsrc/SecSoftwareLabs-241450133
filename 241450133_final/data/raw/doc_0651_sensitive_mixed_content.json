@@ -1,0 +1,32 @@
+{
+  "header": {
+    "subject": "Proje Durum ve İletişim Özeti",
+    "synthetic_flag": true,
+    "schema": "test_v2"
+  },
+  "paragraphs": [
+    "Depo envanterinde toplam 3497 adet standart ürün kalemi bulunmaktadır.",
+    "Performans testlerinde ortalama yanıt süresi 28 ms olarak ölçüldü.",
+    "Kütüphane ve dokümantasyon portalında 21 yeni rehber yayımlandı.",
+    "Yazılım sürüm 1.1.16 yayın takvimi onaylandı.",
+    "Haftalık toplantıda 17 maddelik ürün yol haritası gözden geçirilmiştir.",
+    "Depo envanterinde toplam 3414 adet standart ürün kalemi bulunmaktadır.",
+    "Depo envanterinde toplam 4451 adet standart ürün kalemi bulunmaktadır.",
+    "Depo envanterinde toplam 3516 adet standart ürün kalemi bulunmaktadır.",
+    "Depo envanterinde toplam 2544 adet standart ürün kalemi bulunmaktadır."
+  ],
+  "items": [
+    {
+      "field": "gizlilik_notu",
+      "content": "CONFIDENTIAL"
+    },
+    {
+      "field": "gizlilik_notu",
+      "content": "CONFIDENTIAL"
+    },
+    {
+      "field": "ilgili_telefon",
+      "content": "+90 500 447 82 33"
+    }
+  ]
+}

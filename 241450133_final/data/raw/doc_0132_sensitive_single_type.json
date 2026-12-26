@@ -1,0 +1,13 @@
+{
+  "dokuman_basligi": "Sentetik Ödeme Kaydı",
+  "notlar": [
+    "Performans testlerinde ortalama yanıt süresi 225 ms olarak ölçüldü."
+  ],
+  "kayitlar": {
+    "test_kart_1": "5105-1057-6205-5549"
+  },
+  "meta": {
+    "sentetik": true,
+    "sablon": "egitim_v1"
+  }
+}

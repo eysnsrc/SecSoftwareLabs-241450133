@@ -1,0 +1,23 @@
+{
+  "dokuman_basligi": "Hassas Müşteri Dosyası",
+  "notlar": [
+    "Eğitim takvimine göre yeni dönem atölyeleri 2 hafta sürecektir.",
+    "Kütüphane ve dokümantasyon portalında 69 yeni rehber yayımlandı.",
+    "Depo envanterinde toplam 4038 adet standart ürün kalemi bulunmaktadır.",
+    "Eğitim takvimine göre yeni dönem atölyeleri 4 hafta sürecektir.",
+    "Yazılım sürüm 1.5.8 yayın takvimi onaylandı.",
+    "Eğitim takvimine göre yeni dönem atölyeleri 3 hafta sürecektir.",
+    "Tevetoğluton bölgesinde yürütülen bakım çalışmaları 3 gün içinde tamamlanacaktır.",
+    "Depo envanterinde toplam 2010 adet standart ürün kalemi bulunmaktadır.",
+    "Performans testlerinde ortalama yanıt süresi 226 ms olarak ölçüldü.",
+    "Kütüphane ve dokümantasyon portalında 36 yeni rehber yayımlandı."
+  ],
+  "kayitlar": {
+    "telefon_1": "+90 500 653 47 68",
+    "kart_test_1": "4000001722240504"
+  },
+  "meta": {
+    "sentetik": true,
+    "sablon": "egitim_v1"
+  }
+}

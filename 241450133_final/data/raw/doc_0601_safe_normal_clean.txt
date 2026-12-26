@@ -1,0 +1,22 @@
+[DOKÜMAN BAŞLIĞI] Sürüm Notları
+[ÖZET NOTLAR]
+
+Müşteri memnuniyeti anketinde genel skor yüzde 97 olarak gerçekleşti.
+
+Haftalık toplantıda 18 maddelik ürün yol haritası gözden geçirilmiştir.
+
+Haftalık toplantıda 8 maddelik ürün yol haritası gözden geçirilmiştir.
+
+Haftalık toplantıda 18 maddelik ürün yol haritası gözden geçirilmiştir.
+
+Yılmaztown bölgesinde yürütülen bakım çalışmaları 15 gün içinde tamamlanacaktır.
+
+Performans testlerinde ortalama yanıt süresi 96 ms olarak ölçüldü.
+
+Yazılım sürüm 7.1.4 yayın takvimi onaylandı.
+
+Detay Alanları:
+departman = Lojistik
+donem = 2026-Q3
+durum = Yayınlandı
+--- SON ---

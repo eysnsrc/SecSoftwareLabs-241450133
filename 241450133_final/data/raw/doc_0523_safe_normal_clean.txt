@@ -1,0 +1,16 @@
+=== Sürüm Notları ===
+Belge Tipi: Sentetik Rapor
+
+Performans testlerinde ortalama yanıt süresi 198 ms olarak ölçüldü.
+Haftalık toplantıda 7 maddelik ürün yol haritası gözden geçirilmiştir.
+Kütüphane ve dokümantasyon portalında 52 yeni rehber yayımlandı.
+Müşteri memnuniyeti anketinde genel skor yüzde 91 olarak gerçekleşti.
+Depo envanterinde toplam 731 adet standart ürün kalemi bulunmaktadır.
+Haftalık toplantıda 7 maddelik ürün yol haritası gözden geçirilmiştir.
+Performans testlerinde ortalama yanıt süresi 41 ms olarak ölçüldü.
+Müşteri memnuniyeti anketinde genel skor yüzde 76 olarak gerçekleşti.
+Müşteri memnuniyeti anketinde genel skor yüzde 80 olarak gerçekleşti.
+Depo envanterinde toplam 1452 adet standart ürün kalemi bulunmaktadır.
+- departman: İnsan Kaynakları
+- donem: 2026-Q3
+- durum: Tamamlandı

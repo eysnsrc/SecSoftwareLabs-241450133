@@ -1,0 +1,14 @@
+{
+  "dokuman_basligi": "Sentetik Ödeme Kaydı",
+  "notlar": [
+    "Eğitim takvimine göre yeni dönem atölyeleri 5 hafta sürecektir."
+  ],
+  "kayitlar": {
+    "test_kart_1": "4111-1157-7594-9294",
+    "test_kart_2": "5105-1062-0533-6454"
+  },
+  "meta": {
+    "sentetik": true,
+    "sablon": "egitim_v1"
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "dokuman_basligi": "Proje Durum ve İletişim Özeti",
+  "notlar": [
+    "Kütüphane ve dokümantasyon portalında 47 yeni rehber yayımlandı.",
+    "Depo envanterinde toplam 3420 adet standart ürün kalemi bulunmaktadır.",
+    "Müşteri memnuniyeti anketinde genel skor yüzde 96 olarak gerçekleşti.",
+    "Müşteri memnuniyeti anketinde genel skor yüzde 96 olarak gerçekleşti.",
+    "Performans testlerinde ortalama yanıt süresi 230 ms olarak ölçüldü."
+  ],
+  "kayitlar": {
+    "ilgili_eposta": "sevketfeza56101@personel-kayit.test",
+    "gizlilik_notu": "RESTRICTED"
+  },
+  "meta": {
+    "sentetik": true,
+    "sablon": "egitim_v1"
+  }
+}

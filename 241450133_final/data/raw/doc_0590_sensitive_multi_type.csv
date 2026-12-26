@@ -1,0 +1,16 @@
+bolum,kategori,veri,durum
+ozet,eposta_1,pduran803@musteri-mail.example,aktif
+ozet,eposta_2,taranci45601@musteri-mail.example,aktif
+ozet,telefon_1,+90 500 603 78 20,aktif
+ozet,siniflandirma,RESTRICTED,aktif
+ozet,kimlik_test,Kimlik: 99590099280,aktif
+aciklama,satir_1,Haftalık toplantıda 7 maddelik ürün yol haritası gözden geçirilmiştir.,bilgi
+aciklama,satir_2,Performans testlerinde ortalama yanıt süresi 153 ms olarak ölçüldü.,bilgi
+aciklama,satir_3,Yazılım sürüm 8.2.14 yayın takvimi onaylandı.,bilgi
+aciklama,satir_4,Selâtinfurt bölgesinde yürütülen bakım çalışmaları 11 gün içinde tamamlanacaktır.,bilgi
+aciklama,satir_5,Performans testlerinde ortalama yanıt süresi 85 ms olarak ölçüldü.,bilgi
+aciklama,satir_6,Eğitim takvimine göre yeni dönem atölyeleri 2 hafta sürecektir.,bilgi
+aciklama,satir_7,Performans testlerinde ortalama yanıt süresi 221 ms olarak ölçüldü.,bilgi
+aciklama,satir_8,Yazılım sürüm 7.15.5 yayın takvimi onaylandı.,bilgi
+aciklama,satir_9,Müşteri memnuniyeti anketinde genel skor yüzde 88 olarak gerçekleşti.,bilgi
+aciklama,satir_10,Haftalık toplantıda 5 maddelik ürün yol haritası gözden geçirilmiştir.,bilgi

@@ -1,0 +1,18 @@
+bolum,kategori,veri,durum
+ozet,ofis_iletisim_1,kariyer.genel@kamu-bilgi.example,aktif
+ozet,ofis_iletisim_2,iletisim.satis@sentetik.test,aktif
+ozet,ofis_iletisim_3,iletisim.ankara51@demo-kurum.example,aktif
+ozet,ofis_iletisim_4,bilgi.satis@sentetik.test,aktif
+ozet,ofis_iletisim_5,basin.istanbul@egitim.test,aktif
+aciklama,satir_1,Kütüphane ve dokümantasyon portalında 74 yeni rehber yayımlandı.,bilgi
+aciklama,satir_2,Yazılım sürüm 4.2.13 yayın takvimi onaylandı.,bilgi
+aciklama,satir_3,West Yurtseven bölgesinde yürütülen bakım çalışmaları 13 gün içinde tamamlanacaktır.,bilgi
+aciklama,satir_4,Müşteri memnuniyeti anketinde genel skor yüzde 81 olarak gerçekleşti.,bilgi
+aciklama,satir_5,Kütüphane ve dokümantasyon portalında 18 yeni rehber yayımlandı.,bilgi
+aciklama,satir_6,Kütüphane ve dokümantasyon portalında 15 yeni rehber yayımlandı.,bilgi
+aciklama,satir_7,Yazılım sürüm 9.11.1 yayın takvimi onaylandı.,bilgi
+aciklama,satir_8,Yazılım sürüm 7.1.10 yayın takvimi onaylandı.,bilgi
+aciklama,satir_9,Eğitim takvimine göre yeni dönem atölyeleri 3 hafta sürecektir.,bilgi
+aciklama,satir_10,Performans testlerinde ortalama yanıt süresi 52 ms olarak ölçüldü.,bilgi
+aciklama,satir_11,Performans testlerinde ortalama yanıt süresi 39 ms olarak ölçüldü.,bilgi
+aciklama,satir_12,Aşağıdaki genel müdürlük ve şube adresleri web sitemizde herkese açık olarak yayımlanmaktadır.,bilgi

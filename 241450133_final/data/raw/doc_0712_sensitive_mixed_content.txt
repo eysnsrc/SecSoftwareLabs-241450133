@@ -1,0 +1,25 @@
+[DOKÜMAN BAŞLIĞI] Destek Ekibi Haftalık Günlük
+[ÖZET NOTLAR]
+
+Haftalık toplantıda 18 maddelik ürün yol haritası gözden geçirilmiştir.
+
+Haftalık toplantıda 9 maddelik ürün yol haritası gözden geçirilmiştir.
+
+Müşteri memnuniyeti anketinde genel skor yüzde 73 olarak gerçekleşti.
+
+Haftalık toplantıda 13 maddelik ürün yol haritası gözden geçirilmiştir.
+
+Kütüphane ve dokümantasyon portalında 27 yeni rehber yayımlandı.
+
+Haftalık toplantıda 18 maddelik ürün yol haritası gözden geçirilmiştir.
+
+Haftalık toplantıda 9 maddelik ürün yol haritası gözden geçirilmiştir.
+
+Depo envanterinde toplam 920 adet standart ürün kalemi bulunmaktadır.
+
+Performans testlerinde ortalama yanıt süresi 234 ms olarak ölçüldü.
+
+Detay Alanları:
+gizlilik_notu = PASSWORD
+odeme_test = 4000-0041-1287-4528
+--- SON ---

@@ -1,0 +1,27 @@
+[DOKÜMAN BAŞLIĞI] Hassas Müşteri Dosyası
+[ÖZET NOTLAR]
+
+Performans testlerinde ortalama yanıt süresi 84 ms olarak ölçüldü.
+
+East Tanhanville bölgesinde yürütülen bakım çalışmaları 6 gün içinde tamamlanacaktır.
+
+Depo envanterinde toplam 2759 adet standart ürün kalemi bulunmaktadır.
+
+Yazılım sürüm 3.12.14 yayın takvimi onaylandı.
+
+Müşteri memnuniyeti anketinde genel skor yüzde 91 olarak gerçekleşti.
+
+Depo envanterinde toplam 2235 adet standart ürün kalemi bulunmaktadır.
+
+Depo envanterinde toplam 3718 adet standart ürün kalemi bulunmaktadır.
+
+Kütüphane ve dokümantasyon portalında 45 yeni rehber yayımlandı.
+
+Depo envanterinde toplam 1953 adet standart ürün kalemi bulunmaktadır.
+
+Eğitim takvimine göre yeni dönem atölyeleri 3 hafta sürecektir.
+
+Detay Alanları:
+telefon_1 = +90 500 357 98 10
+kimlik_test = Kimlik: 99169332800
+--- SON ---

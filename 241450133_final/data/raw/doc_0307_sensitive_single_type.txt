@@ -1,0 +1,7 @@
+=== Sentetik Ödeme Kaydı ===
+Belge Tipi: Sentetik Rapor
+
+Performans testlerinde ortalama yanıt süresi 83 ms olarak ölçüldü.
+Port Müşüre bölgesinde yürütülen bakım çalışmaları 22 gün içinde tamamlanacaktır.
+Eğitim takvimine göre yeni dönem atölyeleri 6 hafta sürecektir.
+- test_kart_1: 4000-0028-7950-8305

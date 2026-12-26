@@ -1,0 +1,24 @@
+{
+  "dokuman_basligi": "Güvenlik Olayı Özeti",
+  "notlar": [
+    "Kütüphane ve dokümantasyon portalında 36 yeni rehber yayımlandı.",
+    "Yazılım sürüm 3.2.18 yayın takvimi onaylandı.",
+    "Depo envanterinde toplam 652 adet standart ürün kalemi bulunmaktadır.",
+    "Depo envanterinde toplam 2246 adet standart ürün kalemi bulunmaktadır.",
+    "Yazılım sürüm 9.8.6 yayın takvimi onaylandı.",
+    "Çamurcuoğluview bölgesinde yürütülen bakım çalışmaları 23 gün içinde tamamlanacaktır.",
+    "Performans testlerinde ortalama yanıt süresi 192 ms olarak ölçüldü.",
+    "Bu dosya STRICTLY INTERNAL olup kurum dışına aktarılamaz."
+  ],
+  "kayitlar": {
+    "eposta_1": "minibesafak884@musteri-mail.example",
+    "eposta_2": "ecorlu452@ozel-iletisim.example",
+    "eposta_3": "idiris55290@personel-kayit.test",
+    "kart_test_1": "4532-0175-8030-4684",
+    "siniflandirma": "HİZMETE ÖZEL"
+  },
+  "meta": {
+    "sentetik": true,
+    "sablon": "egitim_v1"
+  }
+}

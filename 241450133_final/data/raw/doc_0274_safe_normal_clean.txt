@@ -1,0 +1,8 @@
+=== Sürüm Notları ===
+Belge Tipi: Sentetik Rapor
+
+Depo envanterinde toplam 3836 adet standart ürün kalemi bulunmaktadır.
+Eğitim takvimine göre yeni dönem atölyeleri 3 hafta sürecektir.
+- departman: Pazarlama
+- donem: 2026-Q3
+- durum: Yayınlandı

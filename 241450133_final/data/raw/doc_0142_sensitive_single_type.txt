@@ -1,0 +1,9 @@
+=== Özel Müşteri E-posta Listesi ===
+Belge Tipi: Sentetik Rapor
+
+Depo envanterinde toplam 4064 adet standart ürün kalemi bulunmaktadır.
+- musteri_1: aguclu208@ic-yazisma.test
+- musteri_2: sucaettin66863@ozel-iletisim.example
+- musteri_3: dursadiyebilgin954@ozel-iletisim.example
+- musteri_4: algis70948@personel-kayit.test
+- musteri_5: qsama826@personel-kayit.test

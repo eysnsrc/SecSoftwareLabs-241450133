@@ -1,0 +1,20 @@
+{
+  "dokuman_basligi": "Destek Ekibi Haftalık Günlük",
+  "notlar": [
+    "Haftalık toplantıda 6 maddelik ürün yol haritası gözden geçirilmiştir.",
+    "Eğitim takvimine göre yeni dönem atölyeleri 4 hafta sürecektir.",
+    "Haftalık toplantıda 18 maddelik ürün yol haritası gözden geçirilmiştir.",
+    "Müşteri memnuniyeti anketinde genel skor yüzde 78 olarak gerçekleşti.",
+    "Eğitim takvimine göre yeni dönem atölyeleri 2 hafta sürecektir.",
+    "Performans testlerinde ortalama yanıt süresi 147 ms olarak ölçüldü."
+  ],
+  "kayitlar": {
+    "ilgili_telefon": "+90 500 304 63 61",
+    "gizlilik_notu": "API_KEY",
+    "kimlik_no": "Kimlik: 99082973760"
+  },
+  "meta": {
+    "sentetik": true,
+    "sablon": "egitim_v1"
+  }
+}

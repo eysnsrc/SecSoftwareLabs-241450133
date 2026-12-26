@@ -1,0 +1,21 @@
+{
+  "dokuman_basligi": "Sipariş ve Kargo Takip Listesi",
+  "notlar": [
+    "Çağlarborough bölgesinde yürütülen bakım çalışmaları 7 gün içinde tamamlanacaktır.",
+    "Kütüphane ve dokümantasyon portalında 21 yeni rehber yayımlandı.",
+    "Kütüphane ve dokümantasyon portalında 84 yeni rehber yayımlandı.",
+    "Depo envanterinde toplam 985 adet standart ürün kalemi bulunmaktadır.",
+    "The secretary organized the quarterly public seminar in the internal meeting room.",
+    "This brochure is not confidential and shares release date 2026-12-26 with version 4.12.2026.08.",
+    "Bu açıklama eğitim amaçlı örnek içerir; gizli değildir."
+  ],
+  "kayitlar": {
+    "siparis_no_1": "Sipariş No: 1204-1813-5998-9892",
+    "siparis_no_2": "Sipariş No: 2117-0889-4801-8649",
+    "kargo_kodu": "Kargo takip numaranız: 33286486813"
+  },
+  "meta": {
+    "sentetik": true,
+    "sablon": "egitim_v1"
+  }
+}

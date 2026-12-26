@@ -1,0 +1,5 @@
+=== Sentetik Ödeme Kaydı ===
+Belge Tipi: Sentetik Rapor
+
+Kütüphane ve dokümantasyon portalında 72 yeni rehber yayımlandı.
+- test_kart_1: 4532-0144-7264-9086

@@ -1,0 +1,18 @@
+{
+  "dokuman_basligi": "Genel Faaliyet Özeti",
+  "notlar": [
+    "Haftalık toplantıda 3 maddelik ürün yol haritası gözden geçirilmiştir.",
+    "Müşteri memnuniyeti anketinde genel skor yüzde 87 olarak gerçekleşti.",
+    "Depo envanterinde toplam 2339 adet standart ürün kalemi bulunmaktadır.",
+    "Eğitim takvimine göre yeni dönem atölyeleri 3 hafta sürecektir."
+  ],
+  "kayitlar": {
+    "departman": "İnsan Kaynakları",
+    "donem": "2026-Q4",
+    "durum": "Yayınlandı"
+  },
+  "meta": {
+    "sentetik": true,
+    "sablon": "egitim_v1"
+  }
+}

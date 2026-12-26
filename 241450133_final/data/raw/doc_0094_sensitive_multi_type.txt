@@ -1,0 +1,16 @@
+=== Hassas Müşteri Dosyası ===
+Belge Tipi: Sentetik Rapor
+
+Depo envanterinde toplam 1576 adet standart ürün kalemi bulunmaktadır.
+Eğitim takvimine göre yeni dönem atölyeleri 2 hafta sürecektir.
+Eğitim takvimine göre yeni dönem atölyeleri 6 hafta sürecektir.
+Kütüphane ve dokümantasyon portalında 89 yeni rehber yayımlandı.
+Müşteri memnuniyeti anketinde genel skor yüzde 93 olarak gerçekleşti.
+Performans testlerinde ortalama yanıt süresi 234 ms olarak ölçüldü.
+Müşteri memnuniyeti anketinde genel skor yüzde 97 olarak gerçekleşti.
+Bu dosya STRICTLY INTERNAL olup kurum dışına aktarılamaz.
+- eposta_1: adurmus214@musteri-mail.example
+- telefon_1: +90 500 264 46 97
+- telefon_2: +90 500 959 17 98
+- siniflandirma: PASSWORD
+- kimlik_test: Kimlik: 99805719828

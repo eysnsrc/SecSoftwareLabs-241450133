@@ -1,0 +1,20 @@
+{
+  "dokuman_basligi": "Kamuya Açık İletişim Bilgisi",
+  "notlar": [
+    "Depo envanterinde toplam 2418 adet standart ürün kalemi bulunmaktadır.",
+    "Müşteri memnuniyeti anketinde genel skor yüzde 96 olarak gerçekleşti.",
+    "Lake Ecemiş bölgesinde yürütülen bakım çalışmaları 5 gün içinde tamamlanacaktır.",
+    "Haftalık toplantıda 18 maddelik ürün yol haritası gözden geçirilmiştir.",
+    "Kütüphane ve dokümantasyon portalında 51 yeni rehber yayımlandı.",
+    "Haftalık toplantıda 17 maddelik ürün yol haritası gözden geçirilmiştir.",
+    "Performans testlerinde ortalama yanıt süresi 66 ms olarak ölçüldü.",
+    "Tüm genel sorularınız için yukarıdaki kurumsal iletişim adresimizi kullanabilirsiniz."
+  ],
+  "kayitlar": {
+    "genel_iletisim": "basvuru.satis@ornekfirma.example"
+  },
+  "meta": {
+    "sentetik": true,
+    "sablon": "egitim_v1"
+  }
+}

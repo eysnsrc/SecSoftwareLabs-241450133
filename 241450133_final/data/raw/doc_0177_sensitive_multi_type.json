@@ -1,0 +1,19 @@
+{
+  "dokuman_basligi": "Güvenlik Olayı Özeti",
+  "notlar": [
+    "Kütüphane ve dokümantasyon portalında 18 yeni rehber yayımlandı.",
+    "Depo envanterinde toplam 3254 adet standart ürün kalemi bulunmaktadır.",
+    "Bu dosya STRICTLY INTERNAL olup kurum dışına aktarılamaz."
+  ],
+  "kayitlar": {
+    "eposta_1": "wdurmus821@personel-kayit.test",
+    "telefon_1": "+90 500 777 73 72",
+    "telefon_2": "+90 500 655 53 79",
+    "kart_test_1": "4000006167567709",
+    "siniflandirma": "TOP SECRET"
+  },
+  "meta": {
+    "sentetik": true,
+    "sablon": "egitim_v1"
+  }
+}

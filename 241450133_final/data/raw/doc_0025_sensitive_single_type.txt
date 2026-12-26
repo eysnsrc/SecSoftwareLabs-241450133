@@ -1,0 +1,8 @@
+=== Sentetik Ödeme Kaydı ===
+Belge Tipi: Sentetik Rapor
+
+New Elvan bölgesinde yürütülen bakım çalışmaları 13 gün içinde tamamlanacaktır.
+Kütüphane ve dokümantasyon portalında 20 yeni rehber yayımlandı.
+Müşteri memnuniyeti anketinde genel skor yüzde 83 olarak gerçekleşti.
+- test_kart_1: 4000-0089-3246-0954
+- test_kart_2: 4532-0121-8518-8889

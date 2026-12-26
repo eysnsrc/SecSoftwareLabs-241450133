@@ -1,0 +1,21 @@
+{
+  "dokuman_basligi": "Genel Faaliyet Özeti",
+  "notlar": [
+    "Performans testlerinde ortalama yanıt süresi 82 ms olarak ölçüldü.",
+    "Yazılım sürüm 2.6.10 yayın takvimi onaylandı.",
+    "Haftalık toplantıda 8 maddelik ürün yol haritası gözden geçirilmiştir.",
+    "Yazılım sürüm 4.15.8 yayın takvimi onaylandı.",
+    "Performans testlerinde ortalama yanıt süresi 43 ms olarak ölçüldü.",
+    "Yazılım sürüm 5.7.11 yayın takvimi onaylandı.",
+    "Depo envanterinde toplam 2596 adet standart ürün kalemi bulunmaktadır."
+  ],
+  "kayitlar": {
+    "departman": "Pazarlama",
+    "donem": "2026-Q3",
+    "durum": "Yayınlandı"
+  },
+  "meta": {
+    "sentetik": true,
+    "sablon": "egitim_v1"
+  }
+}

@@ -1,0 +1,28 @@
+[DOKÜMAN BAŞLIĞI] Ofis Duyurusu
+[ÖZET NOTLAR]
+
+Performans testlerinde ortalama yanıt süresi 167 ms olarak ölçüldü.
+
+Haftalık toplantıda 7 maddelik ürün yol haritası gözden geçirilmiştir.
+
+Eğitim takvimine göre yeni dönem atölyeleri 6 hafta sürecektir.
+
+Performans testlerinde ortalama yanıt süresi 163 ms olarak ölçüldü.
+
+Kütüphane ve dokümantasyon portalında 37 yeni rehber yayımlandı.
+
+Depo envanterinde toplam 533 adet standart ürün kalemi bulunmaktadır.
+
+Performans testlerinde ortalama yanıt süresi 65 ms olarak ölçüldü.
+
+Müşteri memnuniyeti anketinde genel skor yüzde 77 olarak gerçekleşti.
+
+Depo envanterinde toplam 3484 adet standart ürün kalemi bulunmaktadır.
+
+Depo envanterinde toplam 210 adet standart ürün kalemi bulunmaktadır.
+
+Detay Alanları:
+departman = İnsan Kaynakları
+donem = 2026-Q4
+durum = Yayınlandı
+--- SON ---

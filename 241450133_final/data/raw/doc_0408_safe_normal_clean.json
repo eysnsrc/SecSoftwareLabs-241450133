@@ -1,0 +1,21 @@
+{
+  "dokuman_basligi": "Kargo Lojistik Raporu",
+  "notlar": [
+    "Yazılım sürüm 4.1.20 yayın takvimi onaylandı.",
+    "West Taygan bölgesinde yürütülen bakım çalışmaları 2 gün içinde tamamlanacaktır.",
+    "Yazılım sürüm 8.1.1 yayın takvimi onaylandı.",
+    "Yazılım sürüm 4.4.4 yayın takvimi onaylandı.",
+    "Eğitim takvimine göre yeni dönem atölyeleri 4 hafta sürecektir.",
+    "Müşteri memnuniyeti anketinde genel skor yüzde 96 olarak gerçekleşti.",
+    "Müşteri memnuniyeti anketinde genel skor yüzde 72 olarak gerçekleşti."
+  ],
+  "kayitlar": {
+    "departman": "İnsan Kaynakları",
+    "donem": "2026-Q1",
+    "durum": "Tamamlandı"
+  },
+  "meta": {
+    "sentetik": true,
+    "sablon": "egitim_v1"
+  }
+}

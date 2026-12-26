@@ -1,0 +1,8 @@
+=== Genel Faaliyet Özeti ===
+Belge Tipi: Sentetik Rapor
+
+Eğitim takvimine göre yeni dönem atölyeleri 4 hafta sürecektir.
+Müşteri memnuniyeti anketinde genel skor yüzde 84 olarak gerçekleşti.
+- departman: Pazarlama
+- donem: 2026-Q3
+- durum: Tamamlandı

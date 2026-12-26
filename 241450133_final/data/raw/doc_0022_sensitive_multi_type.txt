@@ -1,0 +1,9 @@
+=== Finansal İnceleme Raporu ===
+Belge Tipi: Sentetik Rapor
+
+Müşteri memnuniyeti anketinde genel skor yüzde 88 olarak gerçekleşti.
+Eğitim takvimine göre yeni dönem atölyeleri 2 hafta sürecektir.
+- telefon_1: +90 500 240 29 19
+- telefon_2: +90 500 907 22 74
+- siniflandirma: PASSWORD
+- kimlik_test: Kimlik: 99805929630

@@ -1,0 +1,21 @@
+{
+  "dokuman_basligi": "Sürüm Notları",
+  "notlar": [
+    "Lake Aşhanton bölgesinde yürütülen bakım çalışmaları 11 gün içinde tamamlanacaktır.",
+    "Kütüphane ve dokümantasyon portalında 40 yeni rehber yayımlandı.",
+    "Koşukhanton bölgesinde yürütülen bakım çalışmaları 7 gün içinde tamamlanacaktır.",
+    "Müşteri memnuniyeti anketinde genel skor yüzde 96 olarak gerçekleşti.",
+    "Depo envanterinde toplam 3805 adet standart ürün kalemi bulunmaktadır.",
+    "Depo envanterinde toplam 2593 adet standart ürün kalemi bulunmaktadır.",
+    "Müşteri memnuniyeti anketinde genel skor yüzde 79 olarak gerçekleşti."
+  ],
+  "kayitlar": {
+    "departman": "Mühendislik",
+    "donem": "2026-Q2",
+    "durum": "Taslak"
+  },
+  "meta": {
+    "sentetik": true,
+    "sablon": "egitim_v1"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "dokuman_basligi": "Ofis Duyurusu",
+  "notlar": [
+    "Haftalık toplantıda 13 maddelik ürün yol haritası gözden geçirilmiştir.",
+    "Depo envanterinde toplam 231 adet standart ürün kalemi bulunmaktadır.",
+    "Haftalık toplantıda 10 maddelik ürün yol haritası gözden geçirilmiştir.",
+    "Müşteri memnuniyeti anketinde genel skor yüzde 77 olarak gerçekleşti.",
+    "Müşteri memnuniyeti anketinde genel skor yüzde 93 olarak gerçekleşti.",
+    "Eraslantown bölgesinde yürütülen bakım çalışmaları 17 gün içinde tamamlanacaktır.",
+    "Performans testlerinde ortalama yanıt süresi 187 ms olarak ölçüldü."
+  ],
+  "kayitlar": {
+    "departman": "Pazarlama",
+    "donem": "2026-Q4",
+    "durum": "Tamamlandı"
+  },
+  "meta": {
+    "sentetik": true,
+    "sablon": "egitim_v1"
+  }
+}

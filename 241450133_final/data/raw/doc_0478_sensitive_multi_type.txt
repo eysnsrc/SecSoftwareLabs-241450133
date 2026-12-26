@@ -1,0 +1,16 @@
+=== Güvenlik Olayı Özeti ===
+Belge Tipi: Sentetik Rapor
+
+Kütüphane ve dokümantasyon portalında 92 yeni rehber yayımlandı.
+Kütüphane ve dokümantasyon portalında 44 yeni rehber yayımlandı.
+Müşteri memnuniyeti anketinde genel skor yüzde 98 olarak gerçekleşti.
+Yazılım sürüm 9.7.3 yayın takvimi onaylandı.
+Depo envanterinde toplam 2728 adet standart ürün kalemi bulunmaktadır.
+Müşteri memnuniyeti anketinde genel skor yüzde 72 olarak gerçekleşti.
+Eğitim takvimine göre yeni dönem atölyeleri 3 hafta sürecektir.
+Bu dosya STRICTLY INTERNAL olup kurum dışına aktarılamaz.
+- eposta_1: gunsel01422@personel-kayit.test
+- eposta_2: qyaman474@musteri-mail.example
+- eposta_3: ummet50726@personel-kayit.test
+- kart_test_1: 4532-0136-8205-0689
+- siniflandirma: CONFIDENTIAL

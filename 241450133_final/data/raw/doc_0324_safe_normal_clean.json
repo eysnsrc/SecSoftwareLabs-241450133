@@ -1,0 +1,24 @@
+{
+  "dokuman_basligi": "Kargo Lojistik Raporu",
+  "notlar": [
+    "Depo envanterinde toplam 1351 adet standart ürün kalemi bulunmaktadır.",
+    "Kütüphane ve dokümantasyon portalında 23 yeni rehber yayımlandı.",
+    "Sakaryaville bölgesinde yürütülen bakım çalışmaları 10 gün içinde tamamlanacaktır.",
+    "Yazılım sürüm 4.3.17 yayın takvimi onaylandı.",
+    "Kütüphane ve dokümantasyon portalında 57 yeni rehber yayımlandı.",
+    "Haftalık toplantıda 4 maddelik ürün yol haritası gözden geçirilmiştir.",
+    "Kütüphane ve dokümantasyon portalında 91 yeni rehber yayımlandı.",
+    "Depo envanterinde toplam 666 adet standart ürün kalemi bulunmaktadır.",
+    "Eğitim takvimine göre yeni dönem atölyeleri 6 hafta sürecektir.",
+    "Yazılım sürüm 6.0.6 yayın takvimi onaylandı."
+  ],
+  "kayitlar": {
+    "departman": "Lojistik",
+    "donem": "2026-Q4",
+    "durum": "Tamamlandı"
+  },
+  "meta": {
+    "sentetik": true,
+    "sablon": "egitim_v1"
+  }
+}

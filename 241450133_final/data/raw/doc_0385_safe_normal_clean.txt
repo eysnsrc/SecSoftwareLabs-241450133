@@ -1,0 +1,8 @@
+=== Kargo Lojistik Raporu ===
+Belge Tipi: Sentetik Rapor
+
+Müşteri memnuniyeti anketinde genel skor yüzde 98 olarak gerçekleşti.
+Müşteri memnuniyeti anketinde genel skor yüzde 84 olarak gerçekleşti.
+- departman: Pazarlama
+- donem: 2026-Q4
+- durum: Taslak

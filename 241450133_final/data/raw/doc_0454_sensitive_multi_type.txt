@@ -1,0 +1,12 @@
+=== Hassas Müşteri Dosyası ===
+Belge Tipi: Sentetik Rapor
+
+Müşteri memnuniyeti anketinde genel skor yüzde 87 olarak gerçekleşti.
+Yazılım sürüm 3.7.20 yayın takvimi onaylandı.
+- eposta_1: ugedumanli765@musteri-mail.example
+- eposta_2: sezginturknur481@ozel-iletisim.example
+- eposta_3: soyler51707@ic-yazisma.test
+- telefon_1: +1 555 010 6532
+- telefon_2: +90 500 883 11 13
+- siniflandirma: PASSWORD
+- kimlik_test: Kimlik: 99001529184

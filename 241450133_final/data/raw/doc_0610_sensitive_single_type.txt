@@ -1,0 +1,9 @@
+[DOKÜMAN BAŞLIĞI] Erişim Bilgisi Taslağı
+[ÖZET NOTLAR]
+
+Sistem geçişinde yalnızca yetkili personel tarafından erişilmelidir.
+
+Detay Alanları:
+etiket_1 = CONFIDENTIAL
+etiket_2 = PASSWORD
+--- SON ---

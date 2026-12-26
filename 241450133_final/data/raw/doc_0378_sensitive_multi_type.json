@@ -1,0 +1,21 @@
+{
+  "dokuman_basligi": "Finansal İnceleme Raporu",
+  "notlar": [
+    "Haftalık toplantıda 13 maddelik ürün yol haritası gözden geçirilmiştir.",
+    "Yazılım sürüm 8.1.7 yayın takvimi onaylandı.",
+    "Depo envanterinde toplam 2362 adet standart ürün kalemi bulunmaktadır.",
+    "Karadenizstad bölgesinde yürütülen bakım çalışmaları 16 gün içinde tamamlanacaktır.",
+    "Yazılım sürüm 4.7.7 yayın takvimi onaylandı.",
+    "Kütüphane ve dokümantasyon portalında 42 yeni rehber yayımlandı.",
+    "Depo envanterinde toplam 221 adet standart ürün kalemi bulunmaktadır."
+  ],
+  "kayitlar": {
+    "eposta_1": "safakdirlik579@personel-kayit.test",
+    "eposta_2": "algiszengin432@ic-yazisma.test",
+    "siniflandirma": "CONFIDENTIAL"
+  },
+  "meta": {
+    "sentetik": true,
+    "sablon": "egitim_v1"
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "dokuman_basligi": "Teknik Sürüm Günlüğü",
+  "notlar": [
+    "Depo envanterinde toplam 4446 adet standart ürün kalemi bulunmaktadır.",
+    "Kütüphane ve dokümantasyon portalında 39 yeni rehber yayımlandı.",
+    "Yazılım sürüm 8.11.11 yayın takvimi onaylandı.",
+    "Depo envanterinde toplam 670 adet standart ürün kalemi bulunmaktadır.",
+    "Kütüphane ve dokümantasyon portalında 69 yeni rehber yayımlandı.",
+    "Müşteri memnuniyeti anketinde genel skor yüzde 74 olarak gerçekleşti.",
+    "Haftalık toplantıda 7 maddelik ürün yol haritası gözden geçirilmiştir.",
+    "The secretary organized the quarterly public seminar in the internal meeting room.",
+    "This brochure is not confidential and shares release date 2026-12-26 with version 4.12.2026.08."
+  ],
+  "kayitlar": {
+    "siparis_no_1": "Sipariş No: 1173-0985-0344-6516",
+    "siparis_no_2": "Sipariş No: 7189-3898-4690-8195",
+    "kargo_kodu": "Kargo takip numaranız: 51167546134"
+  },
+  "meta": {
+    "sentetik": true,
+    "sablon": "egitim_v1"
+  }
+}

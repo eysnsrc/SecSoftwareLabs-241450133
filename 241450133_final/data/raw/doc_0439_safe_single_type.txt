@@ -1,0 +1,13 @@
+=== Bilgi Güvenliği Farkındalık Özeti ===
+Belge Tipi: Sentetik Rapor
+
+Yazılım sürüm 8.0.3 yayın takvimi onaylandı.
+Depo envanterinde toplam 2235 adet standart ürün kalemi bulunmaktadır.
+Depo envanterinde toplam 2514 adet standart ürün kalemi bulunmaktadır.
+Performans testlerinde ortalama yanıt süresi 124 ms olarak ölçüldü.
+Depo envanterinde toplam 3613 adet standart ürün kalemi bulunmaktadır.
+Yazılım sürüm 3.11.3 yayın takvimi onaylandı.
+Performans testlerinde ortalama yanıt süresi 97 ms olarak ölçüldü.
+Dokümanlarda INTERNAL etiketinin ne zaman kullanılacağı personel el kitabında anlatılmıştır.
+Bu doküman herkese açık eğitim materyalidir; herhangi bir müşteri veya finansal kayıt içermez.
+

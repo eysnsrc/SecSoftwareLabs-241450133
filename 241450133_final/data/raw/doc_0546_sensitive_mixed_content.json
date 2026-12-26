@@ -1,0 +1,18 @@
+{
+  "dokuman_basligi": "Proje Durum ve İletişim Özeti",
+  "notlar": [
+    "Haftalık toplantıda 14 maddelik ürün yol haritası gözden geçirilmiştir.",
+    "Kütüphane ve dokümantasyon portalında 26 yeni rehber yayımlandı.",
+    "Performans testlerinde ortalama yanıt süresi 99 ms olarak ölçüldü.",
+    "Depo envanterinde toplam 1833 adet standart ürün kalemi bulunmaktadır.",
+    "Eğitim takvimine göre yeni dönem atölyeleri 4 hafta sürecektir."
+  ],
+  "kayitlar": {
+    "ilgili_eposta": "dsezgin453@ic-yazisma.test",
+    "gizlilik_notu": "RESTRICTED"
+  },
+  "meta": {
+    "sentetik": true,
+    "sablon": "egitim_v1"
+  }
+}

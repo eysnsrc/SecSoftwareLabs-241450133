@@ -1,0 +1,16 @@
+{
+  "dokuman_basligi": "Sürüm Notları",
+  "notlar": [
+    "Kütüphane ve dokümantasyon portalında 59 yeni rehber yayımlandı.",
+    "Performans testlerinde ortalama yanıt süresi 182 ms olarak ölçüldü."
+  ],
+  "kayitlar": {
+    "departman": "İnsan Kaynakları",
+    "donem": "2026-Q2",
+    "durum": "Tamamlandı"
+  },
+  "meta": {
+    "sentetik": true,
+    "sablon": "egitim_v1"
+  }
+}

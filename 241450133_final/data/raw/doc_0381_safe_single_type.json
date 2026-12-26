@@ -1,0 +1,30 @@
+{
+  "dokuman_basligi": "Bölge Ofisleri İletişim Rehberi",
+  "notlar": [
+    "Eğitim takvimine göre yeni dönem atölyeleri 2 hafta sürecektir.",
+    "Depo envanterinde toplam 1664 adet standart ürün kalemi bulunmaktadır.",
+    "Kütüphane ve dokümantasyon portalında 38 yeni rehber yayımlandı.",
+    "Yazılım sürüm 6.3.4 yayın takvimi onaylandı.",
+    "Eğitim takvimine göre yeni dönem atölyeleri 6 hafta sürecektir.",
+    "Depo envanterinde toplam 3730 adet standart ürün kalemi bulunmaktadır.",
+    "Depo envanterinde toplam 4276 adet standart ürün kalemi bulunmaktadır.",
+    "Depo envanterinde toplam 3766 adet standart ürün kalemi bulunmaktadır.",
+    "Fıratland bölgesinde yürütülen bakım çalışmaları 20 gün içinde tamamlanacaktır.",
+    "Bilgeport bölgesinde yürütülen bakım çalışmaları 18 gün içinde tamamlanacaktır.",
+    "Haftalık toplantıda 12 maddelik ürün yol haritası gözden geçirilmiştir.",
+    "Performans testlerinde ortalama yanıt süresi 45 ms olarak ölçüldü.",
+    "Aşağıdaki genel müdürlük ve şube adresleri web sitemizde herkese açık olarak yayımlanmaktadır."
+  ],
+  "kayitlar": {
+    "ofis_iletisim_1": "iletisim.istanbul26@sentetik.test",
+    "ofis_iletisim_2": "duyuru.izmir97@ornekfirma.example",
+    "ofis_iletisim_3": "yardim.servis78@ornekfirma.example",
+    "ofis_iletisim_4": "yardim.ankara@ornekfirma.example",
+    "ofis_iletisim_5": "destek.ankara@kamu-bilgi.example",
+    "ofis_iletisim_6": "info.ankara40@ornekfirma.example"
+  },
+  "meta": {
+    "sentetik": true,
+    "sablon": "egitim_v1"
+  }
+}

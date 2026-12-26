@@ -1,0 +1,21 @@
+{
+  "dokuman_basligi": "Ofis Duyurusu",
+  "notlar": [
+    "North Sücaettinshire bölgesinde yürütülen bakım çalışmaları 2 gün içinde tamamlanacaktır.",
+    "Haftalık toplantıda 18 maddelik ürün yol haritası gözden geçirilmiştir.",
+    "Depo envanterinde toplam 1438 adet standart ürün kalemi bulunmaktadır.",
+    "Performans testlerinde ortalama yanıt süresi 201 ms olarak ölçüldü.",
+    "Kütüphane ve dokümantasyon portalında 45 yeni rehber yayımlandı.",
+    "Haftalık toplantıda 7 maddelik ürün yol haritası gözden geçirilmiştir.",
+    "Müşteri memnuniyeti anketinde genel skor yüzde 74 olarak gerçekleşti."
+  ],
+  "kayitlar": {
+    "departman": "Lojistik",
+    "donem": "2026-Q1",
+    "durum": "Taslak"
+  },
+  "meta": {
+    "sentetik": true,
+    "sablon": "egitim_v1"
+  }
+}

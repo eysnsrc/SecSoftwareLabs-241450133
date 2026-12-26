@@ -1,0 +1,24 @@
+{
+  "dokuman_basligi": "Finansal İnceleme Raporu",
+  "notlar": [
+    "Haftalık toplantıda 3 maddelik ürün yol haritası gözden geçirilmiştir.",
+    "Depo envanterinde toplam 2655 adet standart ürün kalemi bulunmaktadır.",
+    "Haftalık toplantıda 18 maddelik ürün yol haritası gözden geçirilmiştir.",
+    "Haftalık toplantıda 17 maddelik ürün yol haritası gözden geçirilmiştir.",
+    "Eğitim takvimine göre yeni dönem atölyeleri 3 hafta sürecektir.",
+    "Performans testlerinde ortalama yanıt süresi 59 ms olarak ölçüldü.",
+    "Haftalık toplantıda 11 maddelik ürün yol haritası gözden geçirilmiştir.",
+    "Eğitim takvimine göre yeni dönem atölyeleri 4 hafta sürecektir.",
+    "Haftalık toplantıda 5 maddelik ürün yol haritası gözden geçirilmiştir.",
+    "Depo envanterinde toplam 3894 adet standart ürün kalemi bulunmaktadır."
+  ],
+  "kayitlar": {
+    "kart_test_1": "4532010546692755",
+    "siniflandirma": "PRIVATE KEY",
+    "kimlik_test": "Kimlik: 99551687426"
+  },
+  "meta": {
+    "sentetik": true,
+    "sablon": "egitim_v1"
+  }
+}

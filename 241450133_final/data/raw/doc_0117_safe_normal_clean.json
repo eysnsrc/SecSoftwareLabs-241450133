@@ -1,0 +1,21 @@
+{
+  "dokuman_basligi": "Sürüm Notları",
+  "notlar": [
+    "Eğitim takvimine göre yeni dönem atölyeleri 4 hafta sürecektir.",
+    "Performans testlerinde ortalama yanıt süresi 172 ms olarak ölçüldü.",
+    "Müşteri memnuniyeti anketinde genel skor yüzde 80 olarak gerçekleşti.",
+    "Kütüphane ve dokümantasyon portalında 61 yeni rehber yayımlandı.",
+    "Kütüphane ve dokümantasyon portalında 67 yeni rehber yayımlandı.",
+    "Depo envanterinde toplam 1626 adet standart ürün kalemi bulunmaktadır.",
+    "South Merba bölgesinde yürütülen bakım çalışmaları 5 gün içinde tamamlanacaktır."
+  ],
+  "kayitlar": {
+    "departman": "Lojistik",
+    "donem": "2026-Q1",
+    "durum": "Yayınlandı"
+  },
+  "meta": {
+    "sentetik": true,
+    "sablon": "egitim_v1"
+  }
+}

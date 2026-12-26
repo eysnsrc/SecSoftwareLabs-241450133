@@ -1,0 +1,22 @@
+=== Bölge Ofisleri İletişim Rehberi ===
+Belge Tipi: Sentetik Rapor
+
+Yazılım sürüm 9.5.11 yayın takvimi onaylandı.
+Depo envanterinde toplam 940 adet standart ürün kalemi bulunmaktadır.
+Depo envanterinde toplam 1973 adet standart ürün kalemi bulunmaktadır.
+Depo envanterinde toplam 3593 adet standart ürün kalemi bulunmaktadır.
+Yazılım sürüm 5.1.12 yayın takvimi onaylandı.
+Performans testlerinde ortalama yanıt süresi 117 ms olarak ölçüldü.
+Müşteri memnuniyeti anketinde genel skor yüzde 87 olarak gerçekleşti.
+Kütüphane ve dokümantasyon portalında 56 yeni rehber yayımlandı.
+Depo envanterinde toplam 2577 adet standart ürün kalemi bulunmaktadır.
+Beylerfurt bölgesinde yürütülen bakım çalışmaları 3 gün içinde tamamlanacaktır.
+Performans testlerinde ortalama yanıt süresi 199 ms olarak ölçüldü.
+Performans testlerinde ortalama yanıt süresi 71 ms olarak ölçüldü.
+Aşağıdaki genel müdürlük ve şube adresleri web sitemizde herkese açık olarak yayımlanmaktadır.
+- ofis_iletisim_1: basin.izmir@kamu-bilgi.example
+- ofis_iletisim_2: destek.ofis@kamu-bilgi.example
+- ofis_iletisim_3: bilgi.istanbul@sentetik.test
+- ofis_iletisim_4: info.satis@demo-kurum.example
+- ofis_iletisim_5: yardim.istanbul@kamu-bilgi.example
+- ofis_iletisim_6: yardim.ankara@demo-kurum.example

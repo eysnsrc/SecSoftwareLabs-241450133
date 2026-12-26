@@ -1,0 +1,10 @@
+=== Genel Faaliyet Özeti ===
+Belge Tipi: Sentetik Rapor
+
+Müşteri memnuniyeti anketinde genel skor yüzde 77 olarak gerçekleşti.
+Depo envanterinde toplam 2322 adet standart ürün kalemi bulunmaktadır.
+Performans testlerinde ortalama yanıt süresi 86 ms olarak ölçüldü.
+Kütüphane ve dokümantasyon portalında 33 yeni rehber yayımlandı.
+- departman: Pazarlama
+- donem: 2026-Q4
+- durum: Taslak

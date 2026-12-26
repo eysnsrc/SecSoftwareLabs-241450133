@@ -1,0 +1,24 @@
+{
+  "dokuman_basligi": "Finansal İnceleme Raporu",
+  "notlar": [
+    "Haftalık toplantıda 10 maddelik ürün yol haritası gözden geçirilmiştir.",
+    "Şenerbury bölgesinde yürütülen bakım çalışmaları 21 gün içinde tamamlanacaktır.",
+    "Müşteri memnuniyeti anketinde genel skor yüzde 73 olarak gerçekleşti.",
+    "Performans testlerinde ortalama yanıt süresi 152 ms olarak ölçüldü.",
+    "Anargülland bölgesinde yürütülen bakım çalışmaları 11 gün içinde tamamlanacaktır.",
+    "Depo envanterinde toplam 2797 adet standart ürün kalemi bulunmaktadır.",
+    "Yazılım sürüm 3.1.12 yayın takvimi onaylandı.",
+    "Kütüphane ve dokümantasyon portalında 91 yeni rehber yayımlandı.",
+    "Haftalık toplantıda 10 maddelik ürün yol haritası gözden geçirilmiştir.",
+    "Müşteri memnuniyeti anketinde genel skor yüzde 81 olarak gerçekleşti."
+  ],
+  "kayitlar": {
+    "telefon_1": "+90 500 863 16 80",
+    "kart_test_1": "4532-0186-2278-3760",
+    "kart_test_2": "4111-1189-8331-4657"
+  },
+  "meta": {
+    "sentetik": true,
+    "sablon": "egitim_v1"
+  }
+}

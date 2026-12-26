@@ -1,0 +1,12 @@
+[DOKÜMAN BAŞLIĞI] Sürüm Notları
+[ÖZET NOTLAR]
+
+Eğitim takvimine göre yeni dönem atölyeleri 3 hafta sürecektir.
+
+Depo envanterinde toplam 1998 adet standart ürün kalemi bulunmaktadır.
+
+Detay Alanları:
+departman = Pazarlama
+donem = 2026-Q2
+durum = Yayınlandı
+--- SON ---

@@ -1,0 +1,26 @@
+{
+  "dokuman_basligi": "Sipariş ve Kargo Takip Listesi",
+  "notlar": [
+    "Eğitim takvimine göre yeni dönem atölyeleri 5 hafta sürecektir.",
+    "Depo envanterinde toplam 762 adet standart ürün kalemi bulunmaktadır.",
+    "Eğitim takvimine göre yeni dönem atölyeleri 2 hafta sürecektir.",
+    "Haftalık toplantıda 16 maddelik ürün yol haritası gözden geçirilmiştir.",
+    "Yazılım sürüm 2.10.19 yayın takvimi onaylandı.",
+    "Müşteri memnuniyeti anketinde genel skor yüzde 96 olarak gerçekleşti.",
+    "Eğitim takvimine göre yeni dönem atölyeleri 2 hafta sürecektir.",
+    "Performans testlerinde ortalama yanıt süresi 218 ms olarak ölçüldü.",
+    "Kütüphane ve dokümantasyon portalında 77 yeni rehber yayımlandı.",
+    "Yazılım sürüm 6.12.13 yayın takvimi onaylandı.",
+    "The secretary organized the quarterly public seminar in the internal meeting room.",
+    "This brochure is not confidential and shares release date 2026-12-26 with version 4.12.2026.08."
+  ],
+  "kayitlar": {
+    "siparis_no_1": "Sipariş No: 1943-1142-6265-5119",
+    "siparis_no_2": "Sipariş No: 7754-1212-6788-8616",
+    "kargo_kodu": "Kargo takip numaranız: 26267157724"
+  },
+  "meta": {
+    "sentetik": true,
+    "sablon": "egitim_v1"
+  }
+}

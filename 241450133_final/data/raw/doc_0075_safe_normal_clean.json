@@ -1,0 +1,16 @@
+{
+  "dokuman_basligi": "Sürüm Notları",
+  "notlar": [
+    "Müşteri memnuniyeti anketinde genel skor yüzde 92 olarak gerçekleşti.",
+    "Depo envanterinde toplam 3676 adet standart ürün kalemi bulunmaktadır."
+  ],
+  "kayitlar": {
+    "departman": "Mühendislik",
+    "donem": "2026-Q1",
+    "durum": "Taslak"
+  },
+  "meta": {
+    "sentetik": true,
+    "sablon": "egitim_v1"
+  }
+}

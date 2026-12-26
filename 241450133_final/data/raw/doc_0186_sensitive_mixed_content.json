@@ -1,0 +1,25 @@
+{
+  "dokuman_basligi": "Destek Ekibi Haftalık Günlük",
+  "notlar": [
+    "Müşteri memnuniyeti anketinde genel skor yüzde 91 olarak gerçekleşti.",
+    "Performans testlerinde ortalama yanıt süresi 56 ms olarak ölçüldü.",
+    "Haftalık toplantıda 14 maddelik ürün yol haritası gözden geçirilmiştir.",
+    "Depo envanterinde toplam 1081 adet standart ürün kalemi bulunmaktadır.",
+    "West Aydinç bölgesinde yürütülen bakım çalışmaları 23 gün içinde tamamlanacaktır.",
+    "Müşteri memnuniyeti anketinde genel skor yüzde 96 olarak gerçekleşti.",
+    "Kütüphane ve dokümantasyon portalında 78 yeni rehber yayımlandı.",
+    "Haftalık toplantıda 10 maddelik ürün yol haritası gözden geçirilmiştir.",
+    "Yazılım sürüm 4.8.9 yayın takvimi onaylandı."
+  ],
+  "kayitlar": {
+    "ilgili_eposta": "durmussittik143@personel-kayit.test",
+    "ilgili_telefon": "+90 500 320 46 96",
+    "gizlilik_notu": "PASSWORD",
+    "odeme_test": "5105-1043-9735-9715",
+    "kimlik_no": "Kimlik: 99256366916"
+  },
+  "meta": {
+    "sentetik": true,
+    "sablon": "egitim_v1"
+  }
+}

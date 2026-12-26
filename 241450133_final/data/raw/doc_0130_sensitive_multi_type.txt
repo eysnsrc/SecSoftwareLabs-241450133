@@ -1,0 +1,7 @@
+=== Finansal İnceleme Raporu ===
+Belge Tipi: Sentetik Rapor
+
+Haftalık toplantıda 16 maddelik ürün yol haritası gözden geçirilmiştir.
+Müşteri memnuniyeti anketinde genel skor yüzde 83 olarak gerçekleşti.
+- kart_test_1: 4111115979270331
+- kimlik_test: Kimlik: 99521103932

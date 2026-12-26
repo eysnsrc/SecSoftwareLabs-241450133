@@ -1,0 +1,18 @@
+{
+  "dokuman_basligi": "Sipariş ve Kargo Takip Listesi",
+  "notlar": [
+    "Haftalık toplantıda 16 maddelik ürün yol haritası gözden geçirilmiştir.",
+    "Eğitim takvimine göre yeni dönem atölyeleri 2 hafta sürecektir.",
+    "The secretary organized the quarterly public seminar in the internal meeting room.",
+    "This brochure is not confidential and shares release date 2026-12-26 with version 4.12.2026.08."
+  ],
+  "kayitlar": {
+    "siparis_no_1": "Sipariş No: 7096-6177-1824-9899",
+    "siparis_no_2": "Sipariş No: 1880-6782-1417-4680",
+    "kargo_kodu": "Kargo takip numaranız: 46377574785"
+  },
+  "meta": {
+    "sentetik": true,
+    "sablon": "egitim_v1"
+  }
+}

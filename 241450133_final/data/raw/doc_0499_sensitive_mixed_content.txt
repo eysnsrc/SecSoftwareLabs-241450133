@@ -1,0 +1,11 @@
+=== Destek Ekibi Haftalık Günlük ===
+Belge Tipi: Sentetik Rapor
+
+Haftalık toplantıda 4 maddelik ürün yol haritası gözden geçirilmiştir.
+Zorlufort bölgesinde yürütülen bakım çalışmaları 25 gün içinde tamamlanacaktır.
+Haftalık toplantıda 6 maddelik ürün yol haritası gözden geçirilmiştir.
+Lake Evrimerhaven bölgesinde yürütülen bakım çalışmaları 7 gün içinde tamamlanacaktır.
+New Toğan bölgesinde yürütülen bakım çalışmaları 26 gün içinde tamamlanacaktır.
+- odeme_test: 4532-0141-7268-0803
+- gizlilik_notu: CONFIDENTIAL
+- ilgili_telefon: +1 555 010 7000

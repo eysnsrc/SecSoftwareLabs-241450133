@@ -1,0 +1,13 @@
+=== Finansal İnceleme Raporu ===
+Belge Tipi: Sentetik Rapor
+
+Performans testlerinde ortalama yanıt süresi 76 ms olarak ölçüldü.
+Yazılım sürüm 8.15.13 yayın takvimi onaylandı.
+Müşteri memnuniyeti anketinde genel skor yüzde 77 olarak gerçekleşti.
+Kütüphane ve dokümantasyon portalında 22 yeni rehber yayımlandı.
+Eğitim takvimine göre yeni dönem atölyeleri 2 hafta sürecektir.
+Haftalık toplantıda 13 maddelik ürün yol haritası gözden geçirilmiştir.
+Kütüphane ve dokümantasyon portalında 92 yeni rehber yayımlandı.
+Bu dosya STRICTLY INTERNAL olup kurum dışına aktarılamaz.
+- telefon_1: +90 500 113 49 90
+- siniflandirma: CONFIDENTIAL

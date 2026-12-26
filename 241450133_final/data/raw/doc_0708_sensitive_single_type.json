@@ -1,0 +1,22 @@
+{
+  "header": {
+    "subject": "Sentetik Ödeme Kaydı",
+    "synthetic_flag": true,
+    "schema": "test_v2"
+  },
+  "paragraphs": [
+    "Performans testlerinde ortalama yanıt süresi 232 ms olarak ölçüldü.",
+    "Depo envanterinde toplam 1467 adet standart ürün kalemi bulunmaktadır.",
+    "Müşteri memnuniyeti anketinde genel skor yüzde 98 olarak gerçekleşti."
+  ],
+  "items": [
+    {
+      "field": "test_kart_1",
+      "content": "4532-0178-0826-4934"
+    },
+    {
+      "field": "test_kart_2",
+      "content": "4000-0046-3947-6252"
+    }
+  ]
+}

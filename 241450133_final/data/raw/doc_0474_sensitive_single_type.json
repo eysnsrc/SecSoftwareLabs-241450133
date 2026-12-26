@@ -1,0 +1,18 @@
+{
+  "dokuman_basligi": "Özel Müşteri E-posta Listesi",
+  "notlar": [
+    "Aytekton bölgesinde yürütülen bakım çalışmaları 13 gün içinde tamamlanacaktır.",
+    "Performans testlerinde ortalama yanıt süresi 35 ms olarak ölçüldü."
+  ],
+  "kayitlar": {
+    "musteri_1": "dzorlu752@personel-kayit.test",
+    "musteri_2": "takgunduz954@personel-kayit.test",
+    "musteri_3": "fyildirim955@personel-kayit.test",
+    "musteri_4": "dzorlu174@musteri-mail.example",
+    "musteri_5": "melihcanzengin797@musteri-mail.example"
+  },
+  "meta": {
+    "sentetik": true,
+    "sablon": "egitim_v1"
+  }
+}

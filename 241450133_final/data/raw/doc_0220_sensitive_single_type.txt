@@ -1,0 +1,6 @@
+=== Sentetik Ödeme Kaydı ===
+Belge Tipi: Sentetik Rapor
+
+Yazılım sürüm 4.14.7 yayın takvimi onaylandı.
+- test_kart_1: 4000-0028-6857-8723
+- test_kart_2: 5105-1087-7749-6906

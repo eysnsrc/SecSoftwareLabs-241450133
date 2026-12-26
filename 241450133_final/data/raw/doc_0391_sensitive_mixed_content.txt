@@ -1,0 +1,13 @@
+=== Operasyon Toplantı Tutanağı ===
+Belge Tipi: Sentetik Rapor
+
+Performans testlerinde ortalama yanıt süresi 193 ms olarak ölçüldü.
+Müşteri memnuniyeti anketinde genel skor yüzde 86 olarak gerçekleşti.
+Yazılım sürüm 8.8.11 yayın takvimi onaylandı.
+Kütüphane ve dokümantasyon portalında 76 yeni rehber yayımlandı.
+Depo envanterinde toplam 3840 adet standart ürün kalemi bulunmaktadır.
+Eğitim takvimine göre yeni dönem atölyeleri 3 hafta sürecektir.
+Depo envanterinde toplam 2469 adet standart ürün kalemi bulunmaktadır.
+Depo envanterinde toplam 3302 adet standart ürün kalemi bulunmaktadır.
+- gizlilik_notu: PASSWORD
+- odeme_test: 4000-0076-8362-5369

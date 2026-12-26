@@ -1,0 +1,21 @@
+{
+  "dokuman_basligi": "Güvenlik Olayı Özeti",
+  "notlar": [
+    "Depo envanterinde toplam 2376 adet standart ürün kalemi bulunmaktadır.",
+    "Eğitim takvimine göre yeni dönem atölyeleri 3 hafta sürecektir.",
+    "Kütüphane ve dokümantasyon portalında 93 yeni rehber yayımlandı.",
+    "West Özay bölgesinde yürütülen bakım çalışmaları 22 gün içinde tamamlanacaktır.",
+    "Bu dosya STRICTLY INTERNAL olup kurum dışına aktarılamaz."
+  ],
+  "kayitlar": {
+    "eposta_1": "ugurtanakca883@musteri-mail.example",
+    "eposta_2": "boynak43254@ozel-iletisim.example",
+    "eposta_3": "erensoy49948@ic-yazisma.test",
+    "kart_test_1": "5105-1038-4951-6328",
+    "siniflandirma": "PASSWORD"
+  },
+  "meta": {
+    "sentetik": true,
+    "sablon": "egitim_v1"
+  }
+}

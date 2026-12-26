@@ -1,0 +1,8 @@
+=== Bilgi Güvenliği Farkındalık Özeti ===
+Belge Tipi: Sentetik Rapor
+
+Yazılım sürüm 7.11.14 yayın takvimi onaylandı.
+Depo envanterinde toplam 3741 adet standart ürün kalemi bulunmaktadır.
+Dokümanlarda INTERNAL etiketinin ne zaman kullanılacağı personel el kitabında anlatılmıştır.
+Bu doküman herkese açık eğitim materyalidir; herhangi bir müşteri veya finansal kayıt içermez.
+

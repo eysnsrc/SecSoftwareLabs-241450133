@@ -1,0 +1,16 @@
+=== Sürüm Notları ===
+Belge Tipi: Sentetik Rapor
+
+Kütüphane ve dokümantasyon portalında 59 yeni rehber yayımlandı.
+Yazılım sürüm 6.11.5 yayın takvimi onaylandı.
+Yazılım sürüm 9.12.1 yayın takvimi onaylandı.
+Demirelshire bölgesinde yürütülen bakım çalışmaları 7 gün içinde tamamlanacaktır.
+Büşranurtown bölgesinde yürütülen bakım çalışmaları 9 gün içinde tamamlanacaktır.
+Performans testlerinde ortalama yanıt süresi 78 ms olarak ölçüldü.
+Müşteri memnuniyeti anketinde genel skor yüzde 92 olarak gerçekleşti.
+Haftalık toplantıda 13 maddelik ürün yol haritası gözden geçirilmiştir.
+Haftalık toplantıda 17 maddelik ürün yol haritası gözden geçirilmiştir.
+Haftalık toplantıda 14 maddelik ürün yol haritası gözden geçirilmiştir.
+- departman: Pazarlama
+- donem: 2026-Q1
+- durum: Yayınlandı

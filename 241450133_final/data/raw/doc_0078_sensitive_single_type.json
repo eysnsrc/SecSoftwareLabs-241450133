@@ -1,0 +1,14 @@
+{
+  "dokuman_basligi": "Erişim Bilgisi Taslağı",
+  "notlar": [
+    "Sistem geçişinde yalnızca yetkili personel tarafından erişilmelidir."
+  ],
+  "kayitlar": {
+    "etiket_1": "PRIVATE KEY",
+    "etiket_2": "RESTRICTED"
+  },
+  "meta": {
+    "sentetik": true,
+    "sablon": "egitim_v1"
+  }
+}

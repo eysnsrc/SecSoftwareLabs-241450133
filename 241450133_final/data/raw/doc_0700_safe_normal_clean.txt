@@ -1,0 +1,16 @@
+[DOKÜMAN BAŞLIĞI] Sürüm Notları
+[ÖZET NOTLAR]
+
+Eğitim takvimine göre yeni dönem atölyeleri 5 hafta sürecektir.
+
+Lake Badegülstad bölgesinde yürütülen bakım çalışmaları 14 gün içinde tamamlanacaktır.
+
+Port Gülşafurt bölgesinde yürütülen bakım çalışmaları 5 gün içinde tamamlanacaktır.
+
+Müşteri memnuniyeti anketinde genel skor yüzde 98 olarak gerçekleşti.
+
+Detay Alanları:
+departman = Pazarlama
+donem = 2026-Q1
+durum = Taslak
+--- SON ---

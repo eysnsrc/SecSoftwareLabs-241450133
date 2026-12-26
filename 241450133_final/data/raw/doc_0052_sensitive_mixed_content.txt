@@ -1,0 +1,11 @@
+=== Destek Ekibi Haftalık Günlük ===
+Belge Tipi: Sentetik Rapor
+
+Kütüphane ve dokümantasyon portalında 91 yeni rehber yayımlandı.
+Kütüphane ve dokümantasyon portalında 89 yeni rehber yayımlandı.
+Müşteri memnuniyeti anketinde genel skor yüzde 89 olarak gerçekleşti.
+Müşteri memnuniyeti anketinde genel skor yüzde 89 olarak gerçekleşti.
+North Dayar bölgesinde yürütülen bakım çalışmaları 26 gün içinde tamamlanacaktır.
+- ilgili_telefon: +1 555 010 2392
+- gizlilik_notu: API_KEY
+- odeme_test: 4000-0096-5610-1436

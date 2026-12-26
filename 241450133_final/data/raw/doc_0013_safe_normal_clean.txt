@@ -1,0 +1,13 @@
+=== Genel Faaliyet Özeti ===
+Belge Tipi: Sentetik Rapor
+
+Müşteri memnuniyeti anketinde genel skor yüzde 91 olarak gerçekleşti.
+Performans testlerinde ortalama yanıt süresi 134 ms olarak ölçüldü.
+Müşteri memnuniyeti anketinde genel skor yüzde 75 olarak gerçekleşti.
+Haftalık toplantıda 9 maddelik ürün yol haritası gözden geçirilmiştir.
+Müşteri memnuniyeti anketinde genel skor yüzde 86 olarak gerçekleşti.
+Yazılım sürüm 7.10.14 yayın takvimi onaylandı.
+Müşteri memnuniyeti anketinde genel skor yüzde 85 olarak gerçekleşti.
+- departman: Lojistik
+- donem: 2026-Q4
+- durum: Taslak

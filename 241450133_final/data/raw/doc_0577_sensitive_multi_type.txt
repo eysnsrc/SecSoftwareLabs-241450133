@@ -1,0 +1,21 @@
+[DOKÜMAN BAŞLIĞI] Güvenlik Olayı Özeti
+[ÖZET NOTLAR]
+
+Yazılım sürüm 9.12.6 yayın takvimi onaylandı.
+
+Haftalık toplantıda 3 maddelik ürün yol haritası gözden geçirilmiştir.
+
+Eğitim takvimine göre yeni dönem atölyeleri 2 hafta sürecektir.
+
+Eğitim takvimine göre yeni dönem atölyeleri 3 hafta sürecektir.
+
+Performans testlerinde ortalama yanıt süresi 80 ms olarak ölçüldü.
+
+Yazılım sürüm 9.0.11 yayın takvimi onaylandı.
+
+Depo envanterinde toplam 3543 adet standart ürün kalemi bulunmaktadır.
+
+Detay Alanları:
+eposta_1 = ilterishancer417@personel-kayit.test
+kimlik_test = Kimlik: 99862763314
+--- SON ---

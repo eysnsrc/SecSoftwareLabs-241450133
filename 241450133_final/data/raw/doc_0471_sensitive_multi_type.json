@@ -1,0 +1,22 @@
+{
+  "dokuman_basligi": "Güvenlik Olayı Özeti",
+  "notlar": [
+    "Müşteri memnuniyeti anketinde genel skor yüzde 93 olarak gerçekleşti.",
+    "Haftalık toplantıda 7 maddelik ürün yol haritası gözden geçirilmiştir.",
+    "Müşteri memnuniyeti anketinde genel skor yüzde 82 olarak gerçekleşti.",
+    "Yükselberg bölgesinde yürütülen bakım çalışmaları 18 gün içinde tamamlanacaktır.",
+    "Depo envanterinde toplam 3447 adet standart ürün kalemi bulunmaktadır.",
+    "Eğitim takvimine göre yeni dönem atölyeleri 6 hafta sürecektir.",
+    "Depo envanterinde toplam 3676 adet standart ürün kalemi bulunmaktadır."
+  ],
+  "kayitlar": {
+    "eposta_1": "yorulmazsezginbas426@ozel-iletisim.example",
+    "eposta_2": "nbilge955@musteri-mail.example",
+    "kart_test_1": "4532-0161-2385-9519",
+    "siniflandirma": "RESTRICTED"
+  },
+  "meta": {
+    "sentetik": true,
+    "sablon": "egitim_v1"
+  }
+}

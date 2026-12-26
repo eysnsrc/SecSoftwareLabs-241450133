@@ -1,0 +1,8 @@
+=== Ofis Duyurusu ===
+Belge Tipi: Sentetik Rapor
+
+Performans testlerinde ortalama yanıt süresi 160 ms olarak ölçüldü.
+Kütüphane ve dokümantasyon portalında 45 yeni rehber yayımlandı.
+- departman: Pazarlama
+- donem: 2026-Q4
+- durum: Tamamlandı

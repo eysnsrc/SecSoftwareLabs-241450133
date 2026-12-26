@@ -1,0 +1,20 @@
+{
+  "dokuman_basligi": "Özel Müşteri E-posta Listesi",
+  "notlar": [
+    "Eğitim takvimine göre yeni dönem atölyeleri 6 hafta sürecektir.",
+    "Yazılım sürüm 4.6.19 yayın takvimi onaylandı.",
+    "Performans testlerinde ortalama yanıt süresi 193 ms olarak ölçüldü."
+  ],
+  "kayitlar": {
+    "musteri_1": "koker48417@ozel-iletisim.example",
+    "musteri_2": "deraslan311@ozel-iletisim.example",
+    "musteri_3": "senersekim834@personel-kayit.test",
+    "musteri_4": "avsin05151@ic-yazisma.test",
+    "musteri_5": "rumeysaeraslan626@personel-kayit.test",
+    "musteri_6": "arziyedurmus873@ozel-iletisim.example"
+  },
+  "meta": {
+    "sentetik": true,
+    "sablon": "egitim_v1"
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "header": {
+    "subject": "Genel Faaliyet Özeti",
+    "synthetic_flag": true,
+    "schema": "test_v2"
+  },
+  "paragraphs": [
+    "Haftalık toplantıda 9 maddelik ürün yol haritası gözden geçirilmiştir.",
+    "Ülkerfort bölgesinde yürütülen bakım çalışmaları 21 gün içinde tamamlanacaktır.",
+    "Kütüphane ve dokümantasyon portalında 36 yeni rehber yayımlandı.",
+    "Depo envanterinde toplam 886 adet standart ürün kalemi bulunmaktadır.",
+    "Haftalık toplantıda 9 maddelik ürün yol haritası gözden geçirilmiştir.",
+    "Müşteri memnuniyeti anketinde genel skor yüzde 90 olarak gerçekleşti.",
+    "North Gülterside bölgesinde yürütülen bakım çalışmaları 24 gün içinde tamamlanacaktır.",
+    "Kütüphane ve dokümantasyon portalında 24 yeni rehber yayımlandı.",
+    "Müşteri memnuniyeti anketinde genel skor yüzde 87 olarak gerçekleşti.",
+    "Depo envanterinde toplam 1640 adet standart ürün kalemi bulunmaktadır."
+  ],
+  "items": [
+    {
+      "field": "departman",
+      "content": "Mühendislik"
+    },
+    {
+      "field": "donem",
+      "content": "2026-Q3"
+    },
+    {
+      "field": "durum",
+      "content": "Taslak"
+    }
+  ]
+}

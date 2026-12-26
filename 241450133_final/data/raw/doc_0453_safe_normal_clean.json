@@ -1,0 +1,18 @@
+{
+  "dokuman_basligi": "Kargo Lojistik Raporu",
+  "notlar": [
+    "Yazılım sürüm 3.7.1 yayın takvimi onaylandı.",
+    "Haftalık toplantıda 10 maddelik ürün yol haritası gözden geçirilmiştir.",
+    "Haftalık toplantıda 13 maddelik ürün yol haritası gözden geçirilmiştir.",
+    "Haftalık toplantıda 11 maddelik ürün yol haritası gözden geçirilmiştir."
+  ],
+  "kayitlar": {
+    "departman": "Lojistik",
+    "donem": "2026-Q2",
+    "durum": "Yayınlandı"
+  },
+  "meta": {
+    "sentetik": true,
+    "sablon": "egitim_v1"
+  }
+}

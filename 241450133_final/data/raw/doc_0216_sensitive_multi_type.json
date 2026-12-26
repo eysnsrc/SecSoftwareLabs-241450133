@@ -1,0 +1,19 @@
+{
+  "dokuman_basligi": "Güvenlik Olayı Özeti",
+  "notlar": [
+    "Eğitim takvimine göre yeni dönem atölyeleri 3 hafta sürecektir.",
+    "Kütüphane ve dokümantasyon portalında 74 yeni rehber yayımlandı.",
+    "Bu dosya STRICTLY INTERNAL olup kurum dışına aktarılamaz."
+  ],
+  "kayitlar": {
+    "telefon_1": "+90 500 207 68 15",
+    "telefon_2": "+90 500 103 91 38",
+    "kart_test_1": "4111-1137-5636-2058",
+    "siniflandirma": "TOP SECRET",
+    "kimlik_test": "Kimlik: 99081247336"
+  },
+  "meta": {
+    "sentetik": true,
+    "sablon": "egitim_v1"
+  }
+}

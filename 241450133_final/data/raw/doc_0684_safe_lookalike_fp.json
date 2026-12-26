@@ -1,0 +1,27 @@
+{
+  "header": {
+    "subject": "Seminer Bilgilendirme",
+    "synthetic_flag": true,
+    "schema": "test_v2"
+  },
+  "paragraphs": [
+    "Eğitim takvimine göre yeni dönem atölyeleri 2 hafta sürecektir.",
+    "Müşteri memnuniyeti anketinde genel skor yüzde 84 olarak gerçekleşti.",
+    "The secretary organized the quarterly public seminar in the internal meeting room.",
+    "This brochure is not confidential and shares release date 2026-12-26 with version 4.12.2026.08."
+  ],
+  "items": [
+    {
+      "field": "siparis_no_1",
+      "content": "Sipariş No: 7122-4441-8997-4027"
+    },
+    {
+      "field": "siparis_no_2",
+      "content": "Sipariş No: 2868-6083-5701-7031"
+    },
+    {
+      "field": "kargo_kodu",
+      "content": "Kargo takip numaranız: 41553471316"
+    }
+  ]
+}

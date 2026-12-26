@@ -1,0 +1,18 @@
+=== Güvenlik Olayı Özeti ===
+Belge Tipi: Sentetik Rapor
+
+Kütüphane ve dokümantasyon portalında 60 yeni rehber yayımlandı.
+Performans testlerinde ortalama yanıt süresi 142 ms olarak ölçüldü.
+Haftalık toplantıda 8 maddelik ürün yol haritası gözden geçirilmiştir.
+Haftalık toplantıda 11 maddelik ürün yol haritası gözden geçirilmiştir.
+Depo envanterinde toplam 1729 adet standart ürün kalemi bulunmaktadır.
+Performans testlerinde ortalama yanıt süresi 205 ms olarak ölçüldü.
+Haftalık toplantıda 5 maddelik ürün yol haritası gözden geçirilmiştir.
+Lake Tümer bölgesinde yürütülen bakım çalışmaları 28 gün içinde tamamlanacaktır.
+Sezginbury bölgesinde yürütülen bakım çalışmaları 27 gün içinde tamamlanacaktır.
+Müşteri memnuniyeti anketinde genel skor yüzde 96 olarak gerçekleşti.
+- eposta_1: gumustekin16679@personel-kayit.test
+- eposta_2: akdenizbilkay384@ic-yazisma.test
+- eposta_3: koruganalemdar238@personel-kayit.test
+- kart_test_1: 4000-0065-8039-2826
+- kart_test_2: 4111-1199-2750-3736

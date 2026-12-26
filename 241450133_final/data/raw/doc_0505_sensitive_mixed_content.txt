@@ -1,0 +1,13 @@
+=== Destek Ekibi Haftalık Günlük ===
+Belge Tipi: Sentetik Rapor
+
+Kütüphane ve dokümantasyon portalında 26 yeni rehber yayımlandı.
+Depo envanterinde toplam 1667 adet standart ürün kalemi bulunmaktadır.
+Müşteri memnuniyeti anketinde genel skor yüzde 90 olarak gerçekleşti.
+Haftalık toplantıda 12 maddelik ürün yol haritası gözden geçirilmiştir.
+Müşteri memnuniyeti anketinde genel skor yüzde 74 olarak gerçekleşti.
+Haftalık toplantıda 8 maddelik ürün yol haritası gözden geçirilmiştir.
+Kütüphane ve dokümantasyon portalında 90 yeni rehber yayımlandı.
+- ilgili_eposta: kardelen44624@ic-yazisma.test
+- ilgili_telefon: +90 500 616 29 69
+- odeme_test: 4532-0104-0953-1413

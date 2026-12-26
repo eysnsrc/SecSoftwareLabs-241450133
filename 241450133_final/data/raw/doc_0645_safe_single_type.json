@@ -1,0 +1,26 @@
+{
+  "header": {
+    "subject": "Kamuya Açık İletişim Bilgisi",
+    "synthetic_flag": true,
+    "schema": "test_v2"
+  },
+  "paragraphs": [
+    "Performans testlerinde ortalama yanıt süresi 78 ms olarak ölçüldü.",
+    "Eğitim takvimine göre yeni dönem atölyeleri 6 hafta sürecektir.",
+    "West Sevla bölgesinde yürütülen bakım çalışmaları 27 gün içinde tamamlanacaktır.",
+    "Lake Şehamet bölgesinde yürütülen bakım çalışmaları 19 gün içinde tamamlanacaktır.",
+    "Yazılım sürüm 8.2.8 yayın takvimi onaylandı.",
+    "Müşteri memnuniyeti anketinde genel skor yüzde 73 olarak gerçekleşti.",
+    "Performans testlerinde ortalama yanıt süresi 143 ms olarak ölçüldü.",
+    "Müşteri memnuniyeti anketinde genel skor yüzde 95 olarak gerçekleşti.",
+    "Haftalık toplantıda 12 maddelik ürün yol haritası gözden geçirilmiştir.",
+    "Yazılım sürüm 8.8.8 yayın takvimi onaylandı.",
+    "Tüm genel sorularınız için yukarıdaki kurumsal iletişim adresimizi kullanabilirsiniz."
+  ],
+  "items": [
+    {
+      "field": "genel_iletisim",
+      "content": "kariyer.ankara49@ornekfirma.example"
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "dokuman_basligi": "Özel Müşteri E-posta Listesi",
+  "notlar": [
+    "Performans testlerinde ortalama yanıt süresi 34 ms olarak ölçüldü.",
+    "Eğitim takvimine göre yeni dönem atölyeleri 5 hafta sürecektir.",
+    "New Kader bölgesinde yürütülen bakım çalışmaları 18 gün içinde tamamlanacaktır."
+  ],
+  "kayitlar": {
+    "musteri_1": "qfirat923@ozel-iletisim.example",
+    "musteri_2": "aydinc36271@ic-yazisma.test",
+    "musteri_3": "yilmazkosemen836@ozel-iletisim.example",
+    "musteri_4": "maksur24800@personel-kayit.test",
+    "musteri_5": "turabi10689@personel-kayit.test",
+    "musteri_6": "bkoruturk694@musteri-mail.example",
+    "musteri_7": "erkinelkisakurek791@ozel-iletisim.example"
+  },
+  "meta": {
+    "sentetik": true,
+    "sablon": "egitim_v1"
+  }
+}

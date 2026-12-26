@@ -1,0 +1,19 @@
+{
+  "dokuman_basligi": "Özel Müşteri E-posta Listesi",
+  "notlar": [
+    "Performans testlerinde ortalama yanıt süresi 217 ms olarak ölçüldü."
+  ],
+  "kayitlar": {
+    "musteri_1": "hancerozpinar544@ic-yazisma.test",
+    "musteri_2": "afirat427@ozel-iletisim.example",
+    "musteri_3": "kalemdar172@ozel-iletisim.example",
+    "musteri_4": "yamantemucin258@musteri-mail.example",
+    "musteri_5": "dumanliberiye784@personel-kayit.test",
+    "musteri_6": "erincer89387@ic-yazisma.test",
+    "musteri_7": "erkinelsafak229@personel-kayit.test"
+  },
+  "meta": {
+    "sentetik": true,
+    "sablon": "egitim_v1"
+  }
+}

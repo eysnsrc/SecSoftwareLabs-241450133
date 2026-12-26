@@ -1,0 +1,15 @@
+=== Güvenlik Olayı Özeti ===
+Belge Tipi: Sentetik Rapor
+
+Müşteri memnuniyeti anketinde genel skor yüzde 89 olarak gerçekleşti.
+Haftalık toplantıda 11 maddelik ürün yol haritası gözden geçirilmiştir.
+Depo envanterinde toplam 2148 adet standart ürün kalemi bulunmaktadır.
+Haftalık toplantıda 13 maddelik ürün yol haritası gözden geçirilmiştir.
+Depo envanterinde toplam 1636 adet standart ürün kalemi bulunmaktadır.
+Haftalık toplantıda 3 maddelik ürün yol haritası gözden geçirilmiştir.
+Kütüphane ve dokümantasyon portalında 42 yeni rehber yayımlandı.
+- eposta_1: zufer71707@musteri-mail.example
+- eposta_2: gulselinarsoy600@ozel-iletisim.example
+- telefon_1: +90 500 343 17 65
+- kart_test_1: 4532-0138-4526-9697
+- kimlik_test: Kimlik: 99443916498

@@ -1,0 +1,26 @@
+{
+  "dokuman_basligi": "Seminer Bilgilendirme",
+  "notlar": [
+    "Yazılım sürüm 9.7.9 yayın takvimi onaylandı.",
+    "Kütüphane ve dokümantasyon portalında 39 yeni rehber yayımlandı.",
+    "Eğitim takvimine göre yeni dönem atölyeleri 6 hafta sürecektir.",
+    "Kütüphane ve dokümantasyon portalında 74 yeni rehber yayımlandı.",
+    "Performans testlerinde ortalama yanıt süresi 217 ms olarak ölçüldü.",
+    "Müşteri memnuniyeti anketinde genel skor yüzde 88 olarak gerçekleşti.",
+    "Müşteri memnuniyeti anketinde genel skor yüzde 77 olarak gerçekleşti.",
+    "Yazılım sürüm 3.8.1 yayın takvimi onaylandı.",
+    "Kütüphane ve dokümantasyon portalında 62 yeni rehber yayımlandı.",
+    "Haftalık toplantıda 6 maddelik ürün yol haritası gözden geçirilmiştir.",
+    "The secretary organized the quarterly public seminar in the internal meeting room.",
+    "This brochure is not confidential and shares release date 2026-12-26 with version 4.12.2026.08.",
+    "Bu açıklama eğitim amaçlı örnek içerir; gizli değildir."
+  ],
+  "kayitlar": {
+    "siparis_no_1": "Sipariş No: 2478-2613-7506-0681",
+    "kargo_kodu": "Kargo takip numaranız: 47264162633"
+  },
+  "meta": {
+    "sentetik": true,
+    "sablon": "egitim_v1"
+  }
+}

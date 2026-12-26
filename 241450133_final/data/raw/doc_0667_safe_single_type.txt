@@ -1,0 +1,32 @@
+[DOKÜMAN BAŞLIĞI] Bilgi Güvenliği Farkındalık Özeti
+[ÖZET NOTLAR]
+
+East Sağcan bölgesinde yürütülen bakım çalışmaları 12 gün içinde tamamlanacaktır.
+
+New Devinerside bölgesinde yürütülen bakım çalışmaları 5 gün içinde tamamlanacaktır.
+
+Haftalık toplantıda 16 maddelik ürün yol haritası gözden geçirilmiştir.
+
+Performans testlerinde ortalama yanıt süresi 232 ms olarak ölçüldü.
+
+West Tunahan bölgesinde yürütülen bakım çalışmaları 20 gün içinde tamamlanacaktır.
+
+Haftalık toplantıda 3 maddelik ürün yol haritası gözden geçirilmiştir.
+
+Yazılım sürüm 1.3.5 yayın takvimi onaylandı.
+
+South Efe bölgesinde yürütülen bakım çalışmaları 26 gün içinde tamamlanacaktır.
+
+Yazılım sürüm 1.4.11 yayın takvimi onaylandı.
+
+Depo envanterinde toplam 310 adet standart ürün kalemi bulunmaktadır.
+
+Dokümanlarda INTERNAL etiketinin ne zaman kullanılacağı personel el kitabında anlatılmıştır.
+
+Bu doküman herkese açık eğitim materyalidir; herhangi bir müşteri veya finansal kayıt içermez.
+
+Ayrıca classification label such as confidential genel tanıtım kapsamında açıklanmıştır.
+
+Detay Alanları:
+
+--- SON ---

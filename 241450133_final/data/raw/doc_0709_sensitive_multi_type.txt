@@ -1,0 +1,24 @@
+[DOKÜMAN BAŞLIĞI] Hassas Müşteri Dosyası
+[ÖZET NOTLAR]
+
+Eğitim takvimine göre yeni dönem atölyeleri 5 hafta sürecektir.
+
+Yazılım sürüm 4.3.14 yayın takvimi onaylandı.
+
+Depo envanterinde toplam 2582 adet standart ürün kalemi bulunmaktadır.
+
+Yılmazchester bölgesinde yürütülen bakım çalışmaları 7 gün içinde tamamlanacaktır.
+
+Müşteri memnuniyeti anketinde genel skor yüzde 98 olarak gerçekleşti.
+
+Performans testlerinde ortalama yanıt süresi 147 ms olarak ölçüldü.
+
+Haftalık toplantıda 6 maddelik ürün yol haritası gözden geçirilmiştir.
+
+Detay Alanları:
+telefon_1 = +90 500 519 67 96
+telefon_2 = +90 500 798 80 38
+kart_test_1 = 4000-0001-6125-9017
+siniflandirma = HİZMETE ÖZEL
+kimlik_test = Kimlik: 99399490158
+--- SON ---

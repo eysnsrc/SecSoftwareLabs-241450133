@@ -1,0 +1,27 @@
+[DOKÜMAN BAŞLIĞI] Operasyon Toplantı Tutanağı
+[ÖZET NOTLAR]
+
+Yazılım sürüm 9.9.11 yayın takvimi onaylandı.
+
+Kütüphane ve dokümantasyon portalında 37 yeni rehber yayımlandı.
+
+Zehranurchester bölgesinde yürütülen bakım çalışmaları 23 gün içinde tamamlanacaktır.
+
+Depo envanterinde toplam 3321 adet standart ürün kalemi bulunmaktadır.
+
+Müşteri memnuniyeti anketinde genel skor yüzde 83 olarak gerçekleşti.
+
+Müşteri memnuniyeti anketinde genel skor yüzde 89 olarak gerçekleşti.
+
+Müşteri memnuniyeti anketinde genel skor yüzde 96 olarak gerçekleşti.
+
+Depo envanterinde toplam 3019 adet standart ürün kalemi bulunmaktadır.
+
+Haftalık toplantıda 7 maddelik ürün yol haritası gözden geçirilmiştir.
+
+Eğitim takvimine göre yeni dönem atölyeleri 5 hafta sürecektir.
+
+Detay Alanları:
+ilgili_eposta = tmanco361@ic-yazisma.test
+ilgili_telefon = +90 500 787 65 90
+--- SON ---

@@ -1,0 +1,15 @@
+{
+  "dokuman_basligi": "Sentetik Ödeme Kaydı",
+  "notlar": [
+    "Depo envanterinde toplam 2770 adet standart ürün kalemi bulunmaktadır.",
+    "Şehametside bölgesinde yürütülen bakım çalışmaları 1 gün içinde tamamlanacaktır.",
+    "Depo envanterinde toplam 1280 adet standart ürün kalemi bulunmaktadır."
+  ],
+  "kayitlar": {
+    "test_kart_1": "4111-1108-7059-3253"
+  },
+  "meta": {
+    "sentetik": true,
+    "sablon": "egitim_v1"
+  }
+}

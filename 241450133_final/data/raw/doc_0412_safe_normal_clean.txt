@@ -1,0 +1,8 @@
+=== Ofis Duyurusu ===
+Belge Tipi: Sentetik Rapor
+
+Performans testlerinde ortalama yanıt süresi 18 ms olarak ölçüldü.
+Performans testlerinde ortalama yanıt süresi 131 ms olarak ölçüldü.
+- departman: Pazarlama
+- donem: 2026-Q1
+- durum: Yayınlandı

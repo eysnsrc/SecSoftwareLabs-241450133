@@ -1,0 +1,21 @@
+{
+  "dokuman_basligi": "Sürüm Notları",
+  "notlar": [
+    "Kütüphane ve dokümantasyon portalında 35 yeni rehber yayımlandı.",
+    "Depo envanterinde toplam 3739 adet standart ürün kalemi bulunmaktadır.",
+    "Kütüphane ve dokümantasyon portalında 52 yeni rehber yayımlandı.",
+    "Depo envanterinde toplam 1838 adet standart ürün kalemi bulunmaktadır.",
+    "Yazılım sürüm 4.0.11 yayın takvimi onaylandı.",
+    "Haftalık toplantıda 7 maddelik ürün yol haritası gözden geçirilmiştir.",
+    "Müşteri memnuniyeti anketinde genel skor yüzde 85 olarak gerçekleşti."
+  ],
+  "kayitlar": {
+    "departman": "Mühendislik",
+    "donem": "2026-Q1",
+    "durum": "Taslak"
+  },
+  "meta": {
+    "sentetik": true,
+    "sablon": "egitim_v1"
+  }
+}

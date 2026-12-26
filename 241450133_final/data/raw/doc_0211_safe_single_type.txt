@@ -1,0 +1,15 @@
+=== Kamuya Açık İletişim Bilgisi ===
+Belge Tipi: Sentetik Rapor
+
+Haftalık toplantıda 5 maddelik ürün yol haritası gözden geçirilmiştir.
+Port Talibeview bölgesinde yürütülen bakım çalışmaları 27 gün içinde tamamlanacaktır.
+Kütüphane ve dokümantasyon portalında 30 yeni rehber yayımlandı.
+Eğitim takvimine göre yeni dönem atölyeleri 5 hafta sürecektir.
+Eğitim takvimine göre yeni dönem atölyeleri 5 hafta sürecektir.
+Depo envanterinde toplam 189 adet standart ürün kalemi bulunmaktadır.
+Haftalık toplantıda 17 maddelik ürün yol haritası gözden geçirilmiştir.
+Eğitim takvimine göre yeni dönem atölyeleri 3 hafta sürecektir.
+Kütüphane ve dokümantasyon portalında 16 yeni rehber yayımlandı.
+Yazılım sürüm 1.8.11 yayın takvimi onaylandı.
+Tüm genel sorularınız için yukarıdaki kurumsal iletişim adresimizi kullanabilirsiniz.
+- genel_iletisim: iletisim.servis@sentetik.test

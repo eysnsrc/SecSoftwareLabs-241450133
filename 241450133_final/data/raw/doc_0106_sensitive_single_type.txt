@@ -1,0 +1,7 @@
+=== Sentetik Kimlik Kayıt Formu ===
+Belge Tipi: Sentetik Rapor
+
+Berkiview bölgesinde yürütülen bakım çalışmaları 26 gün içinde tamamlanacaktır.
+Haftalık toplantıda 5 maddelik ürün yol haritası gözden geçirilmiştir.
+Kütüphane ve dokümantasyon portalında 31 yeni rehber yayımlandı.
+- sentetik_kimlik: Kimlik: 99886291282

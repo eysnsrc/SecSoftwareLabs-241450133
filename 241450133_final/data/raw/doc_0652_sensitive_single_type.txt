@@ -1,0 +1,10 @@
+[DOKÜMAN BAŞLIĞI] Sentetik Kimlik Kayıt Formu
+[ÖZET NOTLAR]
+
+Performans testlerinde ortalama yanıt süresi 86 ms olarak ölçüldü.
+
+Yazılım sürüm 6.12.20 yayın takvimi onaylandı.
+
+Detay Alanları:
+sentetik_kimlik = Kimlik: 99917026340
+--- SON ---

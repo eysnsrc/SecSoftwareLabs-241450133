@@ -1,0 +1,14 @@
+=== Destek Ekibi Haftalık Günlük ===
+Belge Tipi: Sentetik Rapor
+
+Haftalık toplantıda 11 maddelik ürün yol haritası gözden geçirilmiştir.
+Haftalık toplantıda 18 maddelik ürün yol haritası gözden geçirilmiştir.
+Kütüphane ve dokümantasyon portalında 80 yeni rehber yayımlandı.
+Eğitim takvimine göre yeni dönem atölyeleri 2 hafta sürecektir.
+Kütüphane ve dokümantasyon portalında 87 yeni rehber yayımlandı.
+Depo envanterinde toplam 3132 adet standart ürün kalemi bulunmaktadır.
+Depo envanterinde toplam 2209 adet standart ürün kalemi bulunmaktadır.
+Haftalık toplantıda 6 maddelik ürün yol haritası gözden geçirilmiştir.
+Yazılım sürüm 9.0.1 yayın takvimi onaylandı.
+- ilgili_telefon: +90 500 472 59 29
+- gizlilik_notu: CONFIDENTIAL

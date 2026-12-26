@@ -1,0 +1,25 @@
+{
+  "header": {
+    "subject": "Kargo Lojistik Raporu",
+    "synthetic_flag": true,
+    "schema": "test_v2"
+  },
+  "paragraphs": [
+    "Yazılım sürüm 9.15.6 yayın takvimi onaylandı.",
+    "Yazılım sürüm 8.1.6 yayın takvimi onaylandı."
+  ],
+  "items": [
+    {
+      "field": "departman",
+      "content": "Pazarlama"
+    },
+    {
+      "field": "donem",
+      "content": "2026-Q3"
+    },
+    {
+      "field": "durum",
+      "content": "Taslak"
+    }
+  ]
+}

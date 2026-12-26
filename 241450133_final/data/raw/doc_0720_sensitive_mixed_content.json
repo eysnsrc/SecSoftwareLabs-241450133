@@ -1,0 +1,29 @@
+{
+  "header": {
+    "subject": "Proje Durum ve İletişim Özeti",
+    "synthetic_flag": true,
+    "schema": "test_v2"
+  },
+  "paragraphs": [
+    "Depo envanterinde toplam 182 adet standart ürün kalemi bulunmaktadır.",
+    "Müşteri memnuniyeti anketinde genel skor yüzde 81 olarak gerçekleşti.",
+    "Haftalık toplantıda 14 maddelik ürün yol haritası gözden geçirilmiştir.",
+    "Kütüphane ve dokümantasyon portalında 86 yeni rehber yayımlandı.",
+    "Yılmaztown bölgesinde yürütülen bakım çalışmaları 20 gün içinde tamamlanacaktır.",
+    "Kütüphane ve dokümantasyon portalında 82 yeni rehber yayımlandı."
+  ],
+  "items": [
+    {
+      "field": "ilgili_eposta",
+      "content": "ensari62958@ic-yazisma.test"
+    },
+    {
+      "field": "ilgili_telefon",
+      "content": "+1 555 010 1388"
+    },
+    {
+      "field": "odeme_test",
+      "content": "5105-1053-4195-2810"
+    }
+  ]
+}

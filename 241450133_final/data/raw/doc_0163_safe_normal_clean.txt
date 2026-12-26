@@ -1,0 +1,10 @@
+=== Ofis Duyurusu ===
+Belge Tipi: Sentetik Rapor
+
+Depo envanterinde toplam 161 adet standart ürün kalemi bulunmaktadır.
+Müşteri memnuniyeti anketinde genel skor yüzde 73 olarak gerçekleşti.
+New Yaşarbury bölgesinde yürütülen bakım çalışmaları 16 gün içinde tamamlanacaktır.
+Lake Taciddinville bölgesinde yürütülen bakım çalışmaları 14 gün içinde tamamlanacaktır.
+- departman: İnsan Kaynakları
+- donem: 2026-Q1
+- durum: Taslak

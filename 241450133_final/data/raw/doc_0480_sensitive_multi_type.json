@@ -1,0 +1,22 @@
+{
+  "dokuman_basligi": "Hassas Müşteri Dosyası",
+  "notlar": [
+    "Yazılım sürüm 7.9.17 yayın takvimi onaylandı.",
+    "Bilenderfurt bölgesinde yürütülen bakım çalışmaları 6 gün içinde tamamlanacaktır.",
+    "Depo envanterinde toplam 429 adet standart ürün kalemi bulunmaktadır.",
+    "Eğitim takvimine göre yeni dönem atölyeleri 2 hafta sürecektir.",
+    "Yazılım sürüm 9.13.19 yayın takvimi onaylandı.",
+    "Performans testlerinde ortalama yanıt süresi 147 ms olarak ölçüldü.",
+    "Performans testlerinde ortalama yanıt süresi 183 ms olarak ölçüldü.",
+    "Bu dosya STRICTLY INTERNAL olup kurum dışına aktarılamaz."
+  ],
+  "kayitlar": {
+    "kart_test_1": "5105-1057-8870-7156",
+    "siniflandirma": "CONFIDENTIAL",
+    "kimlik_test": "Kimlik: 99867673892"
+  },
+  "meta": {
+    "sentetik": true,
+    "sablon": "egitim_v1"
+  }
+}

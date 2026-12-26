@@ -1,0 +1,14 @@
+{
+  "dokuman_basligi": "Sentetik Kimlik Kayıt Formu",
+  "notlar": [
+    "Müşteri memnuniyeti anketinde genel skor yüzde 98 olarak gerçekleşti."
+  ],
+  "kayitlar": {
+    "sentetik_kimlik": "Kimlik: 99847657072",
+    "sentetik_kimlik_2": "Kimlik: 99200928290"
+  },
+  "meta": {
+    "sentetik": true,
+    "sablon": "egitim_v1"
+  }
+}

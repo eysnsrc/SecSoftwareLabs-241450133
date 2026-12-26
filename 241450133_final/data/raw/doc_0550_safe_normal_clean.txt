@@ -1,0 +1,8 @@
+=== Ofis Duyurusu ===
+Belge Tipi: Sentetik Rapor
+
+Eğitim takvimine göre yeni dönem atölyeleri 6 hafta sürecektir.
+Yazılım sürüm 9.5.2 yayın takvimi onaylandı.
+- departman: İnsan Kaynakları
+- donem: 2026-Q3
+- durum: Tamamlandı

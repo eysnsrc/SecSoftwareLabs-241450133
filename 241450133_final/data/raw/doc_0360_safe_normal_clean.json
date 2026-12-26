@@ -1,0 +1,18 @@
+{
+  "dokuman_basligi": "Genel Faaliyet Özeti",
+  "notlar": [
+    "Performans testlerinde ortalama yanıt süresi 59 ms olarak ölçüldü.",
+    "Müşteri memnuniyeti anketinde genel skor yüzde 80 olarak gerçekleşti.",
+    "Yazılım sürüm 4.11.0 yayın takvimi onaylandı.",
+    "Depo envanterinde toplam 3721 adet standart ürün kalemi bulunmaktadır."
+  ],
+  "kayitlar": {
+    "departman": "İnsan Kaynakları",
+    "donem": "2026-Q1",
+    "durum": "Taslak"
+  },
+  "meta": {
+    "sentetik": true,
+    "sablon": "egitim_v1"
+  }
+}

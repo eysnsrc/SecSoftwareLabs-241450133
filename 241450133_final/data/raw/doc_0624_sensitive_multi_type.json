@@ -1,0 +1,34 @@
+{
+  "header": {
+    "subject": "Hassas Müşteri Dosyası",
+    "synthetic_flag": true,
+    "schema": "test_v2"
+  },
+  "paragraphs": [
+    "Kütüphane ve dokümantasyon portalında 46 yeni rehber yayımlandı.",
+    "Eğitim takvimine göre yeni dönem atölyeleri 4 hafta sürecektir.",
+    "Haftalık toplantıda 7 maddelik ürün yol haritası gözden geçirilmiştir.",
+    "Haftalık toplantıda 17 maddelik ürün yol haritası gözden geçirilmiştir.",
+    "Kütüphane ve dokümantasyon portalında 57 yeni rehber yayımlandı.",
+    "Haftalık toplantıda 7 maddelik ürün yol haritası gözden geçirilmiştir.",
+    "Yazılım sürüm 6.15.16 yayın takvimi onaylandı."
+  ],
+  "items": [
+    {
+      "field": "eposta_1",
+      "content": "xhayrioglu790@musteri-mail.example"
+    },
+    {
+      "field": "eposta_2",
+      "content": "corluabdulkerim174@personel-kayit.test"
+    },
+    {
+      "field": "kart_test_1",
+      "content": "4000-0024-4654-6770"
+    },
+    {
+      "field": "kimlik_test",
+      "content": "Kimlik: 99205171004"
+    }
+  ]
+}

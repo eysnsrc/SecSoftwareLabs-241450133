@@ -1,0 +1,11 @@
+bolum,kategori,veri,durum
+ozet,ilgili_eposta,faksu381@personel-kayit.test,aktif
+ozet,ilgili_telefon,+1 555 010 2862,aktif
+ozet,odeme_test,4532-0148-2308-8299,aktif
+ozet,kimlik_no,Kimlik: 99868419666,aktif
+aciklama,satir_1,Eğitim takvimine göre yeni dönem atölyeleri 6 hafta sürecektir.,bilgi
+aciklama,satir_2,Performans testlerinde ortalama yanıt süresi 174 ms olarak ölçüldü.,bilgi
+aciklama,satir_3,Demirelmouth bölgesinde yürütülen bakım çalışmaları 15 gün içinde tamamlanacaktır.,bilgi
+aciklama,satir_4,Yazılım sürüm 5.4.1 yayın takvimi onaylandı.,bilgi
+aciklama,satir_5,Yazılım sürüm 2.14.14 yayın takvimi onaylandı.,bilgi
+aciklama,satir_6,Kütüphane ve dokümantasyon portalında 51 yeni rehber yayımlandı.,bilgi

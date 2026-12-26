@@ -1,0 +1,13 @@
+=== Proje Durum ve İletişim Özeti ===
+Belge Tipi: Sentetik Rapor
+
+Kütüphane ve dokümantasyon portalında 65 yeni rehber yayımlandı.
+Eğitim takvimine göre yeni dönem atölyeleri 5 hafta sürecektir.
+Depo envanterinde toplam 2798 adet standart ürün kalemi bulunmaktadır.
+Müşteri memnuniyeti anketinde genel skor yüzde 93 olarak gerçekleşti.
+Eğitim takvimine göre yeni dönem atölyeleri 6 hafta sürecektir.
+Depo envanterinde toplam 180 adet standart ürün kalemi bulunmaktadır.
+Depo envanterinde toplam 2172 adet standart ürün kalemi bulunmaktadır.
+Müşteri memnuniyeti anketinde genel skor yüzde 74 olarak gerçekleşti.
+- ilgili_eposta: erdursun56161@ozel-iletisim.example
+- ilgili_telefon: +90 500 625 87 73

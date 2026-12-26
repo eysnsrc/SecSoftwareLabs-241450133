@@ -1,0 +1,13 @@
+=== Proje Durum ve İletişim Özeti ===
+Belge Tipi: Sentetik Rapor
+
+Performans testlerinde ortalama yanıt süresi 101 ms olarak ölçüldü.
+Haftalık toplantıda 3 maddelik ürün yol haritası gözden geçirilmiştir.
+Kütüphane ve dokümantasyon portalında 70 yeni rehber yayımlandı.
+Depo envanterinde toplam 1178 adet standart ürün kalemi bulunmaktadır.
+Müşteri memnuniyeti anketinde genel skor yüzde 89 olarak gerçekleşti.
+Yazılım sürüm 9.11.2 yayın takvimi onaylandı.
+Müşteri memnuniyeti anketinde genel skor yüzde 95 olarak gerçekleşti.
+- ilgili_eposta: tevetoglurojnu480@musteri-mail.example
+- gizlilik_notu: CONFIDENTIAL
+- ilgili_telefon: +90 500 527 47 24

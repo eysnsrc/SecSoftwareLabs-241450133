@@ -1,0 +1,10 @@
+bolum,kategori,veri,durum
+ozet,ilgili_eposta,bgulen896@ozel-iletisim.example,aktif
+ozet,ilgili_telefon,+90 500 797 28 59,aktif
+ozet,gizlilik_notu,PRIVATE KEY,aktif
+ozet,odeme_test,5105-1080-5263-2118,aktif
+aciklama,satir_1,Müşteri memnuniyeti anketinde genel skor yüzde 87 olarak gerçekleşti.,bilgi
+aciklama,satir_2,East Safura bölgesinde yürütülen bakım çalışmaları 17 gün içinde tamamlanacaktır.,bilgi
+aciklama,satir_3,Kütüphane ve dokümantasyon portalında 20 yeni rehber yayımlandı.,bilgi
+aciklama,satir_4,Depo envanterinde toplam 456 adet standart ürün kalemi bulunmaktadır.,bilgi
+aciklama,satir_5,Haftalık toplantıda 5 maddelik ürün yol haritası gözden geçirilmiştir.,bilgi

@@ -1,0 +1,17 @@
+{
+  "dokuman_basligi": "Hassas Müşteri Dosyası",
+  "notlar": [
+    "Depo envanterinde toplam 4152 adet standart ürün kalemi bulunmaktadır.",
+    "Müşteri memnuniyeti anketinde genel skor yüzde 95 olarak gerçekleşti.",
+    "Performans testlerinde ortalama yanıt süresi 81 ms olarak ölçüldü.",
+    "Yazılım sürüm 9.14.5 yayın takvimi onaylandı."
+  ],
+  "kayitlar": {
+    "kart_test_1": "4532-0126-5496-3309",
+    "kimlik_test": "Kimlik: 99833444778"
+  },
+  "meta": {
+    "sentetik": true,
+    "sablon": "egitim_v1"
+  }
+}

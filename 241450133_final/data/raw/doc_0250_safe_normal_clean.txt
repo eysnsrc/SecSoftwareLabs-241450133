@@ -1,0 +1,8 @@
+=== Genel Faaliyet Özeti ===
+Belge Tipi: Sentetik Rapor
+
+Performans testlerinde ortalama yanıt süresi 197 ms olarak ölçüldü.
+Yazılım sürüm 7.6.15 yayın takvimi onaylandı.
+- departman: Pazarlama
+- donem: 2026-Q2
+- durum: Tamamlandı

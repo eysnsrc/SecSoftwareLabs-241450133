@@ -1,0 +1,12 @@
+=== Destek Ekibi Haftalık Günlük ===
+Belge Tipi: Sentetik Rapor
+
+Depo envanterinde toplam 2919 adet standart ürün kalemi bulunmaktadır.
+Müşteri memnuniyeti anketinde genel skor yüzde 93 olarak gerçekleşti.
+Depo envanterinde toplam 839 adet standart ürün kalemi bulunmaktadır.
+Müşteri memnuniyeti anketinde genel skor yüzde 88 olarak gerçekleşti.
+Yazılım sürüm 7.7.18 yayın takvimi onaylandı.
+Depo envanterinde toplam 3613 adet standart ürün kalemi bulunmaktadır.
+- gizlilik_notu: CONFIDENTIAL
+- gizlilik_notu: CONFIDENTIAL
+- ilgili_telefon: +90 500 307 27 49

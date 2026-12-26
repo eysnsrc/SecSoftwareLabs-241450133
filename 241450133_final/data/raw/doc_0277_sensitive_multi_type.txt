@@ -1,0 +1,9 @@
+=== Hassas Müşteri Dosyası ===
+Belge Tipi: Sentetik Rapor
+
+Depo envanterinde toplam 4394 adet standart ürün kalemi bulunmaktadır.
+Performans testlerinde ortalama yanıt süresi 49 ms olarak ölçüldü.
+- eposta_1: ticen21127@ozel-iletisim.example
+- kart_test_1: 4111-1131-2447-3157
+- siniflandirma: API_KEY
+- kimlik_test: Kimlik: 99477686398

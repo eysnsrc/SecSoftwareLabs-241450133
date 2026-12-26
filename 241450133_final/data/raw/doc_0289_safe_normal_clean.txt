@@ -1,0 +1,13 @@
+=== Kargo Lojistik Raporu ===
+Belge Tipi: Sentetik Rapor
+
+Kütüphane ve dokümantasyon portalında 77 yeni rehber yayımlandı.
+Eğitim takvimine göre yeni dönem atölyeleri 6 hafta sürecektir.
+Performans testlerinde ortalama yanıt süresi 187 ms olarak ölçüldü.
+Kütüphane ve dokümantasyon portalında 47 yeni rehber yayımlandı.
+Eğitim takvimine göre yeni dönem atölyeleri 5 hafta sürecektir.
+North Tanbayfort bölgesinde yürütülen bakım çalışmaları 27 gün içinde tamamlanacaktır.
+Eğitim takvimine göre yeni dönem atölyeleri 4 hafta sürecektir.
+- departman: İnsan Kaynakları
+- donem: 2026-Q1
+- durum: Taslak

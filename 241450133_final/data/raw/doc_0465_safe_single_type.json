@@ -1,0 +1,20 @@
+{
+  "dokuman_basligi": "Kamuya Açık İletişim Bilgisi",
+  "notlar": [
+    "Haftalık toplantıda 12 maddelik ürün yol haritası gözden geçirilmiştir.",
+    "Yazılım sürüm 4.12.16 yayın takvimi onaylandı.",
+    "Kütüphane ve dokümantasyon portalında 58 yeni rehber yayımlandı.",
+    "Hançermouth bölgesinde yürütülen bakım çalışmaları 19 gün içinde tamamlanacaktır.",
+    "Depo envanterinde toplam 3456 adet standart ürün kalemi bulunmaktadır.",
+    "Yazılım sürüm 3.5.6 yayın takvimi onaylandı.",
+    "Depo envanterinde toplam 722 adet standart ürün kalemi bulunmaktadır.",
+    "Tüm genel sorularınız için yukarıdaki kurumsal iletişim adresimizi kullanabilirsiniz."
+  ],
+  "kayitlar": {
+    "genel_iletisim": "kariyer.servis54@ornekfirma.example"
+  },
+  "meta": {
+    "sentetik": true,
+    "sablon": "egitim_v1"
+  }
+}

@@ -1,0 +1,15 @@
+=== Kamuya Açık İletişim Bilgisi ===
+Belge Tipi: Sentetik Rapor
+
+Haftalık toplantıda 4 maddelik ürün yol haritası gözden geçirilmiştir.
+Yazılım sürüm 1.6.7 yayın takvimi onaylandı.
+Kütüphane ve dokümantasyon portalında 15 yeni rehber yayımlandı.
+Eğitim takvimine göre yeni dönem atölyeleri 2 hafta sürecektir.
+Eğitim takvimine göre yeni dönem atölyeleri 6 hafta sürecektir.
+Depo envanterinde toplam 3373 adet standart ürün kalemi bulunmaktadır.
+Yazılım sürüm 3.0.20 yayın takvimi onaylandı.
+Performans testlerinde ortalama yanıt süresi 86 ms olarak ölçüldü.
+Eğitim takvimine göre yeni dönem atölyeleri 6 hafta sürecektir.
+Müşteri memnuniyeti anketinde genel skor yüzde 77 olarak gerçekleşti.
+Tüm genel sorularınız için yukarıdaki kurumsal iletişim adresimizi kullanabilirsiniz.
+- genel_iletisim: basvuru.genel34@egitim.test

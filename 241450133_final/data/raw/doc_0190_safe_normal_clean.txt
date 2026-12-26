@@ -1,0 +1,16 @@
+=== Sürüm Notları ===
+Belge Tipi: Sentetik Rapor
+
+Kanakton bölgesinde yürütülen bakım çalışmaları 7 gün içinde tamamlanacaktır.
+Depo envanterinde toplam 567 adet standart ürün kalemi bulunmaktadır.
+Yazılım sürüm 3.1.15 yayın takvimi onaylandı.
+Performans testlerinde ortalama yanıt süresi 59 ms olarak ölçüldü.
+Kütüphane ve dokümantasyon portalında 70 yeni rehber yayımlandı.
+Haftalık toplantıda 18 maddelik ürün yol haritası gözden geçirilmiştir.
+Cedideville bölgesinde yürütülen bakım çalışmaları 15 gün içinde tamamlanacaktır.
+Eğitim takvimine göre yeni dönem atölyeleri 6 hafta sürecektir.
+Kütüphane ve dokümantasyon portalında 73 yeni rehber yayımlandı.
+Kütüphane ve dokümantasyon portalında 29 yeni rehber yayımlandı.
+- departman: Mühendislik
+- donem: 2026-Q3
+- durum: Yayınlandı

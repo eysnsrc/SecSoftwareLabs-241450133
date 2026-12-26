@@ -1,0 +1,12 @@
+[DOKÜMAN BAŞLIĞI] Sürüm Notları
+[ÖZET NOTLAR]
+
+Müşteri memnuniyeti anketinde genel skor yüzde 97 olarak gerçekleşti.
+
+Haftalık toplantıda 15 maddelik ürün yol haritası gözden geçirilmiştir.
+
+Detay Alanları:
+departman = Lojistik
+donem = 2026-Q4
+durum = Tamamlandı
+--- SON ---

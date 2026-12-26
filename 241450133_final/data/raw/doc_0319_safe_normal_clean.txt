@@ -1,0 +1,8 @@
+=== Sürüm Notları ===
+Belge Tipi: Sentetik Rapor
+
+Müşteri memnuniyeti anketinde genel skor yüzde 72 olarak gerçekleşti.
+Çinerkhaven bölgesinde yürütülen bakım çalışmaları 24 gün içinde tamamlanacaktır.
+- departman: Mühendislik
+- donem: 2026-Q4
+- durum: Yayınlandı

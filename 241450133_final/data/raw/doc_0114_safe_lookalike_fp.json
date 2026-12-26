@@ -1,0 +1,18 @@
+{
+  "dokuman_basligi": "Seminer Bilgilendirme",
+  "notlar": [
+    "Yazılım sürüm 7.3.10 yayın takvimi onaylandı.",
+    "Eğitim takvimine göre yeni dönem atölyeleri 6 hafta sürecektir.",
+    "The secretary organized the quarterly public seminar in the internal meeting room.",
+    "This brochure is not confidential and shares release date 2026-12-26 with version 4.12.2026.08.",
+    "Bu açıklama eğitim amaçlı örnek içerir; gizli değildir."
+  ],
+  "kayitlar": {
+    "siparis_no_1": "Sipariş No: 9434-7955-2763-6558",
+    "kargo_kodu": "Kargo takip numaranız: 58334254774"
+  },
+  "meta": {
+    "sentetik": true,
+    "sablon": "egitim_v1"
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "header": {
+    "subject": "Kargo Lojistik Raporu",
+    "synthetic_flag": true,
+    "schema": "test_v2"
+  },
+  "paragraphs": [
+    "Kütüphane ve dokümantasyon portalında 68 yeni rehber yayımlandı.",
+    "Yazılım sürüm 9.7.10 yayın takvimi onaylandı.",
+    "Performans testlerinde ortalama yanıt süresi 72 ms olarak ölçüldü.",
+    "Performans testlerinde ortalama yanıt süresi 123 ms olarak ölçüldü."
+  ],
+  "items": [
+    {
+      "field": "departman",
+      "content": "İnsan Kaynakları"
+    },
+    {
+      "field": "donem",
+      "content": "2026-Q2"
+    },
+    {
+      "field": "durum",
+      "content": "Tamamlandı"
+    }
+  ]
+}

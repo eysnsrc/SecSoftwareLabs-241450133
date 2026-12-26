@@ -1,0 +1,18 @@
+{
+  "dokuman_basligi": "Kargo Lojistik Raporu",
+  "notlar": [
+    "Müşteri memnuniyeti anketinde genel skor yüzde 94 olarak gerçekleşti.",
+    "Haftalık toplantıda 6 maddelik ürün yol haritası gözden geçirilmiştir.",
+    "Depo envanterinde toplam 1191 adet standart ürün kalemi bulunmaktadır.",
+    "Yazılım sürüm 4.12.11 yayın takvimi onaylandı."
+  ],
+  "kayitlar": {
+    "departman": "İnsan Kaynakları",
+    "donem": "2026-Q2",
+    "durum": "Yayınlandı"
+  },
+  "meta": {
+    "sentetik": true,
+    "sablon": "egitim_v1"
+  }
+}

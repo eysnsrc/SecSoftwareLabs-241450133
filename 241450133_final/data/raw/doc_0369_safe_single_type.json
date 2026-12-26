@@ -1,0 +1,17 @@
+{
+  "dokuman_basligi": "Bilgi Güvenliği Farkındalık Özeti",
+  "notlar": [
+    "Performans testlerinde ortalama yanıt süresi 53 ms olarak ölçüldü.",
+    "Müşteri memnuniyeti anketinde genel skor yüzde 75 olarak gerçekleşti.",
+    "Depo envanterinde toplam 1806 adet standart ürün kalemi bulunmaktadır.",
+    "Kütüphane ve dokümantasyon portalında 33 yeni rehber yayımlandı.",
+    "Dokümanlarda INTERNAL etiketinin ne zaman kullanılacağı personel el kitabında anlatılmıştır.",
+    "Bu doküman herkese açık eğitim materyalidir; herhangi bir müşteri veya finansal kayıt içermez.",
+    "Ayrıca classification label such as confidential genel tanıtım kapsamında açıklanmıştır."
+  ],
+  "kayitlar": {},
+  "meta": {
+    "sentetik": true,
+    "sablon": "egitim_v1"
+  }
+}

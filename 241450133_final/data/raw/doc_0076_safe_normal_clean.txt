@@ -1,0 +1,10 @@
+=== Ofis Duyurusu ===
+Belge Tipi: Sentetik Rapor
+
+Yazılım sürüm 7.8.9 yayın takvimi onaylandı.
+Performans testlerinde ortalama yanıt süresi 78 ms olarak ölçüldü.
+Haftalık toplantıda 4 maddelik ürün yol haritası gözden geçirilmiştir.
+Müşteri memnuniyeti anketinde genel skor yüzde 90 olarak gerçekleşti.
+- departman: Pazarlama
+- donem: 2026-Q1
+- durum: Taslak

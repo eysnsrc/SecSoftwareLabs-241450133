@@ -1,0 +1,13 @@
+=== Özel Müşteri E-posta Listesi ===
+Belge Tipi: Sentetik Rapor
+
+Müşteri memnuniyeti anketinde genel skor yüzde 80 olarak gerçekleşti.
+Kütüphane ve dokümantasyon portalında 58 yeni rehber yayımlandı.
+- musteri_1: demiriz52257@ic-yazisma.test
+- musteri_2: arisoyarslan519@ozel-iletisim.example
+- musteri_3: isezer453@musteri-mail.example
+- musteri_4: ndumanli437@musteri-mail.example
+- musteri_5: akcaybozbag585@musteri-mail.example
+- musteri_6: eraslanmemili731@musteri-mail.example
+- musteri_7: hazineakca801@ic-yazisma.test
+- musteri_8: xdemir388@musteri-mail.example

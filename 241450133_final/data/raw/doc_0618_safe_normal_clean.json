@@ -1,0 +1,27 @@
+{
+  "header": {
+    "subject": "Ofis Duyurusu",
+    "synthetic_flag": true,
+    "schema": "test_v2"
+  },
+  "paragraphs": [
+    "Depo envanterinde toplam 1781 adet standart ürün kalemi bulunmaktadır.",
+    "Müşteri memnuniyeti anketinde genel skor yüzde 80 olarak gerçekleşti.",
+    "Kütüphane ve dokümantasyon portalında 77 yeni rehber yayımlandı.",
+    "Haftalık toplantıda 9 maddelik ürün yol haritası gözden geçirilmiştir."
+  ],
+  "items": [
+    {
+      "field": "departman",
+      "content": "Lojistik"
+    },
+    {
+      "field": "donem",
+      "content": "2026-Q2"
+    },
+    {
+      "field": "durum",
+      "content": "Yayınlandı"
+    }
+  ]
+}

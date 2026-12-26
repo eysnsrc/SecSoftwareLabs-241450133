@@ -1,0 +1,10 @@
+=== Güvenlik Olayı Özeti ===
+Belge Tipi: Sentetik Rapor
+
+Haftalık toplantıda 4 maddelik ürün yol haritası gözden geçirilmiştir.
+Kütüphane ve dokümantasyon portalında 73 yeni rehber yayımlandı.
+Haftalık toplantıda 6 maddelik ürün yol haritası gözden geçirilmiştir.
+Haftalık toplantıda 4 maddelik ürün yol haritası gözden geçirilmiştir.
+- eposta_1: niyaziakcay170@ozel-iletisim.example
+- telefon_1: +90 500 880 74 73
+- telefon_2: +90 500 201 29 92

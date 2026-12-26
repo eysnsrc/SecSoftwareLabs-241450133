@@ -1,0 +1,23 @@
+{
+  "header": {
+    "subject": "Kamuya Açık İletişim Bilgisi",
+    "synthetic_flag": true,
+    "schema": "test_v2"
+  },
+  "paragraphs": [
+    "Eğitim takvimine göre yeni dönem atölyeleri 3 hafta sürecektir.",
+    "Performans testlerinde ortalama yanıt süresi 33 ms olarak ölçüldü.",
+    "Yazılım sürüm 3.3.2 yayın takvimi onaylandı.",
+    "Eğitim takvimine göre yeni dönem atölyeleri 3 hafta sürecektir.",
+    "Eğitim takvimine göre yeni dönem atölyeleri 4 hafta sürecektir.",
+    "South Doğanalp bölgesinde yürütülen bakım çalışmaları 11 gün içinde tamamlanacaktır.",
+    "Haftalık toplantıda 11 maddelik ürün yol haritası gözden geçirilmiştir.",
+    "Tüm genel sorularınız için yukarıdaki kurumsal iletişim adresimizi kullanabilirsiniz."
+  ],
+  "items": [
+    {
+      "field": "genel_iletisim",
+      "content": "destek.izmir@ornekfirma.example"
+    }
+  ]
+}

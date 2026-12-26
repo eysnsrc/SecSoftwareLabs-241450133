@@ -1,0 +1,20 @@
+{
+  "dokuman_basligi": "Bilgi Güvenliği Farkındalık Özeti",
+  "notlar": [
+    "Eğitim takvimine göre yeni dönem atölyeleri 2 hafta sürecektir.",
+    "Performans testlerinde ortalama yanıt süresi 153 ms olarak ölçüldü.",
+    "Depo envanterinde toplam 3429 adet standart ürün kalemi bulunmaktadır.",
+    "Kütüphane ve dokümantasyon portalında 41 yeni rehber yayımlandı.",
+    "Kütüphane ve dokümantasyon portalında 59 yeni rehber yayımlandı.",
+    "Müşteri memnuniyeti anketinde genel skor yüzde 96 olarak gerçekleşti.",
+    "Yazılım sürüm 5.2.1 yayın takvimi onaylandı.",
+    "Dokümanlarda INTERNAL etiketinin ne zaman kullanılacağı personel el kitabında anlatılmıştır.",
+    "Bu doküman herkese açık eğitim materyalidir; herhangi bir müşteri veya finansal kayıt içermez.",
+    "Ayrıca classification label such as confidential genel tanıtım kapsamında açıklanmıştır."
+  ],
+  "kayitlar": {},
+  "meta": {
+    "sentetik": true,
+    "sablon": "egitim_v1"
+  }
+}

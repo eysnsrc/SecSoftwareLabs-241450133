@@ -1,0 +1,16 @@
+{
+  "dokuman_basligi": "Sentetik Ödeme Kaydı",
+  "notlar": [
+    "Performans testlerinde ortalama yanıt süresi 66 ms olarak ölçüldü.",
+    "Yazılım sürüm 8.0.20 yayın takvimi onaylandı.",
+    "Derkayhaven bölgesinde yürütülen bakım çalışmaları 28 gün içinde tamamlanacaktır."
+  ],
+  "kayitlar": {
+    "test_kart_1": "4111-1131-6600-7673",
+    "test_kart_2": "4000-0090-1447-3402"
+  },
+  "meta": {
+    "sentetik": true,
+    "sablon": "egitim_v1"
+  }
+}

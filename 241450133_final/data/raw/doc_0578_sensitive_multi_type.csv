@@ -1,0 +1,10 @@
+bolum,kategori,veri,durum
+ozet,eposta_1,bayman89998@ozel-iletisim.example,aktif
+ozet,eposta_2,perinurtarhan10@musteri-mail.example,aktif
+ozet,eposta_3,fdurmus204@musteri-mail.example,aktif
+ozet,telefon_1,+90 500 910 30 35,aktif
+ozet,siniflandirma,CONFIDENTIAL,aktif
+aciklama,satir_1,Yazılım sürüm 9.12.6 yayın takvimi onaylandı.,bilgi
+aciklama,satir_2,Yazılım sürüm 8.13.2 yayın takvimi onaylandı.,bilgi
+aciklama,satir_3,Eğitim takvimine göre yeni dönem atölyeleri 2 hafta sürecektir.,bilgi
+aciklama,satir_4,Müşteri memnuniyeti anketinde genel skor yüzde 77 olarak gerçekleşti.,bilgi

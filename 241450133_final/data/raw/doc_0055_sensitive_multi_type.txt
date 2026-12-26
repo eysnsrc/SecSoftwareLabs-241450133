@@ -1,0 +1,8 @@
+=== Finansal İnceleme Raporu ===
+Belge Tipi: Sentetik Rapor
+
+Depo envanterinde toplam 2685 adet standart ürün kalemi bulunmaktadır.
+Haftalık toplantıda 10 maddelik ürün yol haritası gözden geçirilmiştir.
+- telefon_1: +90 500 528 86 27
+- kart_test_1: 4532-0182-8274-2254
+- kart_test_2: 4000005072368872

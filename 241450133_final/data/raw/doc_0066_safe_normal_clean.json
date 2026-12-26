@@ -1,0 +1,18 @@
+{
+  "dokuman_basligi": "Kargo Lojistik Raporu",
+  "notlar": [
+    "Kütüphane ve dokümantasyon portalında 62 yeni rehber yayımlandı.",
+    "Kütüphane ve dokümantasyon portalında 40 yeni rehber yayımlandı.",
+    "Yazılım sürüm 3.0.13 yayın takvimi onaylandı.",
+    "Soylufort bölgesinde yürütülen bakım çalışmaları 8 gün içinde tamamlanacaktır."
+  ],
+  "kayitlar": {
+    "departman": "Mühendislik",
+    "donem": "2026-Q3",
+    "durum": "Yayınlandı"
+  },
+  "meta": {
+    "sentetik": true,
+    "sablon": "egitim_v1"
+  }
+}

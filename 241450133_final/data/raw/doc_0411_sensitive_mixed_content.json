@@ -1,0 +1,23 @@
+{
+  "dokuman_basligi": "Proje Durum ve İletişim Özeti",
+  "notlar": [
+    "Performans testlerinde ortalama yanıt süresi 231 ms olarak ölçüldü.",
+    "Yazılım sürüm 5.11.14 yayın takvimi onaylandı.",
+    "Kaderfurt bölgesinde yürütülen bakım çalışmaları 21 gün içinde tamamlanacaktır.",
+    "Yazılım sürüm 5.6.16 yayın takvimi onaylandı.",
+    "Erikhaven bölgesinde yürütülen bakım çalışmaları 10 gün içinde tamamlanacaktır.",
+    "Lake Süzerchester bölgesinde yürütülen bakım çalışmaları 7 gün içinde tamamlanacaktır.",
+    "Depo envanterinde toplam 2855 adet standart ürün kalemi bulunmaktadır.",
+    "Yazılım sürüm 8.12.10 yayın takvimi onaylandı.",
+    "Kütüphane ve dokümantasyon portalında 65 yeni rehber yayımlandı."
+  ],
+  "kayitlar": {
+    "ilgili_eposta": "aksogut54952@ic-yazisma.test",
+    "ilgili_telefon": "+90 500 392 95 41",
+    "gizlilik_notu": "TOP SECRET"
+  },
+  "meta": {
+    "sentetik": true,
+    "sablon": "egitim_v1"
+  }
+}

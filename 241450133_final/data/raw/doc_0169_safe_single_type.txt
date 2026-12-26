@@ -1,0 +1,21 @@
+=== Bölge Ofisleri İletişim Rehberi ===
+Belge Tipi: Sentetik Rapor
+
+Haftalık toplantıda 3 maddelik ürün yol haritası gözden geçirilmiştir.
+Müşteri memnuniyeti anketinde genel skor yüzde 92 olarak gerçekleşti.
+Performans testlerinde ortalama yanıt süresi 124 ms olarak ölçüldü.
+Depo envanterinde toplam 3905 adet standart ürün kalemi bulunmaktadır.
+Depo envanterinde toplam 1752 adet standart ürün kalemi bulunmaktadır.
+Depo envanterinde toplam 3247 adet standart ürün kalemi bulunmaktadır.
+Performans testlerinde ortalama yanıt süresi 159 ms olarak ölçüldü.
+Kütüphane ve dokümantasyon portalında 20 yeni rehber yayımlandı.
+Performans testlerinde ortalama yanıt süresi 231 ms olarak ölçüldü.
+Performans testlerinde ortalama yanıt süresi 144 ms olarak ölçüldü.
+Kütüphane ve dokümantasyon portalında 43 yeni rehber yayımlandı.
+Aşağıdaki genel müdürlük ve şube adresleri web sitemizde herkese açık olarak yayımlanmaktadır.
+- ofis_iletisim_1: duyuru.ankara45@demo-kurum.example
+- ofis_iletisim_2: kariyer.izmir57@egitim.test
+- ofis_iletisim_3: kariyer.servis94@egitim.test
+- ofis_iletisim_4: basin.istanbul@kamu-bilgi.example
+- ofis_iletisim_5: iletisim.istanbul61@kamu-bilgi.example
+- ofis_iletisim_6: duyuru.izmir@kamu-bilgi.example

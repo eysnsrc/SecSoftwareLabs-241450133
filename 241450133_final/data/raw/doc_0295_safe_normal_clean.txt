@@ -1,0 +1,13 @@
+=== Genel Faaliyet Özeti ===
+Belge Tipi: Sentetik Rapor
+
+Apaydınstad bölgesinde yürütülen bakım çalışmaları 26 gün içinde tamamlanacaktır.
+Kütüphane ve dokümantasyon portalında 94 yeni rehber yayımlandı.
+Yazılım sürüm 2.2.0 yayın takvimi onaylandı.
+Depo envanterinde toplam 1111 adet standart ürün kalemi bulunmaktadır.
+Haftalık toplantıda 10 maddelik ürün yol haritası gözden geçirilmiştir.
+Yazılım sürüm 2.15.0 yayın takvimi onaylandı.
+Kütüphane ve dokümantasyon portalında 65 yeni rehber yayımlandı.
+- departman: Mühendislik
+- donem: 2026-Q3
+- durum: Taslak

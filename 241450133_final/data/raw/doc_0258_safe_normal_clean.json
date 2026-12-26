@@ -1,0 +1,18 @@
+{
+  "dokuman_basligi": "Genel Faaliyet Özeti",
+  "notlar": [
+    "Müşteri memnuniyeti anketinde genel skor yüzde 93 olarak gerçekleşti.",
+    "Yazılım sürüm 2.4.2 yayın takvimi onaylandı.",
+    "Müşteri memnuniyeti anketinde genel skor yüzde 79 olarak gerçekleşti.",
+    "Kütüphane ve dokümantasyon portalında 66 yeni rehber yayımlandı."
+  ],
+  "kayitlar": {
+    "departman": "Pazarlama",
+    "donem": "2026-Q1",
+    "durum": "Tamamlandı"
+  },
+  "meta": {
+    "sentetik": true,
+    "sablon": "egitim_v1"
+  }
+}

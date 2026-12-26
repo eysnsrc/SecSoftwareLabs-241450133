@@ -1,0 +1,20 @@
+=== Bölge Ofisleri İletişim Rehberi ===
+Belge Tipi: Sentetik Rapor
+
+Aliseydiland bölgesinde yürütülen bakım çalışmaları 1 gün içinde tamamlanacaktır.
+Kütüphane ve dokümantasyon portalında 94 yeni rehber yayımlandı.
+Performans testlerinde ortalama yanıt süresi 185 ms olarak ölçüldü.
+Depo envanterinde toplam 124 adet standart ürün kalemi bulunmaktadır.
+Lake Mefharet bölgesinde yürütülen bakım çalışmaları 16 gün içinde tamamlanacaktır.
+Performans testlerinde ortalama yanıt süresi 171 ms olarak ölçüldü.
+Performans testlerinde ortalama yanıt süresi 232 ms olarak ölçüldü.
+Müşteri memnuniyeti anketinde genel skor yüzde 83 olarak gerçekleşti.
+Yazılım sürüm 9.9.1 yayın takvimi onaylandı.
+Depo envanterinde toplam 4495 adet standart ürün kalemi bulunmaktadır.
+Haftalık toplantıda 12 maddelik ürün yol haritası gözden geçirilmiştir.
+Aşağıdaki genel müdürlük ve şube adresleri web sitemizde herkese açık olarak yayımlanmaktadır.
+- ofis_iletisim_1: basin.satis@ornekfirma.example
+- ofis_iletisim_2: basvuru.izmir72@sentetik.test
+- ofis_iletisim_3: basvuru.ofis@kamu-bilgi.example
+- ofis_iletisim_4: bilgi.istanbul22@sentetik.test
+- ofis_iletisim_5: yardim.ofis@kamu-bilgi.example

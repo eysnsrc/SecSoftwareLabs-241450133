@@ -1,0 +1,27 @@
+{
+  "header": {
+    "subject": "Destek Ekibi Haftalık Günlük",
+    "synthetic_flag": true,
+    "schema": "test_v2"
+  },
+  "paragraphs": [
+    "North Ömriye bölgesinde yürütülen bakım çalışmaları 27 gün içinde tamamlanacaktır.",
+    "Performans testlerinde ortalama yanıt süresi 42 ms olarak ölçüldü.",
+    "Yazılım sürüm 1.0.19 yayın takvimi onaylandı.",
+    "Haftalık toplantıda 14 maddelik ürün yol haritası gözden geçirilmiştir.",
+    "Yazılım sürüm 9.13.0 yayın takvimi onaylandı.",
+    "Depo envanterinde toplam 1166 adet standart ürün kalemi bulunmaktadır.",
+    "Müşteri memnuniyeti anketinde genel skor yüzde 76 olarak gerçekleşti.",
+    "Eğitim takvimine göre yeni dönem atölyeleri 4 hafta sürecektir."
+  ],
+  "items": [
+    {
+      "field": "odeme_test",
+      "content": "4111-1131-9057-7204"
+    },
+    {
+      "field": "kimlik_no",
+      "content": "Kimlik: 99410079492"
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "header": {
+    "subject": "Finansal İnceleme Raporu",
+    "synthetic_flag": true,
+    "schema": "test_v2"
+  },
+  "paragraphs": [
+    "New Dilsitan bölgesinde yürütülen bakım çalışmaları 4 gün içinde tamamlanacaktır.",
+    "Müşteri memnuniyeti anketinde genel skor yüzde 85 olarak gerçekleşti.",
+    "Yazılım sürüm 4.4.4 yayın takvimi onaylandı.",
+    "Depo envanterinde toplam 1239 adet standart ürün kalemi bulunmaktadır."
+  ],
+  "items": [
+    {
+      "field": "eposta_1",
+      "content": "tuzenur00198@ic-yazisma.test"
+    },
+    {
+      "field": "kart_test_1",
+      "content": "4532-0120-1901-1349"
+    }
+  ]
+}

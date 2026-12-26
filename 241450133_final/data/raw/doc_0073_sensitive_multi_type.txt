@@ -1,0 +1,8 @@
+=== Güvenlik Olayı Özeti ===
+Belge Tipi: Sentetik Rapor
+
+Eğitim takvimine göre yeni dönem atölyeleri 2 hafta sürecektir.
+Eğitim takvimine göre yeni dönem atölyeleri 5 hafta sürecektir.
+- kart_test_1: 4111-1167-5289-5393
+- kart_test_2: 4532014422096909
+- kimlik_test: Kimlik: 99295939140

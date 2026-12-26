@@ -1,0 +1,21 @@
+{
+  "dokuman_basligi": "Kargo Lojistik Raporu",
+  "notlar": [
+    "Müşteri memnuniyeti anketinde genel skor yüzde 93 olarak gerçekleşti.",
+    "Depo envanterinde toplam 2927 adet standart ürün kalemi bulunmaktadır.",
+    "Kütüphane ve dokümantasyon portalında 60 yeni rehber yayımlandı.",
+    "Yazılım sürüm 3.12.0 yayın takvimi onaylandı.",
+    "Yazılım sürüm 4.4.6 yayın takvimi onaylandı.",
+    "Nevsalview bölgesinde yürütülen bakım çalışmaları 19 gün içinde tamamlanacaktır.",
+    "Depo envanterinde toplam 1128 adet standart ürün kalemi bulunmaktadır."
+  ],
+  "kayitlar": {
+    "departman": "Mühendislik",
+    "donem": "2026-Q4",
+    "durum": "Tamamlandı"
+  },
+  "meta": {
+    "sentetik": true,
+    "sablon": "egitim_v1"
+  }
+}

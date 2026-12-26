@@ -1,0 +1,12 @@
+=== Kamuya Açık İletişim Bilgisi ===
+Belge Tipi: Sentetik Rapor
+
+Yazılım sürüm 6.2.19 yayın takvimi onaylandı.
+Alpcanville bölgesinde yürütülen bakım çalışmaları 24 gün içinde tamamlanacaktır.
+Müşteri memnuniyeti anketinde genel skor yüzde 84 olarak gerçekleşti.
+Performans testlerinde ortalama yanıt süresi 200 ms olarak ölçüldü.
+Hüsmenshire bölgesinde yürütülen bakım çalışmaları 25 gün içinde tamamlanacaktır.
+Depo envanterinde toplam 4169 adet standart ürün kalemi bulunmaktadır.
+Kütüphane ve dokümantasyon portalında 16 yeni rehber yayımlandı.
+Tüm genel sorularınız için yukarıdaki kurumsal iletişim adresimizi kullanabilirsiniz.
+- genel_iletisim: yardim.servis77@kamu-bilgi.example

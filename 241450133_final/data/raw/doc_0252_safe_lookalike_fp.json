@@ -1,0 +1,20 @@
+{
+  "dokuman_basligi": "Sipariş ve Kargo Takip Listesi",
+  "notlar": [
+    "Yazılım sürüm 6.13.15 yayın takvimi onaylandı.",
+    "Türkberg bölgesinde yürütülen bakım çalışmaları 17 gün içinde tamamlanacaktır.",
+    "Müşteri memnuniyeti anketinde genel skor yüzde 92 olarak gerçekleşti.",
+    "Denizalpmouth bölgesinde yürütülen bakım çalışmaları 10 gün içinde tamamlanacaktır.",
+    "The secretary organized the quarterly public seminar in the internal meeting room.",
+    "This brochure is not confidential and shares release date 2026-12-26 with version 4.12.2026.08."
+  ],
+  "kayitlar": {
+    "siparis_no_1": "Sipariş No: 7456-3502-0005-3476",
+    "siparis_no_2": "Sipariş No: 9162-4755-4110-8259",
+    "kargo_kodu": "Kargo takip numaranız: 66454722321"
+  },
+  "meta": {
+    "sentetik": true,
+    "sablon": "egitim_v1"
+  }
+}

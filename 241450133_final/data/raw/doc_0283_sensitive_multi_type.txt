@@ -1,0 +1,12 @@
+=== Güvenlik Olayı Özeti ===
+Belge Tipi: Sentetik Rapor
+
+Port Musafet bölgesinde yürütülen bakım çalışmaları 23 gün içinde tamamlanacaktır.
+Akdenizside bölgesinde yürütülen bakım çalışmaları 9 gün içinde tamamlanacaktır.
+Celilayfurt bölgesinde yürütülen bakım çalışmaları 4 gün içinde tamamlanacaktır.
+West Güngörenville bölgesinde yürütülen bakım çalışmaları 10 gün içinde tamamlanacaktır.
+Haftalık toplantıda 11 maddelik ürün yol haritası gözden geçirilmiştir.
+Eğitim takvimine göre yeni dönem atölyeleri 6 hafta sürecektir.
+Müşteri memnuniyeti anketinde genel skor yüzde 80 olarak gerçekleşti.
+- telefon_1: +90 500 982 28 84
+- siniflandirma: PASSWORD

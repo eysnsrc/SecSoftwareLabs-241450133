@@ -1,0 +1,15 @@
+=== Operasyon Toplantı Tutanağı ===
+Belge Tipi: Sentetik Rapor
+
+Müşteri memnuniyeti anketinde genel skor yüzde 95 olarak gerçekleşti.
+Lake Bayduburgh bölgesinde yürütülen bakım çalışmaları 27 gün içinde tamamlanacaktır.
+Eğitim takvimine göre yeni dönem atölyeleri 2 hafta sürecektir.
+Eğitim takvimine göre yeni dönem atölyeleri 3 hafta sürecektir.
+Kütüphane ve dokümantasyon portalında 65 yeni rehber yayımlandı.
+Müşteri memnuniyeti anketinde genel skor yüzde 85 olarak gerçekleşti.
+Sevenfort bölgesinde yürütülen bakım çalışmaları 17 gün içinde tamamlanacaktır.
+Haftalık toplantıda 6 maddelik ürün yol haritası gözden geçirilmiştir.
+Depo envanterinde toplam 3614 adet standart ürün kalemi bulunmaktadır.
+- ilgili_telefon: +90 500 297 17 76
+- odeme_test: 4532-0191-0627-1538
+- kimlik_no: Kimlik: 99234550658

@@ -1,0 +1,13 @@
+=== Bilgi Güvenliği Farkındalık Özeti ===
+Belge Tipi: Sentetik Rapor
+
+Haftalık toplantıda 18 maddelik ürün yol haritası gözden geçirilmiştir.
+Müşteri memnuniyeti anketinde genel skor yüzde 91 olarak gerçekleşti.
+Müşteri memnuniyeti anketinde genel skor yüzde 73 olarak gerçekleşti.
+Haftalık toplantıda 6 maddelik ürün yol haritası gözden geçirilmiştir.
+Haftalık toplantıda 6 maddelik ürün yol haritası gözden geçirilmiştir.
+Yazılım sürüm 6.13.12 yayın takvimi onaylandı.
+Durdufurt bölgesinde yürütülen bakım çalışmaları 12 gün içinde tamamlanacaktır.
+Dokümanlarda INTERNAL etiketinin ne zaman kullanılacağı personel el kitabında anlatılmıştır.
+Bu doküman herkese açık eğitim materyalidir; herhangi bir müşteri veya finansal kayıt içermez.
+

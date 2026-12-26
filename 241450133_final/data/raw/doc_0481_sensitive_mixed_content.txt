@@ -1,0 +1,16 @@
+=== Operasyon Toplantı Tutanağı ===
+Belge Tipi: Sentetik Rapor
+
+Kütüphane ve dokümantasyon portalında 78 yeni rehber yayımlandı.
+Kütüphane ve dokümantasyon portalında 64 yeni rehber yayımlandı.
+Depo envanterinde toplam 3695 adet standart ürün kalemi bulunmaktadır.
+Kütüphane ve dokümantasyon portalında 34 yeni rehber yayımlandı.
+Depo envanterinde toplam 2742 adet standart ürün kalemi bulunmaktadır.
+Yazılım sürüm 8.1.20 yayın takvimi onaylandı.
+Eğitim takvimine göre yeni dönem atölyeleri 6 hafta sürecektir.
+Orçinville bölgesinde yürütülen bakım çalışmaları 13 gün içinde tamamlanacaktır.
+Depo envanterinde toplam 2065 adet standart ürün kalemi bulunmaktadır.
+Eğitim takvimine göre yeni dönem atölyeleri 2 hafta sürecektir.
+- ilgili_eposta: dayargulen689@musteri-mail.example
+- gizlilik_notu: kurum içi
+- kimlik_no: Kimlik: 99790012478

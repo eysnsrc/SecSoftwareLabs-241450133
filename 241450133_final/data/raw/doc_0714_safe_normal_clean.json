@@ -1,0 +1,25 @@
+{
+  "header": {
+    "subject": "Genel Faaliyet Özeti",
+    "synthetic_flag": true,
+    "schema": "test_v2"
+  },
+  "paragraphs": [
+    "Yazılım sürüm 9.2.1 yayın takvimi onaylandı.",
+    "Kütüphane ve dokümantasyon portalında 53 yeni rehber yayımlandı."
+  ],
+  "items": [
+    {
+      "field": "departman",
+      "content": "İnsan Kaynakları"
+    },
+    {
+      "field": "donem",
+      "content": "2026-Q1"
+    },
+    {
+      "field": "durum",
+      "content": "Tamamlandı"
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "dokuman_basligi": "Finansal İnceleme Raporu",
+  "notlar": [
+    "Performans testlerinde ortalama yanıt süresi 192 ms olarak ölçüldü.",
+    "Haftalık toplantıda 15 maddelik ürün yol haritası gözden geçirilmiştir.",
+    "Bu dosya STRICTLY INTERNAL olup kurum dışına aktarılamaz."
+  ],
+  "kayitlar": {
+    "eposta_1": "gulenelamiye860@personel-kayit.test",
+    "kart_test_1": "5105-1090-5097-5921",
+    "kart_test_2": "4000-0045-0189-6165",
+    "siniflandirma": "RESTRICTED",
+    "kimlik_test": "Kimlik: 99610326624"
+  },
+  "meta": {
+    "sentetik": true,
+    "sablon": "egitim_v1"
+  }
+}

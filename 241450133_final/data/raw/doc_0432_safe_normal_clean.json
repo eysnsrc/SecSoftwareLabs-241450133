@@ -1,0 +1,24 @@
+{
+  "dokuman_basligi": "Ofis Duyurusu",
+  "notlar": [
+    "Eğitim takvimine göre yeni dönem atölyeleri 6 hafta sürecektir.",
+    "Eğitim takvimine göre yeni dönem atölyeleri 5 hafta sürecektir.",
+    "Performans testlerinde ortalama yanıt süresi 165 ms olarak ölçüldü.",
+    "Eğitim takvimine göre yeni dönem atölyeleri 4 hafta sürecektir.",
+    "Depo envanterinde toplam 4380 adet standart ürün kalemi bulunmaktadır.",
+    "Performans testlerinde ortalama yanıt süresi 224 ms olarak ölçüldü.",
+    "Yazılım sürüm 4.0.13 yayın takvimi onaylandı.",
+    "Kütüphane ve dokümantasyon portalında 49 yeni rehber yayımlandı.",
+    "Eğitim takvimine göre yeni dönem atölyeleri 6 hafta sürecektir.",
+    "Performans testlerinde ortalama yanıt süresi 145 ms olarak ölçüldü."
+  ],
+  "kayitlar": {
+    "departman": "Mühendislik",
+    "donem": "2026-Q3",
+    "durum": "Taslak"
+  },
+  "meta": {
+    "sentetik": true,
+    "sablon": "egitim_v1"
+  }
+}

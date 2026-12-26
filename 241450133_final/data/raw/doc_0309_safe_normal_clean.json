@@ -1,0 +1,21 @@
+{
+  "dokuman_basligi": "Sürüm Notları",
+  "notlar": [
+    "Eğitim takvimine göre yeni dönem atölyeleri 5 hafta sürecektir.",
+    "Eğitim takvimine göre yeni dönem atölyeleri 5 hafta sürecektir.",
+    "Performans testlerinde ortalama yanıt süresi 177 ms olarak ölçüldü.",
+    "East Ruhsatton bölgesinde yürütülen bakım çalışmaları 6 gün içinde tamamlanacaktır.",
+    "Eğitim takvimine göre yeni dönem atölyeleri 2 hafta sürecektir.",
+    "Performans testlerinde ortalama yanıt süresi 56 ms olarak ölçüldü.",
+    "Lake Şali bölgesinde yürütülen bakım çalışmaları 4 gün içinde tamamlanacaktır."
+  ],
+  "kayitlar": {
+    "departman": "Lojistik",
+    "donem": "2026-Q3",
+    "durum": "Yayınlandı"
+  },
+  "meta": {
+    "sentetik": true,
+    "sablon": "egitim_v1"
+  }
+}

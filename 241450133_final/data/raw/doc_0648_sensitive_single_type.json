@@ -1,0 +1,16 @@
+{
+  "header": {
+    "subject": "Acil Özel Çağrı Notu",
+    "synthetic_flag": true,
+    "schema": "test_v2"
+  },
+  "paragraphs": [
+    "Doğrudan geri dönüş yapılacak özel hat bilgisi aşağıdadır."
+  ],
+  "items": [
+    {
+      "field": "ozel_tel",
+      "content": "+90 500 273 99 75"
+    }
+  ]
+}

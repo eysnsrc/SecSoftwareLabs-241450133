@@ -1,0 +1,16 @@
+{
+  "dokuman_basligi": "Ofis Duyurusu",
+  "notlar": [
+    "Müşteri memnuniyeti anketinde genel skor yüzde 72 olarak gerçekleşti.",
+    "Pesentmouth bölgesinde yürütülen bakım çalışmaları 27 gün içinde tamamlanacaktır."
+  ],
+  "kayitlar": {
+    "departman": "Mühendislik",
+    "donem": "2026-Q2",
+    "durum": "Tamamlandı"
+  },
+  "meta": {
+    "sentetik": true,
+    "sablon": "egitim_v1"
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "header": {
+    "subject": "Teknik Sürüm Günlüğü",
+    "synthetic_flag": true,
+    "schema": "test_v2"
+  },
+  "paragraphs": [
+    "Yazılım sürüm 4.13.3 yayın takvimi onaylandı.",
+    "Port İkizfort bölgesinde yürütülen bakım çalışmaları 21 gün içinde tamamlanacaktır.",
+    "The secretary organized the quarterly public seminar in the internal meeting room.",
+    "This brochure is not confidential and shares release date 2026-12-26 with version 4.12.2026.08.",
+    "Bu açıklama eğitim amaçlı örnek içerir; gizli değildir."
+  ],
+  "items": [
+    {
+      "field": "siparis_no_1",
+      "content": "Sipariş No: 7164-2316-5441-3729"
+    },
+    {
+      "field": "siparis_no_2",
+      "content": "Sipariş No: 8685-7606-3494-2907"
+    },
+    {
+      "field": "kargo_kodu",
+      "content": "Kargo takip numaranız: 72866281284"
+    }
+  ]
+}

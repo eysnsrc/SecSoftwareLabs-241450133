@@ -1,0 +1,7 @@
+=== Kamuya Açık İletişim Bilgisi ===
+Belge Tipi: Sentetik Rapor
+
+Müşteri memnuniyeti anketinde genel skor yüzde 94 olarak gerçekleşti.
+Performans testlerinde ortalama yanıt süresi 131 ms olarak ölçüldü.
+Tüm genel sorularınız için yukarıdaki kurumsal iletişim adresimizi kullanabilirsiniz.
+- genel_iletisim: info.ankara@sentetik.test

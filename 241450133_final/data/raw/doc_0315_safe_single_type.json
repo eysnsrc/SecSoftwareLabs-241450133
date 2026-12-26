@@ -1,0 +1,16 @@
+{
+  "dokuman_basligi": "Bilgi Güvenliği Farkındalık Özeti",
+  "notlar": [
+    "Demirelmouth bölgesinde yürütülen bakım çalışmaları 14 gün içinde tamamlanacaktır.",
+    "Performans testlerinde ortalama yanıt süresi 175 ms olarak ölçüldü.",
+    "Müşteri memnuniyeti anketinde genel skor yüzde 92 olarak gerçekleşti.",
+    "Yazılım sürüm 6.15.16 yayın takvimi onaylandı.",
+    "Dokümanlarda INTERNAL etiketinin ne zaman kullanılacağı personel el kitabında anlatılmıştır.",
+    "Bu doküman herkese açık eğitim materyalidir; herhangi bir müşteri veya finansal kayıt içermez."
+  ],
+  "kayitlar": {},
+  "meta": {
+    "sentetik": true,
+    "sablon": "egitim_v1"
+  }
+}

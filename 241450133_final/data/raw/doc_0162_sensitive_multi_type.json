@@ -1,0 +1,18 @@
+{
+  "dokuman_basligi": "Finansal İnceleme Raporu",
+  "notlar": [
+    "Eğitim takvimine göre yeni dönem atölyeleri 3 hafta sürecektir.",
+    "Performans testlerinde ortalama yanıt süresi 172 ms olarak ölçüldü.",
+    "Depo envanterinde toplam 1512 adet standart ürün kalemi bulunmaktadır.",
+    "Yazılım sürüm 2.13.16 yayın takvimi onaylandı.",
+    "Bu dosya STRICTLY INTERNAL olup kurum dışına aktarılamaz."
+  ],
+  "kayitlar": {
+    "siniflandirma": "PASSWORD",
+    "kimlik_test": "Kimlik: 99063356988"
+  },
+  "meta": {
+    "sentetik": true,
+    "sablon": "egitim_v1"
+  }
+}

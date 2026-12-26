@@ -1,0 +1,10 @@
+=== Sürüm Notları ===
+Belge Tipi: Sentetik Rapor
+
+Haftalık toplantıda 4 maddelik ürün yol haritası gözden geçirilmiştir.
+South Aliabbas bölgesinde yürütülen bakım çalışmaları 19 gün içinde tamamlanacaktır.
+Müşteri memnuniyeti anketinde genel skor yüzde 89 olarak gerçekleşti.
+Haftalık toplantıda 12 maddelik ürün yol haritası gözden geçirilmiştir.
+- departman: Lojistik
+- donem: 2026-Q2
+- durum: Taslak

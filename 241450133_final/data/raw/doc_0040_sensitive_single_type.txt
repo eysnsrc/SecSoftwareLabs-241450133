@@ -1,0 +1,12 @@
+=== Özel Müşteri E-posta Listesi ===
+Belge Tipi: Sentetik Rapor
+
+Lake Taşar bölgesinde yürütülen bakım çalışmaları 14 gün içinde tamamlanacaktır.
+- musteri_1: demiryoruc587@personel-kayit.test
+- musteri_2: nihai03582@musteri-mail.example
+- musteri_3: corlusemsinisa698@personel-kayit.test
+- musteri_4: ealemdar750@ozel-iletisim.example
+- musteri_5: erincerulker415@musteri-mail.example
+- musteri_6: jakca846@ozel-iletisim.example
+- musteri_7: rohatfirat773@musteri-mail.example
+- musteri_8: ibilir602@ic-yazisma.test

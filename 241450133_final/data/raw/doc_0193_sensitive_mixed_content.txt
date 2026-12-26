@@ -1,0 +1,14 @@
+=== Destek Ekibi Haftalık Günlük ===
+Belge Tipi: Sentetik Rapor
+
+Müşteri memnuniyeti anketinde genel skor yüzde 74 olarak gerçekleşti.
+Müşteri memnuniyeti anketinde genel skor yüzde 97 olarak gerçekleşti.
+Eğitim takvimine göre yeni dönem atölyeleri 6 hafta sürecektir.
+Depo envanterinde toplam 3676 adet standart ürün kalemi bulunmaktadır.
+Müşteri memnuniyeti anketinde genel skor yüzde 74 olarak gerçekleşti.
+New Rahiyeton bölgesinde yürütülen bakım çalışmaları 17 gün içinde tamamlanacaktır.
+Eğitim takvimine göre yeni dönem atölyeleri 5 hafta sürecektir.
+- ilgili_eposta: gencaysezgin963@ic-yazisma.test
+- ilgili_telefon: +90 500 637 20 47
+- gizlilik_notu: PASSWORD
+- kimlik_no: Kimlik: 99243864982

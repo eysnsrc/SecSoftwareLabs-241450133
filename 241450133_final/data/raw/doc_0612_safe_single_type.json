@@ -1,0 +1,14 @@
+{
+  "header": {
+    "subject": "Bilgi Güvenliği Farkındalık Özeti",
+    "synthetic_flag": true,
+    "schema": "test_v2"
+  },
+  "paragraphs": [
+    "Müşteri memnuniyeti anketinde genel skor yüzde 85 olarak gerçekleşti.",
+    "Müşteri memnuniyeti anketinde genel skor yüzde 83 olarak gerçekleşti.",
+    "Dokümanlarda INTERNAL etiketinin ne zaman kullanılacağı personel el kitabında anlatılmıştır.",
+    "Bu doküman herkese açık eğitim materyalidir; herhangi bir müşteri veya finansal kayıt içermez."
+  ],
+  "items": []
+}

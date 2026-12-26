@@ -1,0 +1,33 @@
+{
+  "header": {
+    "subject": "Güvenlik Olayı Özeti",
+    "synthetic_flag": true,
+    "schema": "test_v2"
+  },
+  "paragraphs": [
+    "Performans testlerinde ortalama yanıt süresi 99 ms olarak ölçüldü.",
+    "Performans testlerinde ortalama yanıt süresi 48 ms olarak ölçüldü."
+  ],
+  "items": [
+    {
+      "field": "eposta_1",
+      "content": "nzamettnfirat192@ic-yazisma.test"
+    },
+    {
+      "field": "eposta_2",
+      "content": "hoskademaksu833@musteri-mail.example"
+    },
+    {
+      "field": "eposta_3",
+      "content": "kandef67707@musteri-mail.example"
+    },
+    {
+      "field": "telefon_1",
+      "content": "+90 500 503 30 15"
+    },
+    {
+      "field": "kart_test_1",
+      "content": "4532-0140-7880-2659"
+    }
+  ]
+}

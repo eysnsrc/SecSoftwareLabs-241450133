@@ -1,0 +1,21 @@
+{
+  "dokuman_basligi": "Destek Ekibi Haftalık Günlük",
+  "notlar": [
+    "Akçaview bölgesinde yürütülen bakım çalışmaları 24 gün içinde tamamlanacaktır.",
+    "Depo envanterinde toplam 3145 adet standart ürün kalemi bulunmaktadır.",
+    "Haftalık toplantıda 16 maddelik ürün yol haritası gözden geçirilmiştir.",
+    "Haftalık toplantıda 6 maddelik ürün yol haritası gözden geçirilmiştir.",
+    "Eğitim takvimine göre yeni dönem atölyeleri 6 hafta sürecektir.",
+    "Performans testlerinde ortalama yanıt süresi 28 ms olarak ölçüldü.",
+    "Depo envanterinde toplam 1084 adet standart ürün kalemi bulunmaktadır.",
+    "Eğitim takvimine göre yeni dönem atölyeleri 4 hafta sürecektir."
+  ],
+  "kayitlar": {
+    "ilgili_telefon": "+90 500 910 28 28",
+    "odeme_test": "5105-1043-2701-8514"
+  },
+  "meta": {
+    "sentetik": true,
+    "sablon": "egitim_v1"
+  }
+}

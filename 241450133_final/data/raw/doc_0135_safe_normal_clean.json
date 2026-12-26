@@ -1,0 +1,16 @@
+{
+  "dokuman_basligi": "Genel Faaliyet Özeti",
+  "notlar": [
+    "Müşteri memnuniyeti anketinde genel skor yüzde 95 olarak gerçekleşti.",
+    "Eğitim takvimine göre yeni dönem atölyeleri 5 hafta sürecektir."
+  ],
+  "kayitlar": {
+    "departman": "Mühendislik",
+    "donem": "2026-Q4",
+    "durum": "Taslak"
+  },
+  "meta": {
+    "sentetik": true,
+    "sablon": "egitim_v1"
+  }
+}

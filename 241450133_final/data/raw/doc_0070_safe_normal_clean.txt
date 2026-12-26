@@ -1,0 +1,16 @@
+=== Kargo Lojistik Raporu ===
+Belge Tipi: Sentetik Rapor
+
+Depo envanterinde toplam 3019 adet standart ürün kalemi bulunmaktadır.
+Yazılım sürüm 3.8.8 yayın takvimi onaylandı.
+Kütüphane ve dokümantasyon portalında 34 yeni rehber yayımlandı.
+East Çelikyürektown bölgesinde yürütülen bakım çalışmaları 20 gün içinde tamamlanacaktır.
+Yazılım sürüm 5.15.13 yayın takvimi onaylandı.
+Kütüphane ve dokümantasyon portalında 22 yeni rehber yayımlandı.
+Haftalık toplantıda 11 maddelik ürün yol haritası gözden geçirilmiştir.
+Müşteri memnuniyeti anketinde genel skor yüzde 76 olarak gerçekleşti.
+Müşteri memnuniyeti anketinde genel skor yüzde 78 olarak gerçekleşti.
+Yazılım sürüm 9.0.12 yayın takvimi onaylandı.
+- departman: İnsan Kaynakları
+- donem: 2026-Q4
+- durum: Taslak

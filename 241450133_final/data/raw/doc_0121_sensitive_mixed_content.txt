@@ -1,0 +1,14 @@
+=== Proje Durum ve İletişim Özeti ===
+Belge Tipi: Sentetik Rapor
+
+Performans testlerinde ortalama yanıt süresi 50 ms olarak ölçüldü.
+Kütüphane ve dokümantasyon portalında 16 yeni rehber yayımlandı.
+Yazılım sürüm 2.4.0 yayın takvimi onaylandı.
+Kütüphane ve dokümantasyon portalında 42 yeni rehber yayımlandı.
+Eğitim takvimine göre yeni dönem atölyeleri 5 hafta sürecektir.
+Performans testlerinde ortalama yanıt süresi 219 ms olarak ölçüldü.
+Kütüphane ve dokümantasyon portalında 62 yeni rehber yayımlandı.
+- ilgili_eposta: alemdarnazlim348@musteri-mail.example
+- ilgili_telefon: +90 500 249 17 44
+- odeme_test: 4532-0123-4601-3679
+- kimlik_no: Kimlik: 99037183718

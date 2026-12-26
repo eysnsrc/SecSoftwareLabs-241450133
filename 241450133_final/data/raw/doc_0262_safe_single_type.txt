@@ -1,0 +1,17 @@
+=== Bilgi Güvenliği Farkındalık Özeti ===
+Belge Tipi: Sentetik Rapor
+
+Kütüphane ve dokümantasyon portalında 67 yeni rehber yayımlandı.
+Eğitim takvimine göre yeni dönem atölyeleri 3 hafta sürecektir.
+Yazılım sürüm 7.13.17 yayın takvimi onaylandı.
+Kütüphane ve dokümantasyon portalında 83 yeni rehber yayımlandı.
+Kütüphane ve dokümantasyon portalında 83 yeni rehber yayımlandı.
+Yazılım sürüm 7.2.18 yayın takvimi onaylandı.
+Müşteri memnuniyeti anketinde genel skor yüzde 88 olarak gerçekleşti.
+Yazılım sürüm 2.7.11 yayın takvimi onaylandı.
+Alsoyton bölgesinde yürütülen bakım çalışmaları 7 gün içinde tamamlanacaktır.
+Baltaşport bölgesinde yürütülen bakım çalışmaları 12 gün içinde tamamlanacaktır.
+Dokümanlarda INTERNAL etiketinin ne zaman kullanılacağı personel el kitabında anlatılmıştır.
+Bu doküman herkese açık eğitim materyalidir; herhangi bir müşteri veya finansal kayıt içermez.
+Ayrıca classification label such as confidential genel tanıtım kapsamında açıklanmıştır.
+

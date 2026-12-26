@@ -1,0 +1,26 @@
+{
+  "dokuman_basligi": "Bölge Ofisleri İletişim Rehberi",
+  "notlar": [
+    "Kütüphane ve dokümantasyon portalında 55 yeni rehber yayımlandı.",
+    "Eğitim takvimine göre yeni dönem atölyeleri 2 hafta sürecektir.",
+    "Candenizfurt bölgesinde yürütülen bakım çalışmaları 6 gün içinde tamamlanacaktır.",
+    "Müşteri memnuniyeti anketinde genel skor yüzde 96 olarak gerçekleşti.",
+    "East Famifort bölgesinde yürütülen bakım çalışmaları 3 gün içinde tamamlanacaktır.",
+    "Eğitim takvimine göre yeni dönem atölyeleri 2 hafta sürecektir.",
+    "Eğitim takvimine göre yeni dönem atölyeleri 3 hafta sürecektir.",
+    "Depo envanterinde toplam 2962 adet standart ürün kalemi bulunmaktadır.",
+    "Performans testlerinde ortalama yanıt süresi 130 ms olarak ölçüldü.",
+    "Aşağıdaki genel müdürlük ve şube adresleri web sitemizde herkese açık olarak yayımlanmaktadır."
+  ],
+  "kayitlar": {
+    "ofis_iletisim_1": "info.istanbul38@egitim.test",
+    "ofis_iletisim_2": "basin.ankara@sentetik.test",
+    "ofis_iletisim_3": "destek.ankara@kamu-bilgi.example",
+    "ofis_iletisim_4": "duyuru.satis35@ornekfirma.example",
+    "ofis_iletisim_5": "destek.ankara@sentetik.test"
+  },
+  "meta": {
+    "sentetik": true,
+    "sablon": "egitim_v1"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "dokuman_basligi": "Güvenlik Olayı Özeti",
+  "notlar": [
+    "Süzerside bölgesinde yürütülen bakım çalışmaları 25 gün içinde tamamlanacaktır.",
+    "Müşteri memnuniyeti anketinde genel skor yüzde 76 olarak gerçekleşti.",
+    "Müşteri memnuniyeti anketinde genel skor yüzde 93 olarak gerçekleşti.",
+    "Zenginberg bölgesinde yürütülen bakım çalışmaları 15 gün içinde tamamlanacaktır.",
+    "Kütüphane ve dokümantasyon portalında 21 yeni rehber yayımlandı.",
+    "Haftalık toplantıda 4 maddelik ürün yol haritası gözden geçirilmiştir.",
+    "Performans testlerinde ortalama yanıt süresi 230 ms olarak ölçüldü."
+  ],
+  "kayitlar": {
+    "eposta_1": "gsensoy717@personel-kayit.test",
+    "eposta_2": "amansiz895@ozel-iletisim.example",
+    "kart_test_1": "4000-0038-2872-3243"
+  },
+  "meta": {
+    "sentetik": true,
+    "sablon": "egitim_v1"
+  }
+}

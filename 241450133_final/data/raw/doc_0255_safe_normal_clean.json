@@ -1,0 +1,21 @@
+{
+  "dokuman_basligi": "Sürüm Notları",
+  "notlar": [
+    "Yazılım sürüm 3.0.5 yayın takvimi onaylandı.",
+    "Yazılım sürüm 1.14.16 yayın takvimi onaylandı.",
+    "Performans testlerinde ortalama yanıt süresi 95 ms olarak ölçüldü.",
+    "Yazılım sürüm 5.8.17 yayın takvimi onaylandı.",
+    "Haftalık toplantıda 8 maddelik ürün yol haritası gözden geçirilmiştir.",
+    "Yazılım sürüm 1.7.9 yayın takvimi onaylandı.",
+    "South Sernur bölgesinde yürütülen bakım çalışmaları 21 gün içinde tamamlanacaktır."
+  ],
+  "kayitlar": {
+    "departman": "Lojistik",
+    "donem": "2026-Q2",
+    "durum": "Taslak"
+  },
+  "meta": {
+    "sentetik": true,
+    "sablon": "egitim_v1"
+  }
+}

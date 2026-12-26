@@ -1,0 +1,27 @@
+{
+  "header": {
+    "subject": "Sürüm Notları",
+    "synthetic_flag": true,
+    "schema": "test_v2"
+  },
+  "paragraphs": [
+    "Performans testlerinde ortalama yanıt süresi 48 ms olarak ölçüldü.",
+    "Ergülfort bölgesinde yürütülen bakım çalışmaları 7 gün içinde tamamlanacaktır.",
+    "Kütüphane ve dokümantasyon portalında 56 yeni rehber yayımlandı.",
+    "Depo envanterinde toplam 3970 adet standart ürün kalemi bulunmaktadır."
+  ],
+  "items": [
+    {
+      "field": "departman",
+      "content": "Mühendislik"
+    },
+    {
+      "field": "donem",
+      "content": "2026-Q4"
+    },
+    {
+      "field": "durum",
+      "content": "Tamamlandı"
+    }
+  ]
+}

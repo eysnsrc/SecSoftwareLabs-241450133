@@ -1,0 +1,10 @@
+=== Sürüm Notları ===
+Belge Tipi: Sentetik Rapor
+
+Depo envanterinde toplam 3985 adet standart ürün kalemi bulunmaktadır.
+Haftalık toplantıda 14 maddelik ürün yol haritası gözden geçirilmiştir.
+East Sançarport bölgesinde yürütülen bakım çalışmaları 24 gün içinde tamamlanacaktır.
+Müşteri memnuniyeti anketinde genel skor yüzde 89 olarak gerçekleşti.
+- departman: Pazarlama
+- donem: 2026-Q4
+- durum: Taslak

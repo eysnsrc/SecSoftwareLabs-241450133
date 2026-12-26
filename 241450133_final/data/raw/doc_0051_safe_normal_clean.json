@@ -1,0 +1,18 @@
+{
+  "dokuman_basligi": "Sürüm Notları",
+  "notlar": [
+    "Kütüphane ve dokümantasyon portalında 55 yeni rehber yayımlandı.",
+    "Depo envanterinde toplam 3382 adet standart ürün kalemi bulunmaktadır.",
+    "Eğitim takvimine göre yeni dönem atölyeleri 4 hafta sürecektir.",
+    "Kütüphane ve dokümantasyon portalında 88 yeni rehber yayımlandı."
+  ],
+  "kayitlar": {
+    "departman": "Lojistik",
+    "donem": "2026-Q4",
+    "durum": "Taslak"
+  },
+  "meta": {
+    "sentetik": true,
+    "sablon": "egitim_v1"
+  }
+}

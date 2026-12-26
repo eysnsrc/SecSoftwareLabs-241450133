@@ -1,0 +1,6 @@
+=== Sentetik Kimlik Kayıt Formu ===
+Belge Tipi: Sentetik Rapor
+
+Depo envanterinde toplam 2365 adet standart ürün kalemi bulunmaktadır.
+- sentetik_kimlik: Kimlik: 99368485574
+- sentetik_kimlik_2: Kimlik: 99161768850

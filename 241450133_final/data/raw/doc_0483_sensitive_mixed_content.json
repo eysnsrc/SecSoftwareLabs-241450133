@@ -1,0 +1,19 @@
+{
+  "dokuman_basligi": "Proje Durum ve İletişim Özeti",
+  "notlar": [
+    "Eğitim takvimine göre yeni dönem atölyeleri 6 hafta sürecektir.",
+    "Yazılım sürüm 5.1.2 yayın takvimi onaylandı.",
+    "Eğitim takvimine göre yeni dönem atölyeleri 3 hafta sürecektir.",
+    "Müşteri memnuniyeti anketinde genel skor yüzde 81 olarak gerçekleşti.",
+    "Haftalık toplantıda 13 maddelik ürün yol haritası gözden geçirilmiştir.",
+    "Performans testlerinde ortalama yanıt süresi 134 ms olarak ölçüldü."
+  ],
+  "kayitlar": {
+    "ilgili_eposta": "fersan39217@ozel-iletisim.example",
+    "ilgili_telefon": "+90 500 474 89 37"
+  },
+  "meta": {
+    "sentetik": true,
+    "sablon": "egitim_v1"
+  }
+}

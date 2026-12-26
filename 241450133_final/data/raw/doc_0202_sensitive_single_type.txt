@@ -1,0 +1,11 @@
+=== Özel Müşteri E-posta Listesi ===
+Belge Tipi: Sentetik Rapor
+
+Haftalık toplantıda 17 maddelik ürün yol haritası gözden geçirilmiştir.
+- musteri_1: annak34862@ic-yazisma.test
+- musteri_2: zulfuye71753@ozel-iletisim.example
+- musteri_3: risaletcetin527@personel-kayit.test
+- musteri_4: senkaldemir759@musteri-mail.example
+- musteri_5: sehelmanco871@musteri-mail.example
+- musteri_6: fenni10275@ozel-iletisim.example
+- musteri_7: tanyolactevetoglu136@ozel-iletisim.example

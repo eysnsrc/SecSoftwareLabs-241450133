@@ -1,0 +1,17 @@
+=== Güvenlik Olayı Özeti ===
+Belge Tipi: Sentetik Rapor
+
+Yazılım sürüm 1.13.4 yayın takvimi onaylandı.
+Performans testlerinde ortalama yanıt süresi 119 ms olarak ölçüldü.
+Kütüphane ve dokümantasyon portalında 34 yeni rehber yayımlandı.
+Kütüphane ve dokümantasyon portalında 92 yeni rehber yayımlandı.
+Haftalık toplantıda 16 maddelik ürün yol haritası gözden geçirilmiştir.
+Fezaport bölgesinde yürütülen bakım çalışmaları 20 gün içinde tamamlanacaktır.
+Haftalık toplantıda 5 maddelik ürün yol haritası gözden geçirilmiştir.
+Performans testlerinde ortalama yanıt süresi 36 ms olarak ölçüldü.
+Yazılım sürüm 2.7.11 yayın takvimi onaylandı.
+Depo envanterinde toplam 1795 adet standart ürün kalemi bulunmaktadır.
+- eposta_1: arslanulkum925@personel-kayit.test
+- eposta_2: ergularipinar359@musteri-mail.example
+- telefon_1: +1 555 010 1717
+- kimlik_test: Kimlik: 99458816516

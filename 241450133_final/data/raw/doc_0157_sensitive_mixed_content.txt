@@ -1,0 +1,12 @@
+=== Destek Ekibi Haftalık Günlük ===
+Belge Tipi: Sentetik Rapor
+
+Yazılım sürüm 3.1.12 yayın takvimi onaylandı.
+Yazılım sürüm 5.12.3 yayın takvimi onaylandı.
+Eğitim takvimine göre yeni dönem atölyeleri 5 hafta sürecektir.
+Haftalık toplantıda 17 maddelik ürün yol haritası gözden geçirilmiştir.
+Yazılım sürüm 3.1.6 yayın takvimi onaylandı.
+South Zeyno bölgesinde yürütülen bakım çalışmaları 24 gün içinde tamamlanacaktır.
+Yazılım sürüm 8.12.2 yayın takvimi onaylandı.
+- ilgili_telefon: +90 500 954 67 12
+- gizlilik_notu: PASSWORD

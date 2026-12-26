@@ -1,0 +1,34 @@
+{
+  "header": {
+    "subject": "Hassas Müşteri Dosyası",
+    "synthetic_flag": true,
+    "schema": "test_v2"
+  },
+  "paragraphs": [
+    "Performans testlerinde ortalama yanıt süresi 96 ms olarak ölçüldü.",
+    "Kütüphane ve dokümantasyon portalında 75 yeni rehber yayımlandı.",
+    "Bu dosya STRICTLY INTERNAL olup kurum dışına aktarılamaz."
+  ],
+  "items": [
+    {
+      "field": "eposta_1",
+      "content": "zorluzerafet440@ic-yazisma.test"
+    },
+    {
+      "field": "eposta_2",
+      "content": "lsezgin333@ozel-iletisim.example"
+    },
+    {
+      "field": "eposta_3",
+      "content": "camurcuogludanis240@musteri-mail.example"
+    },
+    {
+      "field": "siniflandirma",
+      "content": "CONFIDENTIAL"
+    },
+    {
+      "field": "kimlik_test",
+      "content": "Kimlik: 99179480232"
+    }
+  ]
+}

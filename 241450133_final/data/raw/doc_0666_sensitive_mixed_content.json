@@ -1,0 +1,35 @@
+{
+  "header": {
+    "subject": "Proje Durum ve İletişim Özeti",
+    "synthetic_flag": true,
+    "schema": "test_v2"
+  },
+  "paragraphs": [
+    "Haftalık toplantıda 12 maddelik ürün yol haritası gözden geçirilmiştir.",
+    "Müşteri memnuniyeti anketinde genel skor yüzde 95 olarak gerçekleşti.",
+    "Haftalık toplantıda 13 maddelik ürün yol haritası gözden geçirilmiştir.",
+    "Yazılım sürüm 5.13.15 yayın takvimi onaylandı.",
+    "Müşteri memnuniyeti anketinde genel skor yüzde 85 olarak gerçekleşti.",
+    "Depo envanterinde toplam 3457 adet standart ürün kalemi bulunmaktadır.",
+    "Depo envanterinde toplam 2153 adet standart ürün kalemi bulunmaktadır.",
+    "Eğitim takvimine göre yeni dönem atölyeleri 6 hafta sürecektir."
+  ],
+  "items": [
+    {
+      "field": "ilgili_eposta",
+      "content": "akisakurek382@musteri-mail.example"
+    },
+    {
+      "field": "ilgili_telefon",
+      "content": "+90 500 867 59 19"
+    },
+    {
+      "field": "odeme_test",
+      "content": "4111-1157-8703-6866"
+    },
+    {
+      "field": "kimlik_no",
+      "content": "Kimlik: 99063066368"
+    }
+  ]
+}

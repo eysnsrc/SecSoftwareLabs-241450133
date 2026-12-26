@@ -1,0 +1,8 @@
+=== Kargo Lojistik Raporu ===
+Belge Tipi: Sentetik Rapor
+
+Yazılım sürüm 2.7.3 yayın takvimi onaylandı.
+New Kefsermouth bölgesinde yürütülen bakım çalışmaları 2 gün içinde tamamlanacaktır.
+- departman: Pazarlama
+- donem: 2026-Q1
+- durum: Tamamlandı

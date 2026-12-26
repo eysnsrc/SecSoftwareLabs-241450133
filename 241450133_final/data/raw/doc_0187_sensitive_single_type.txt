@@ -1,0 +1,6 @@
+=== Erişim Bilgisi Taslağı ===
+Belge Tipi: Sentetik Rapor
+
+Sistem geçişinde yalnızca yetkili personel tarafından erişilmelidir.
+- etiket_1: CONFIDENTIAL
+- etiket_2: PRIVATE KEY

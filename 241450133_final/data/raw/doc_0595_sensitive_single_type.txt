@@ -1,0 +1,14 @@
+[DOKÜMAN BAŞLIĞI] Özel Müşteri E-posta Listesi
+[ÖZET NOTLAR]
+
+Yazılım sürüm 1.13.18 yayın takvimi onaylandı.
+
+New Arcanland bölgesinde yürütülen bakım çalışmaları 14 gün içinde tamamlanacaktır.
+
+Detay Alanları:
+musteri_1 = pdurmus658@ozel-iletisim.example
+musteri_2 = paker77702@ozel-iletisim.example
+musteri_3 = uaksu474@ozel-iletisim.example
+musteri_4 = hami28551@musteri-mail.example
+musteri_5 = iakcay616@ic-yazisma.test
+--- SON ---

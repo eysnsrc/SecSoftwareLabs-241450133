@@ -1,0 +1,42 @@
+{
+  "header": {
+    "subject": "Hassas Müşteri Dosyası",
+    "synthetic_flag": true,
+    "schema": "test_v2"
+  },
+  "paragraphs": [
+    "Yazılım sürüm 7.9.5 yayın takvimi onaylandı.",
+    "Yazılım sürüm 6.14.0 yayın takvimi onaylandı.",
+    "Port Yeşil bölgesinde yürütülen bakım çalışmaları 10 gün içinde tamamlanacaktır.",
+    "Haftalık toplantıda 8 maddelik ürün yol haritası gözden geçirilmiştir.",
+    "Haftalık toplantıda 7 maddelik ürün yol haritası gözden geçirilmiştir.",
+    "Eğitim takvimine göre yeni dönem atölyeleri 2 hafta sürecektir.",
+    "Haftalık toplantıda 16 maddelik ürün yol haritası gözden geçirilmiştir."
+  ],
+  "items": [
+    {
+      "field": "eposta_1",
+      "content": "caslan127@personel-kayit.test"
+    },
+    {
+      "field": "eposta_2",
+      "content": "tarhanseha72@musteri-mail.example"
+    },
+    {
+      "field": "telefon_1",
+      "content": "+90 500 324 17 43"
+    },
+    {
+      "field": "telefon_2",
+      "content": "+90 500 124 16 20"
+    },
+    {
+      "field": "kart_test_1",
+      "content": "4111-1171-0123-2965"
+    },
+    {
+      "field": "kimlik_test",
+      "content": "Kimlik: 99151204832"
+    }
+  ]
+}

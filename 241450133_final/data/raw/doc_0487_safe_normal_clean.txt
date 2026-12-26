@@ -1,0 +1,16 @@
+=== Sürüm Notları ===
+Belge Tipi: Sentetik Rapor
+
+Depo envanterinde toplam 4212 adet standart ürün kalemi bulunmaktadır.
+Yazılım sürüm 7.14.20 yayın takvimi onaylandı.
+Kütüphane ve dokümantasyon portalında 52 yeni rehber yayımlandı.
+Müşteri memnuniyeti anketinde genel skor yüzde 76 olarak gerçekleşti.
+Münezzermouth bölgesinde yürütülen bakım çalışmaları 5 gün içinde tamamlanacaktır.
+Eğitim takvimine göre yeni dönem atölyeleri 6 hafta sürecektir.
+Depo envanterinde toplam 3141 adet standart ürün kalemi bulunmaktadır.
+Performans testlerinde ortalama yanıt süresi 71 ms olarak ölçüldü.
+Haftalık toplantıda 9 maddelik ürün yol haritası gözden geçirilmiştir.
+Depo envanterinde toplam 987 adet standart ürün kalemi bulunmaktadır.
+- departman: Pazarlama
+- donem: 2026-Q1
+- durum: Yayınlandı

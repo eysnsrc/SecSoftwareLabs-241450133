@@ -1,0 +1,13 @@
+=== Kargo Lojistik Raporu ===
+Belge Tipi: Sentetik Rapor
+
+Performans testlerinde ortalama yanıt süresi 37 ms olarak ölçüldü.
+Haftalık toplantıda 15 maddelik ürün yol haritası gözden geçirilmiştir.
+Kütüphane ve dokümantasyon portalında 89 yeni rehber yayımlandı.
+Akgündüzmouth bölgesinde yürütülen bakım çalışmaları 15 gün içinde tamamlanacaktır.
+Yazılım sürüm 6.15.16 yayın takvimi onaylandı.
+Depo envanterinde toplam 626 adet standart ürün kalemi bulunmaktadır.
+Kütüphane ve dokümantasyon portalında 28 yeni rehber yayımlandı.
+- departman: Mühendislik
+- donem: 2026-Q2
+- durum: Yayınlandı

@@ -1,0 +1,18 @@
+{
+  "dokuman_basligi": "Sürüm Notları",
+  "notlar": [
+    "Müşteri memnuniyeti anketinde genel skor yüzde 72 olarak gerçekleşti.",
+    "Kütüphane ve dokümantasyon portalında 65 yeni rehber yayımlandı.",
+    "Eğitim takvimine göre yeni dönem atölyeleri 6 hafta sürecektir.",
+    "Haftalık toplantıda 17 maddelik ürün yol haritası gözden geçirilmiştir."
+  ],
+  "kayitlar": {
+    "departman": "Mühendislik",
+    "donem": "2026-Q4",
+    "durum": "Yayınlandı"
+  },
+  "meta": {
+    "sentetik": true,
+    "sablon": "egitim_v1"
+  }
+}

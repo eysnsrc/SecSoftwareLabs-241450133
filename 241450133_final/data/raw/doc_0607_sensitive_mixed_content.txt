@@ -1,0 +1,27 @@
+[DOKÜMAN BAŞLIĞI] Proje Durum ve İletişim Özeti
+[ÖZET NOTLAR]
+
+Yazılım sürüm 8.2.3 yayın takvimi onaylandı.
+
+Haftalık toplantıda 13 maddelik ürün yol haritası gözden geçirilmiştir.
+
+Haftalık toplantıda 14 maddelik ürün yol haritası gözden geçirilmiştir.
+
+Performans testlerinde ortalama yanıt süresi 102 ms olarak ölçüldü.
+
+Depo envanterinde toplam 2651 adet standart ürün kalemi bulunmaktadır.
+
+Depo envanterinde toplam 268 adet standart ürün kalemi bulunmaktadır.
+
+Yazılım sürüm 5.0.2 yayın takvimi onaylandı.
+
+Eğitim takvimine göre yeni dönem atölyeleri 3 hafta sürecektir.
+
+Eğitim takvimine göre yeni dönem atölyeleri 3 hafta sürecektir.
+
+Performans testlerinde ortalama yanıt süresi 123 ms olarak ölçüldü.
+
+Detay Alanları:
+ilgili_eposta = seneradlan339@personel-kayit.test
+ilgili_telefon = +90 500 711 42 46
+--- SON ---

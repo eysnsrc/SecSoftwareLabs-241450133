@@ -1,0 +1,8 @@
+=== Genel Faaliyet Özeti ===
+Belge Tipi: Sentetik Rapor
+
+Müşteri memnuniyeti anketinde genel skor yüzde 88 olarak gerçekleşti.
+Performans testlerinde ortalama yanıt süresi 80 ms olarak ölçüldü.
+- departman: Pazarlama
+- donem: 2026-Q1
+- durum: Yayınlandı

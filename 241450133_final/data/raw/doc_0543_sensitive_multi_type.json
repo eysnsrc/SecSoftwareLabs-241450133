@@ -1,0 +1,19 @@
+{
+  "dokuman_basligi": "Hassas Müşteri Dosyası",
+  "notlar": [
+    "Müşteri memnuniyeti anketinde genel skor yüzde 80 olarak gerçekleşti.",
+    "Yazılım sürüm 4.10.7 yayın takvimi onaylandı."
+  ],
+  "kayitlar": {
+    "eposta_1": "borahan91383@musteri-mail.example",
+    "eposta_2": "karadenizhayel240@ic-yazisma.test",
+    "eposta_3": "mahterduran276@ic-yazisma.test",
+    "telefon_1": "+1 555 010 1569",
+    "kart_test_1": "5105-1087-6054-5768",
+    "siniflandirma": "API_KEY"
+  },
+  "meta": {
+    "sentetik": true,
+    "sablon": "egitim_v1"
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "header": {
+    "subject": "Sürüm Notları",
+    "synthetic_flag": true,
+    "schema": "test_v2"
+  },
+  "paragraphs": [
+    "Performans testlerinde ortalama yanıt süresi 105 ms olarak ölçüldü.",
+    "Talitown bölgesinde yürütülen bakım çalışmaları 20 gün içinde tamamlanacaktır.",
+    "East Elöve bölgesinde yürütülen bakım çalışmaları 23 gün içinde tamamlanacaktır.",
+    "Çamurcuoğlubury bölgesinde yürütülen bakım çalışmaları 4 gün içinde tamamlanacaktır.",
+    "South Nihai bölgesinde yürütülen bakım çalışmaları 18 gün içinde tamamlanacaktır.",
+    "Eğitim takvimine göre yeni dönem atölyeleri 5 hafta sürecektir.",
+    "Yazılım sürüm 1.7.10 yayın takvimi onaylandı.",
+    "Depo envanterinde toplam 899 adet standart ürün kalemi bulunmaktadır.",
+    "Haftalık toplantıda 16 maddelik ürün yol haritası gözden geçirilmiştir.",
+    "Performans testlerinde ortalama yanıt süresi 91 ms olarak ölçüldü."
+  ],
+  "items": [
+    {
+      "field": "departman",
+      "content": "Lojistik"
+    },
+    {
+      "field": "donem",
+      "content": "2026-Q4"
+    },
+    {
+      "field": "durum",
+      "content": "Taslak"
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+[DOKÜMAN BAŞLIĞI] Operasyon Toplantı Tutanağı
+[ÖZET NOTLAR]
+
+Performans testlerinde ortalama yanıt süresi 43 ms olarak ölçüldü.
+
+Depo envanterinde toplam 1301 adet standart ürün kalemi bulunmaktadır.
+
+Performans testlerinde ortalama yanıt süresi 157 ms olarak ölçüldü.
+
+Kütüphane ve dokümantasyon portalında 18 yeni rehber yayımlandı.
+
+Kütüphane ve dokümantasyon portalında 34 yeni rehber yayımlandı.
+
+Müşteri memnuniyeti anketinde genel skor yüzde 80 olarak gerçekleşti.
+
+Müşteri memnuniyeti anketinde genel skor yüzde 78 olarak gerçekleşti.
+
+Depo envanterinde toplam 1573 adet standart ürün kalemi bulunmaktadır.
+
+Detay Alanları:
+ilgili_eposta = adasalbilir872@personel-kayit.test
+ilgili_telefon = +90 500 396 11 43
+--- SON ---

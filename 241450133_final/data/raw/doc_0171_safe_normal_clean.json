@@ -1,0 +1,24 @@
+{
+  "dokuman_basligi": "Genel Faaliyet Özeti",
+  "notlar": [
+    "Haftalık toplantıda 12 maddelik ürün yol haritası gözden geçirilmiştir.",
+    "Müşteri memnuniyeti anketinde genel skor yüzde 77 olarak gerçekleşti.",
+    "Kütüphane ve dokümantasyon portalında 46 yeni rehber yayımlandı.",
+    "Tolonbaybury bölgesinde yürütülen bakım çalışmaları 4 gün içinde tamamlanacaktır.",
+    "Performans testlerinde ortalama yanıt süresi 144 ms olarak ölçüldü.",
+    "Haftalık toplantıda 14 maddelik ürün yol haritası gözden geçirilmiştir.",
+    "Kütüphane ve dokümantasyon portalında 87 yeni rehber yayımlandı.",
+    "Müşteri memnuniyeti anketinde genel skor yüzde 80 olarak gerçekleşti.",
+    "Kütüphane ve dokümantasyon portalında 30 yeni rehber yayımlandı.",
+    "Eğitim takvimine göre yeni dönem atölyeleri 6 hafta sürecektir."
+  ],
+  "kayitlar": {
+    "departman": "Lojistik",
+    "donem": "2026-Q2",
+    "durum": "Tamamlandı"
+  },
+  "meta": {
+    "sentetik": true,
+    "sablon": "egitim_v1"
+  }
+}

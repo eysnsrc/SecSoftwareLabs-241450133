@@ -1,0 +1,14 @@
+=== Proje Durum ve İletişim Özeti ===
+Belge Tipi: Sentetik Rapor
+
+Eğitim takvimine göre yeni dönem atölyeleri 4 hafta sürecektir.
+Müşteri memnuniyeti anketinde genel skor yüzde 93 olarak gerçekleşti.
+New Kerimeside bölgesinde yürütülen bakım çalışmaları 11 gün içinde tamamlanacaktır.
+Haftalık toplantıda 14 maddelik ürün yol haritası gözden geçirilmiştir.
+Süsenville bölgesinde yürütülen bakım çalışmaları 6 gün içinde tamamlanacaktır.
+Müşteri memnuniyeti anketinde genel skor yüzde 87 olarak gerçekleşti.
+Eğitim takvimine göre yeni dönem atölyeleri 4 hafta sürecektir.
+Haftalık toplantıda 8 maddelik ürün yol haritası gözden geçirilmiştir.
+- ilgili_telefon: +90 500 290 12 66
+- gizlilik_notu: CONFIDENTIAL
+- ilgili_telefon: +90 500 508 70 41

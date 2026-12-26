@@ -1,0 +1,15 @@
+=== Destek Ekibi Haftalık Günlük ===
+Belge Tipi: Sentetik Rapor
+
+Müşteri memnuniyeti anketinde genel skor yüzde 86 olarak gerçekleşti.
+Eğitim takvimine göre yeni dönem atölyeleri 3 hafta sürecektir.
+Yazılım sürüm 7.7.13 yayın takvimi onaylandı.
+Uçanview bölgesinde yürütülen bakım çalışmaları 11 gün içinde tamamlanacaktır.
+Kütüphane ve dokümantasyon portalında 63 yeni rehber yayımlandı.
+Müşteri memnuniyeti anketinde genel skor yüzde 93 olarak gerçekleşti.
+Depo envanterinde toplam 4177 adet standart ürün kalemi bulunmaktadır.
+Lake Balcaside bölgesinde yürütülen bakım çalışmaları 5 gün içinde tamamlanacaktır.
+Eğitim takvimine göre yeni dönem atölyeleri 2 hafta sürecektir.
+- ilgili_telefon: +90 500 567 11 28
+- gizlilik_notu: CONFIDENTIAL
+- odeme_test: 5105-1059-6158-6575

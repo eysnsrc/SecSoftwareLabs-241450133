@@ -1,0 +1,19 @@
+{
+  "dokuman_basligi": "Proje Durum ve İletişim Özeti",
+  "notlar": [
+    "North Armahan bölgesinde yürütülen bakım çalışmaları 15 gün içinde tamamlanacaktır.",
+    "Haftalık toplantıda 16 maddelik ürün yol haritası gözden geçirilmiştir.",
+    "Müşteri memnuniyeti anketinde genel skor yüzde 90 olarak gerçekleşti.",
+    "Şabettinberg bölgesinde yürütülen bakım çalışmaları 14 gün içinde tamamlanacaktır.",
+    "Yazılım sürüm 3.4.9 yayın takvimi onaylandı.",
+    "Haftalık toplantıda 13 maddelik ürün yol haritası gözden geçirilmiştir."
+  ],
+  "kayitlar": {
+    "ilgili_eposta": "nsezer857@ic-yazisma.test",
+    "odeme_test": "5105-1003-0109-5676"
+  },
+  "meta": {
+    "sentetik": true,
+    "sablon": "egitim_v1"
+  }
+}

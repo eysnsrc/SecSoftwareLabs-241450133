@@ -1,0 +1,46 @@
+{
+  "header": {
+    "subject": "Güvenlik Olayı Özeti",
+    "synthetic_flag": true,
+    "schema": "test_v2"
+  },
+  "paragraphs": [
+    "Kütüphane ve dokümantasyon portalında 91 yeni rehber yayımlandı.",
+    "Yazılım sürüm 1.2.8 yayın takvimi onaylandı.",
+    "Haftalık toplantıda 6 maddelik ürün yol haritası gözden geçirilmiştir.",
+    "Müşteri memnuniyeti anketinde genel skor yüzde 72 olarak gerçekleşti.",
+    "Performans testlerinde ortalama yanıt süresi 166 ms olarak ölçüldü.",
+    "Haftalık toplantıda 3 maddelik ürün yol haritası gözden geçirilmiştir.",
+    "Gülşahinview bölgesinde yürütülen bakım çalışmaları 28 gün içinde tamamlanacaktır.",
+    "Performans testlerinde ortalama yanıt süresi 185 ms olarak ölçüldü.",
+    "Depo envanterinde toplam 436 adet standart ürün kalemi bulunmaktadır.",
+    "Depo envanterinde toplam 4458 adet standart ürün kalemi bulunmaktadır.",
+    "Bu dosya STRICTLY INTERNAL olup kurum dışına aktarılamaz."
+  ],
+  "items": [
+    {
+      "field": "eposta_1",
+      "content": "sensoyyertan775@musteri-mail.example"
+    },
+    {
+      "field": "eposta_2",
+      "content": "burakhan52907@musteri-mail.example"
+    },
+    {
+      "field": "eposta_3",
+      "content": "gulenperen262@musteri-mail.example"
+    },
+    {
+      "field": "telefon_1",
+      "content": "+90 500 965 35 43"
+    },
+    {
+      "field": "telefon_2",
+      "content": "+90 500 860 52 48"
+    },
+    {
+      "field": "siniflandirma",
+      "content": "PRIVATE KEY"
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+=== Bölge Ofisleri İletişim Rehberi ===
+Belge Tipi: Sentetik Rapor
+
+Yazılım sürüm 2.11.4 yayın takvimi onaylandı.
+Eğitim takvimine göre yeni dönem atölyeleri 5 hafta sürecektir.
+Port Berki bölgesinde yürütülen bakım çalışmaları 10 gün içinde tamamlanacaktır.
+İnançlımouth bölgesinde yürütülen bakım çalışmaları 19 gün içinde tamamlanacaktır.
+Yazılım sürüm 7.13.10 yayın takvimi onaylandı.
+Eğitim takvimine göre yeni dönem atölyeleri 3 hafta sürecektir.
+Yazılım sürüm 2.12.0 yayın takvimi onaylandı.
+Kütüphane ve dokümantasyon portalında 55 yeni rehber yayımlandı.
+Depo envanterinde toplam 2551 adet standart ürün kalemi bulunmaktadır.
+Yazılım sürüm 8.14.4 yayın takvimi onaylandı.
+Aşağıdaki genel müdürlük ve şube adresleri web sitemizde herkese açık olarak yayımlanmaktadır.
+- ofis_iletisim_1: basvuru.bolge@ornekfirma.example
+- ofis_iletisim_2: destek.bolge89@demo-kurum.example
+- ofis_iletisim_3: bilgi.izmir@egitim.test
+- ofis_iletisim_4: basin.ofis@sentetik.test
+- ofis_iletisim_5: basvuru.izmir15@ornekfirma.example

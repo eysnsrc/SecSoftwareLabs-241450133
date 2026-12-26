@@ -1,0 +1,22 @@
+[DOKÜMAN BAŞLIĞI] Ofis Duyurusu
+[ÖZET NOTLAR]
+
+Kütüphane ve dokümantasyon portalında 51 yeni rehber yayımlandı.
+
+Port Özgeville bölgesinde yürütülen bakım çalışmaları 25 gün içinde tamamlanacaktır.
+
+Performans testlerinde ortalama yanıt süresi 144 ms olarak ölçüldü.
+
+Müşteri memnuniyeti anketinde genel skor yüzde 72 olarak gerçekleşti.
+
+Kütüphane ve dokümantasyon portalında 83 yeni rehber yayımlandı.
+
+Müşteri memnuniyeti anketinde genel skor yüzde 76 olarak gerçekleşti.
+
+Yazılım sürüm 6.2.0 yayın takvimi onaylandı.
+
+Detay Alanları:
+departman = İnsan Kaynakları
+donem = 2026-Q3
+durum = Yayınlandı
+--- SON ---

@@ -1,0 +1,9 @@
+=== Güvenlik Olayı Özeti ===
+Belge Tipi: Sentetik Rapor
+
+Depo envanterinde toplam 2826 adet standart ürün kalemi bulunmaktadır.
+Haftalık toplantıda 12 maddelik ürün yol haritası gözden geçirilmiştir.
+Port Zihni bölgesinde yürütülen bakım çalışmaları 25 gün içinde tamamlanacaktır.
+Performans testlerinde ortalama yanıt süresi 163 ms olarak ölçüldü.
+- telefon_1: +90 500 899 38 47
+- kimlik_test: Kimlik: 99266980638

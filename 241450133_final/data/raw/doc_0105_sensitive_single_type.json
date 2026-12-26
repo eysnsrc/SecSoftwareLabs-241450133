@@ -1,0 +1,15 @@
+{
+  "dokuman_basligi": "Sentetik Kimlik Kayıt Formu",
+  "notlar": [
+    "Depo envanterinde toplam 4304 adet standart ürün kalemi bulunmaktadır.",
+    "Performans testlerinde ortalama yanıt süresi 60 ms olarak ölçüldü.",
+    "Eğitim takvimine göre yeni dönem atölyeleri 5 hafta sürecektir."
+  ],
+  "kayitlar": {
+    "sentetik_kimlik": "Kimlik: 99797723698"
+  },
+  "meta": {
+    "sentetik": true,
+    "sablon": "egitim_v1"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "dokuman_basligi": "Operasyon Toplantı Tutanağı",
+  "notlar": [
+    "Haftalık toplantıda 7 maddelik ürün yol haritası gözden geçirilmiştir.",
+    "Müşteri memnuniyeti anketinde genel skor yüzde 78 olarak gerçekleşti.",
+    "Haftalık toplantıda 17 maddelik ürün yol haritası gözden geçirilmiştir.",
+    "Performans testlerinde ortalama yanıt süresi 44 ms olarak ölçüldü.",
+    "Port Altınışınbury bölgesinde yürütülen bakım çalışmaları 3 gün içinde tamamlanacaktır.",
+    "Haftalık toplantıda 11 maddelik ürün yol haritası gözden geçirilmiştir.",
+    "Kütüphane ve dokümantasyon portalında 17 yeni rehber yayımlandı.",
+    "Kütüphane ve dokümantasyon portalında 34 yeni rehber yayımlandı."
+  ],
+  "kayitlar": {
+    "ilgili_eposta": "akcasumansiz965@musteri-mail.example",
+    "ilgili_telefon": "+90 500 255 99 52"
+  },
+  "meta": {
+    "sentetik": true,
+    "sablon": "egitim_v1"
+  }
+}

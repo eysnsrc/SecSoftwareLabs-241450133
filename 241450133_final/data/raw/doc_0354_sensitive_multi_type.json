@@ -1,0 +1,25 @@
+{
+  "dokuman_basligi": "Hassas Müşteri Dosyası",
+  "notlar": [
+    "Haftalık toplantıda 17 maddelik ürün yol haritası gözden geçirilmiştir.",
+    "Eğitim takvimine göre yeni dönem atölyeleri 6 hafta sürecektir.",
+    "Depo envanterinde toplam 1705 adet standart ürün kalemi bulunmaktadır.",
+    "Haftalık toplantıda 10 maddelik ürün yol haritası gözden geçirilmiştir.",
+    "Yazılım sürüm 5.9.10 yayın takvimi onaylandı.",
+    "Kütüphane ve dokümantasyon portalında 28 yeni rehber yayımlandı.",
+    "Performans testlerinde ortalama yanıt süresi 174 ms olarak ölçüldü.",
+    "Bu dosya STRICTLY INTERNAL olup kurum dışına aktarılamaz."
+  ],
+  "kayitlar": {
+    "eposta_1": "akgunduzasir882@ic-yazisma.test",
+    "eposta_2": "gulagainonu634@ic-yazisma.test",
+    "telefon_1": "+90 500 628 70 93",
+    "kart_test_1": "5105103474524555",
+    "kart_test_2": "5105107469660605",
+    "siniflandirma": "HİZMETE ÖZEL"
+  },
+  "meta": {
+    "sentetik": true,
+    "sablon": "egitim_v1"
+  }
+}

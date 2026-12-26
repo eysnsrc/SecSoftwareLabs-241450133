@@ -1,0 +1,20 @@
+{
+  "dokuman_basligi": "Kamuya Açık İletişim Bilgisi",
+  "notlar": [
+    "Eğitim takvimine göre yeni dönem atölyeleri 4 hafta sürecektir.",
+    "Performans testlerinde ortalama yanıt süresi 223 ms olarak ölçüldü.",
+    "Haftalık toplantıda 11 maddelik ürün yol haritası gözden geçirilmiştir.",
+    "Müşteri memnuniyeti anketinde genel skor yüzde 86 olarak gerçekleşti.",
+    "Yazılım sürüm 4.10.5 yayın takvimi onaylandı.",
+    "Eğitim takvimine göre yeni dönem atölyeleri 6 hafta sürecektir.",
+    "Muhyettinland bölgesinde yürütülen bakım çalışmaları 22 gün içinde tamamlanacaktır.",
+    "Tüm genel sorularınız için yukarıdaki kurumsal iletişim adresimizi kullanabilirsiniz."
+  ],
+  "kayitlar": {
+    "genel_iletisim": "iletisim.ankara@kamu-bilgi.example"
+  },
+  "meta": {
+    "sentetik": true,
+    "sablon": "egitim_v1"
+  }
+}

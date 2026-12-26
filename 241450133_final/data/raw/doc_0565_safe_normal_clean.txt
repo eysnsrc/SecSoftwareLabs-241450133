@@ -1,0 +1,10 @@
+=== Sürüm Notları ===
+Belge Tipi: Sentetik Rapor
+
+Yazılım sürüm 9.11.1 yayın takvimi onaylandı.
+Depo envanterinde toplam 1446 adet standart ürün kalemi bulunmaktadır.
+Performans testlerinde ortalama yanıt süresi 126 ms olarak ölçüldü.
+Müşteri memnuniyeti anketinde genel skor yüzde 82 olarak gerçekleşti.
+- departman: İnsan Kaynakları
+- donem: 2026-Q3
+- durum: Tamamlandı

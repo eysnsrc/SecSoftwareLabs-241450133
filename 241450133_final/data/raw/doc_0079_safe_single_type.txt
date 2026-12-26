@@ -1,0 +1,20 @@
+=== Bölge Ofisleri İletişim Rehberi ===
+Belge Tipi: Sentetik Rapor
+
+Performans testlerinde ortalama yanıt süresi 204 ms olarak ölçüldü.
+Müşteri memnuniyeti anketinde genel skor yüzde 91 olarak gerçekleşti.
+Haftalık toplantıda 9 maddelik ürün yol haritası gözden geçirilmiştir.
+Kütüphane ve dokümantasyon portalında 42 yeni rehber yayımlandı.
+Müşteri memnuniyeti anketinde genel skor yüzde 95 olarak gerçekleşti.
+Kütüphane ve dokümantasyon portalında 81 yeni rehber yayımlandı.
+Eğitim takvimine göre yeni dönem atölyeleri 2 hafta sürecektir.
+Depo envanterinde toplam 657 adet standart ürün kalemi bulunmaktadır.
+Performans testlerinde ortalama yanıt süresi 199 ms olarak ölçüldü.
+Müşteri memnuniyeti anketinde genel skor yüzde 76 olarak gerçekleşti.
+Aşağıdaki genel müdürlük ve şube adresleri web sitemizde herkese açık olarak yayımlanmaktadır.
+- ofis_iletisim_1: kariyer.bolge36@egitim.test
+- ofis_iletisim_2: destek.ofis43@sentetik.test
+- ofis_iletisim_3: info.bolge@demo-kurum.example
+- ofis_iletisim_4: info.genel@demo-kurum.example
+- ofis_iletisim_5: basvuru.servis@ornekfirma.example
+- ofis_iletisim_6: bilgi.istanbul96@egitim.test

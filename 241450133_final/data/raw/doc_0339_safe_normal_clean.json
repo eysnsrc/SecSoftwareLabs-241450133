@@ -1,0 +1,18 @@
+{
+  "dokuman_basligi": "Genel Faaliyet Özeti",
+  "notlar": [
+    "Ildızstad bölgesinde yürütülen bakım çalışmaları 12 gün içinde tamamlanacaktır.",
+    "Kütüphane ve dokümantasyon portalında 42 yeni rehber yayımlandı.",
+    "Müşteri memnuniyeti anketinde genel skor yüzde 80 olarak gerçekleşti.",
+    "Depo envanterinde toplam 2387 adet standart ürün kalemi bulunmaktadır."
+  ],
+  "kayitlar": {
+    "departman": "İnsan Kaynakları",
+    "donem": "2026-Q2",
+    "durum": "Tamamlandı"
+  },
+  "meta": {
+    "sentetik": true,
+    "sablon": "egitim_v1"
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "dokuman_basligi": "Destek Ekibi Haftalık Günlük",
+  "notlar": [
+    "Eğitim takvimine göre yeni dönem atölyeleri 2 hafta sürecektir.",
+    "Depo envanterinde toplam 4209 adet standart ürün kalemi bulunmaktadır.",
+    "Performans testlerinde ortalama yanıt süresi 209 ms olarak ölçüldü.",
+    "Eğitim takvimine göre yeni dönem atölyeleri 5 hafta sürecektir.",
+    "Performans testlerinde ortalama yanıt süresi 85 ms olarak ölçüldü."
+  ],
+  "kayitlar": {
+    "ilgili_eposta": "bilay77539@ozel-iletisim.example",
+    "ilgili_telefon": "+1 555 010 6169"
+  },
+  "meta": {
+    "sentetik": true,
+    "sablon": "egitim_v1"
+  }
+}

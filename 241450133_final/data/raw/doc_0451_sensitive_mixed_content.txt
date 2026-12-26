@@ -1,0 +1,12 @@
+=== Proje Durum ve İletişim Özeti ===
+Belge Tipi: Sentetik Rapor
+
+Yazılım sürüm 5.0.13 yayın takvimi onaylandı.
+Eğitim takvimine göre yeni dönem atölyeleri 4 hafta sürecektir.
+Kütüphane ve dokümantasyon portalında 86 yeni rehber yayımlandı.
+Depo envanterinde toplam 340 adet standart ürün kalemi bulunmaktadır.
+Haftalık toplantıda 3 maddelik ürün yol haritası gözden geçirilmiştir.
+- ilgili_eposta: jcamurcuoglu186@ic-yazisma.test
+- gizlilik_notu: CONFIDENTIAL
+- odeme_test: 4111-1132-4707-3926
+- kimlik_no: Kimlik: 99354621290

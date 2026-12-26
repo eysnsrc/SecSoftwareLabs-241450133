@@ -1,0 +1,20 @@
+{
+  "dokuman_basligi": "Kamuya Açık İletişim Bilgisi",
+  "notlar": [
+    "Performans testlerinde ortalama yanıt süresi 234 ms olarak ölçüldü.",
+    "Depo envanterinde toplam 3755 adet standart ürün kalemi bulunmaktadır.",
+    "Kütüphane ve dokümantasyon portalında 17 yeni rehber yayımlandı.",
+    "Kütüphane ve dokümantasyon portalında 16 yeni rehber yayımlandı.",
+    "Kütüphane ve dokümantasyon portalında 19 yeni rehber yayımlandı.",
+    "Eğitim takvimine göre yeni dönem atölyeleri 5 hafta sürecektir.",
+    "Yazılım sürüm 7.1.18 yayın takvimi onaylandı.",
+    "Tüm genel sorularınız için yukarıdaki kurumsal iletişim adresimizi kullanabilirsiniz."
+  ],
+  "kayitlar": {
+    "genel_iletisim": "basvuru.genel@egitim.test"
+  },
+  "meta": {
+    "sentetik": true,
+    "sablon": "egitim_v1"
+  }
+}
