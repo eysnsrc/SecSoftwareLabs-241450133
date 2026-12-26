@@ -1,0 +1,360 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AegisDLP — Güvenli Doküman Risk Analizörü</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="/static/styles.css" />
+</head>
+<body>
+  <!-- Arka plan aurora ve ince ızgara katmanı -->
+  <div class="bg-layer" aria-hidden="true">
+    <div class="aurora aurora-1"></div>
+    <div class="aurora aurora-2"></div>
+    <div class="aurora aurora-3"></div>
+    <div class="grid-overlay"></div>
+  </div>
+
+  <div class="app-shell">
+    <!-- Üst Komut Çubuğu -->
+    <header class="topbar glass-card">
+      <div class="brand">
+        <div class="brand-emblem" aria-hidden="true">
+          <svg viewBox="0 0 36 36" fill="none">
+            <path d="M18 3L31 8.5V17.5C31 25.1 25.4 30.8 18 33C10.6 30.8 5 25.1 5 17.5V8.5L18 3Z"
+                  stroke="url(#shieldGrad)" stroke-width="2.2" fill="rgba(79,70,229,0.16)" />
+            <circle cx="18" cy="17" r="4.5" stroke="#22d3ee" stroke-width="2" />
+            <path d="M18 11.5V13M18 21V22.5M12.5 17H14M22 17H23.5" stroke="#a5b4fc" stroke-width="1.6" stroke-linecap="round"/>
+            <defs>
+              <linearGradient id="shieldGrad" x1="5" y1="3" x2="31" y2="33" gradientUnits="userSpaceOnUse">
+                <stop stop-color="#22d3ee" />
+                <stop offset="0.55" stop-color="#818cf8" />
+                <stop offset="1" stop-color="#f472b6" />
+              </linearGradient>
+            </defs>
+          </svg>
+        </div>
+        <div>
+          <h1 class="brand-title">Aegis<span class="gradient-text">DLP</span></h1>
+          <p class="brand-subtitle">Güvenli Doküman Risk Analizörü &amp; ML Denetim Merkezi</p>
+        </div>
+      </div>
+
+      <div class="topbar-actions">
+        <div class="status-pill" id="healthPill">
+          <span class="pulse-dot"></span>
+          <span id="healthText">Bağlanıyor...</span>
+        </div>
+        <a href="/docs" target="_blank" rel="noopener" class="ghost-btn">
+          Swagger API
+          <span aria-hidden="true">↗</span>
+        </a>
+      </div>
+    </header>
+
+    <!-- Canlı KPI Şeridi -->
+    <section class="kpi-grid" aria-label="Canlı tarama istatistikleri">
+      <article class="kpi-card glass-card">
+        <div class="kpi-label">Toplam Taranan</div>
+        <div class="kpi-value" id="kpiTotal">0</div>
+        <div class="kpi-foot" id="kpiFilesMeta">720 sentetik doküman hazır</div>
+      </article>
+      <article class="kpi-card glass-card kpi-allow">
+        <div class="kpi-label">ALLOW • Düşük Risk</div>
+        <div class="kpi-value" id="kpiAllow">0</div>
+        <div class="kpi-foot">0–29 puan aralığı</div>
+      </article>
+      <article class="kpi-card glass-card kpi-review">
+        <div class="kpi-label">REVIEW • Orta Risk</div>
+        <div class="kpi-value" id="kpiReview">0</div>
+        <div class="kpi-foot">30–59 puan • İnceleme</div>
+      </article>
+      <article class="kpi-card glass-card kpi-quarantine">
+        <div class="kpi-label">QUARANTINE • Yüksek Risk</div>
+        <div class="kpi-value" id="kpiQuarantine">0</div>
+        <div class="kpi-foot">60–100 puan • İzolasyon</div>
+      </article>
+    </section>
+
+    <!-- Navigasyon Sekmeleri -->
+    <nav class="tabs glass-card" role="tablist" aria-label="Dashboard sekmeleri">
+      <button class="tab-btn active" data-tab="scan" role="tab" aria-selected="true">
+        <span class="tab-icon">◈</span> Tarama Stüdyosu
+      </button>
+      <button class="tab-btn" data-tab="incidents" role="tab" aria-selected="false">
+        <span class="tab-icon">⚠</span> Olay Kayıtları
+        <span class="tab-badge" id="incidentBadge">0</span>
+      </button>
+      <button class="tab-btn" data-tab="analytics" role="tab" aria-selected="false">
+        <span class="tab-icon">◉</span> Analitik &amp; ML
+      </button>
+      <button class="tab-btn" data-tab="quarantine" role="tab" aria-selected="false">
+        <span class="tab-icon">⬢</span> Karantina Kasası
+        <span class="tab-badge" id="quarantineBadge">0</span>
+      </button>
+    </nav>
+
+    <!-- SEKME 1: TARAMA STÜDYOSU -->
+    <main class="tab-panel active" id="panel-scan" role="tabpanel">
+      <div class="scan-layout">
+        <!-- Sol Panel: Komut ve Dosya Seçimi -->
+        <section class="glass-card scanner-panel">
+          <div class="section-head">
+            <h2>Doküman Tara</h2>
+            <span class="mono-tag">POST /api/scan</span>
+          </div>
+
+          <form id="scanForm" class="scan-form" autocomplete="off">
+            <label for="filenameInput" class="field-label">Güvenli klasör içindeki göreli dosya adı</label>
+            <div class="input-row">
+              <input
+                type="text"
+                id="filenameInput"
+                class="text-input mono"
+                placeholder="ör. doc_0003_safe_normal_clean.json"
+                required
+              />
+              <button type="submit" class="primary-btn" id="scanSubmitBtn">
+                <span class="btn-label">Analiz Et</span>
+              </button>
+            </div>
+
+            <div class="toggle-row">
+              <label class="switch">
+                <input type="checkbox" id="quarantineToggle" />
+                <span class="slider"></span>
+              </label>
+              <div>
+                <div class="toggle-title">Otomatik karantina uygula</div>
+                <div class="toggle-desc">Açıkken <code>QUARANTINE</code> kararı alan sentetik dosya <code>data/quarantine/</code> klasörüne taşınır.</div>
+              </div>
+            </div>
+          </form>
+
+          <!-- Hızlı Demo Senaryoları -->
+          <div class="quick-section">
+            <div class="sub-label">Hızlı Canlı Demo Senaryoları</div>
+            <div class="chip-grid" id="quickScenarios">
+              <button type="button" class="scenario-chip chip-safe" data-scenario="safe_clean">
+                <span class="dot"></span> Normal Doküman (ALLOW)
+              </button>
+              <button type="button" class="scenario-chip chip-safe" data-scenario="lookalike_fp">
+                <span class="dot"></span> Yanlış Pozitif Tuzağı
+              </button>
+              <button type="button" class="scenario-chip chip-warn" data-scenario="single_safe">
+                <span class="dot"></span> Tekil Tür (Nüanslı SAFE)
+              </button>
+              <button type="button" class="scenario-chip chip-warn" data-scenario="single_sensitive">
+                <span class="dot"></span> Tekil Hassas Veri
+              </button>
+              <button type="button" class="scenario-chip chip-danger" data-scenario="multi_sensitive">
+                <span class="dot"></span> Çoklu Hassas Veri
+              </button>
+              <button type="button" class="scenario-chip chip-attack" data-literal="../outside/secret.txt">
+                <span class="dot"></span> Path Traversal Saldırısı
+              </button>
+              <button type="button" class="scenario-chip chip-attack" data-literal="malware.exe">
+                <span class="dot"></span> Yasaklı Uzantı (.exe)
+              </button>
+              <button type="button" class="scenario-chip chip-attack" data-literal="olmayan_dosya.txt">
+                <span class="dot"></span> Eksik Dosya (404)
+              </button>
+            </div>
+          </div>
+
+          <!-- Sentetik Dosya Gezgini -->
+          <div class="browser-section">
+            <div class="browser-head">
+              <div class="sub-label">Sentetik Dosya Seçici (<code>data/raw/</code>)</div>
+              <input
+                type="search"
+                id="fileSearchInput"
+                class="mini-search mono"
+                placeholder="Filtrele... (csv, json, multi)"
+              />
+            </div>
+            <div class="file-list" id="fileList">
+              <div class="empty-muted">Dosyalar yükleniyor...</div>
+            </div>
+          </div>
+        </section>
+
+        <!-- Sağ Panel: Sanatsal Risk Göstergesi ve Sonuç -->
+        <section class="glass-card result-panel" id="resultPanel">
+          <!-- Başlangıç boş durumu -->
+          <div class="result-empty" id="resultEmpty">
+            <div class="orb-preview" aria-hidden="true">
+              <div class="orb-ring"></div>
+              <div class="orb-core">DLP</div>
+            </div>
+            <h3>İlk Taramayı Başlat</h3>
+            <p>Sol taraftan bir sentetik doküman veya güvenlik saldırı senaryosu seç; kural motoru, risk skoru ve Random Forest tahmini anlık olarak burada çizilsin.</p>
+          </div>
+
+          <!-- Hata / Engellenen İstek Kartı -->
+          <div class="blocked-view hidden" id="blockedView">
+            <div class="blocked-icon">🛡</div>
+            <div class="blocked-code mono" id="blockedCode">403 • PATH_TRAVERSAL_BLOCKED</div>
+            <h3 id="blockedTitle">Güvenlik Politikası İsteği Engelledi</h3>
+            <p id="blockedMessage">İzin verilen ana klasör dışına erişim engellendi.</p>
+            <div class="blocked-meta mono" id="blockedMeta">HTTP 403 • Güvenli hata yanıtı (sistem yolu sızdırılmadı)</div>
+          </div>
+
+          <!-- Başarılı Tarama Görünümü -->
+          <div class="result-content hidden" id="resultContent">
+            <div class="result-top">
+              <div class="gauge-wrap">
+                <svg class="risk-gauge" viewBox="0 0 220 220">
+                  <defs>
+                    <linearGradient id="gaugeLow" x1="0" y1="0" x2="1" y2="1">
+                      <stop offset="0%" stop-color="#34d399" />
+                      <stop offset="100%" stop-color="#22d3ee" />
+                    </linearGradient>
+                    <linearGradient id="gaugeMed" x1="0" y1="0" x2="1" y2="1">
+                      <stop offset="0%" stop-color="#fbbf24" />
+                      <stop offset="100%" stop-color="#f97316" />
+                    </linearGradient>
+                    <linearGradient id="gaugeHigh" x1="0" y1="0" x2="1" y2="1">
+                      <stop offset="0%" stop-color="#fb7185" />
+                      <stop offset="100%" stop-color="#e11d48" />
+                    </linearGradient>
+                  </defs>
+                  <circle class="gauge-track" cx="110" cy="110" r="88" />
+                  <circle class="gauge-progress" id="gaugeProgress" cx="110" cy="110" r="88" />
+                </svg>
+                <div class="gauge-center">
+                  <div class="gauge-score" id="resScore">0</div>
+                  <div class="gauge-label">/ 100 RISK</div>
+                  <div class="gauge-level" id="resLevel">LOW</div>
+                </div>
+              </div>
+
+              <div class="result-summary">
+                <div class="decision-badge" id="resDecisionBadge">ALLOW</div>
+                <h3 class="result-filename mono" id="resFilename">-</h3>
+                <div class="result-meta-chips" id="resMetaChips"></div>
+
+                <div class="ml-card">
+                  <div class="ml-card-head">
+                    <span>ML Tahmini (Random Forest)</span>
+                    <span class="mono" id="resMlProb">-</span>
+                  </div>
+                  <div class="ml-card-body">
+                    <strong id="resMlPred">-</strong>
+                    <span class="ml-agreement" id="resAgreement">-</span>
+                  </div>
+                </div>
+
+                <p class="result-reason" id="resReason"></p>
+                <div class="quarantine-banner hidden" id="resQuarantineBanner"></div>
+              </div>
+            </div>
+
+            <!-- Skor Kırılımı -->
+            <div class="sub-card">
+              <div class="sub-card-head">
+                <h4>Açıklanabilir Risk Skoru Kırılımı</h4>
+                <span class="mono-tag" id="resRawTotal">Toplam: 0</span>
+              </div>
+              <div class="breakdown-bars" id="resBreakdown"></div>
+            </div>
+
+            <!-- Maskeli Bulgular -->
+            <div class="sub-card">
+              <div class="sub-card-head">
+                <h4>Tespit Edilen Maskeli Bulgular</h4>
+                <span class="mono-tag" id="resFindingsCount">0 kural</span>
+              </div>
+              <div class="findings-list" id="resFindings"></div>
+            </div>
+          </div>
+        </section>
+      </div>
+    </main>
+
+    <!-- SEKME 2: OLAY KAYITLARI -->
+    <section class="tab-panel" id="panel-incidents" role="tabpanel">
+      <div class="glass-card panel-pad">
+        <div class="section-head">
+          <div>
+            <h2>Güvenlik Olay Kayıtları</h2>
+            <p class="panel-sub"><code>REVIEW</code> veya <code>QUARANTINE</code> kararı verilen canlı taramalar (<code>GET /api/incidents</code>).</p>
+          </div>
+          <div class="filter-pills">
+            <button class="pill active" data-inc-filter="ALL">Tümü</button>
+            <button class="pill" data-inc-filter="REVIEW">REVIEW</button>
+            <button class="pill" data-inc-filter="QUARANTINE">QUARANTINE</button>
+          </div>
+        </div>
+        <div class="table-wrap">
+          <table class="data-table">
+            <thead>
+              <tr>
+                <th>Dosya Adı</th>
+                <th>Skor</th>
+                <th>Karar</th>
+                <th>Veri Türleri</th>
+                <th>ML</th>
+                <th>Zaman</th>
+              </tr>
+            </thead>
+            <tbody id="incidentsBody">
+              <tr><td colspan="6" class="empty-cell">Henüz REVIEW veya QUARANTINE olayı kaydedilmedi.</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- SEKME 3: ANALİTİK & ML -->
+    <section class="tab-panel" id="panel-analytics" role="tabpanel">
+      <div id="analyticsContainer" class="analytics-grid">
+        <div class="glass-card panel-pad empty-muted">Analiz raporları yükleniyor...</div>
+      </div>
+    </section>
+
+    <!-- SEKME 4: KARANTİNA KASASI -->
+    <section class="tab-panel" id="panel-quarantine" role="tabpanel">
+      <div class="glass-card panel-pad">
+        <div class="section-head">
+          <div>
+            <h2>Karantina Denetim Günlüğü</h2>
+            <p class="panel-sub"><code>data/quarantine/</code> klasörüne taşınan sentetik dosyalar ve taşınma gerekçeleri (<code>output/quarantine_log.jsonl</code>).</p>
+          </div>
+          <button type="button" class="ghost-btn" id="refreshQuarantineBtn">Yenile</button>
+        </div>
+        <div class="table-wrap">
+          <table class="data-table">
+            <thead>
+              <tr>
+                <th>Orijinal Dosya</th>
+                <th>Karantina Dosyası</th>
+                <th>Skor</th>
+                <th>Tetiklenen Kurallar</th>
+                <th>Gerekçe</th>
+                <th>Zaman</th>
+              </tr>
+            </thead>
+            <tbody id="quarantineBody">
+              <tr><td colspan="6" class="empty-cell">Henüz karantinaya taşınmış dosya yok.</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <span>AegisDLP • Yazılım Laboratuvarı I Final Projesi 3 • Eyşan Şireci (241450133)</span>
+      <span>Yalnızca sentetik eğitim verisi kullanılmaktadır • Hassas değerler maskelenir</span>
+    </footer>
+  </div>
+
+  <script src="/static/app.js"></script>
+</body>
+</html>
