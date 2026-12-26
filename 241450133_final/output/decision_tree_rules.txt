@@ -1,0 +1,28 @@
+|--- finding_density_per_1000_chars <= 2.69
+|   |--- document_length <= 170.00
+|   |   |--- class: 1
+|   |--- document_length >  170.00
+|   |   |--- total_finding_count <= 1.50
+|   |   |   |--- finding_density_per_1000_chars <= 2.37
+|   |   |   |   |--- class: 0
+|   |   |   |--- finding_density_per_1000_chars >  2.37
+|   |   |   |   |--- class: 0
+|   |   |--- total_finding_count >  1.50
+|   |   |   |--- class: 1
+|--- finding_density_per_1000_chars >  2.69
+|   |--- file_size <= 1122.50
+|   |   |--- finding_density_per_1000_chars <= 3.01
+|   |   |   |--- total_finding_count <= 1.50
+|   |   |   |   |--- class: 0
+|   |   |   |--- total_finding_count >  1.50
+|   |   |   |   |--- class: 1
+|   |   |--- finding_density_per_1000_chars >  3.01
+|   |   |   |--- finding_density_per_1000_chars <= 3.50
+|   |   |   |   |--- class: 1
+|   |   |   |--- finding_density_per_1000_chars >  3.50
+|   |   |   |   |--- class: 1
+|   |--- file_size >  1122.50
+|   |   |--- unique_finding_types <= 1.50
+|   |   |   |--- class: 0
+|   |   |--- unique_finding_types >  1.50
+|   |   |   |--- class: 1
